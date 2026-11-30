@@ -1239,7 +1239,7 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--grid);font-si
 /* ==== INICIO DADOS AUTOMATICOS - NAO EDITAR A MAO ====
    A tarefa agendada diaria substitui o conteudo entre estes marcadores.
    Formato: {date,read,rhr,hrv,sleep,acute,natM,natT,bikeK,bikeT,runK,runT,obs,auto:true} */
-var LOG_AUTO = [
+var LOG_AUTO=[
  {
   "date": "2026-08-17",
   "read": 25,
@@ -2922,27 +2922,27 @@ var LOG_AUTO = [
  },
  {
   "date": "2026-11-30",
-  "read": null,
-  "rhr": 46,
-  "hrv": null,
-  "sleep": null,
-  "acute": null,
+  "read": 72,
+  "rhr": 41,
+  "hrv": 58,
+  "sleep": 7.25,
+  "acute": 375,
   "natM": null,
   "natT": null,
   "bikeK": null,
   "bikeT": null,
   "runK": null,
   "runT": null,
-  "obs": "RODADA DA MANHA as 06:15 BRT, segunda, semana 16 de 35, primeiro dia da semana e primeiro do bloco B Base Especifica, 139 dias para a prova. RELOGIO SINCRONIZADO POR ULTIMO as 02:53:29 de hoje (get_device_last_used, fenix 8 - 51mm AMOLED), ou seja ANTES de o despertar fechar: readiness, sono, VFC e carga aguda de hoje vieram VAZIOS (get_training_readiness e get_morning_training_readiness sem dado, get_sleep_summary vazio, get_training_load_trend sem linha para 30/11) - ficam NULOS aqui e o fechamento das 19h captura. FCrep de hoje SAIU: 46 bpm, 4 acima de ontem (42) e acima da base de 40-43, mas abaixo do alerta de 48. Semaforo desta manha lido no dado de ONTEM ao despertar (AFTER_WAKEUP_RESET de 29/11): readiness 37 LOW, HIGH_RECOVERY_NEEDS, recovery 39,3 h, sono 5,68 h FAIR, VFC semanal 55 GOOD, carga aguda 431 e ACWR 0,9 OPTIMAL. Domingo 29/11 fechou SEM atividade no Garmin e nenhuma atividade foi registrada hoje ate as 06:15. Semana conferida contra o calendario do Garmin: SEMANA_ATUAL (30/11 a 06/12) e AGENDA_FUTURA (semanas 17 e 18) batem com os 9 e 18 agendamentos lidos, nada corrigido e nenhuma duplicata. Corrida em terca 01/12 (RUN-RP) e intencional pela regra confirmada pelo Alex em 31/10, nao e conflito.",
+  "obs": "RODADA DA MANHA as 07:35 BRT, segunda, semana 16 de 35, primeiro dia da semana e primeiro do bloco B Base Especifica, 139 dias para a prova. ESTA RODADA SUBSTITUIU a entrada criada as 06:15, quando o relogio ainda nao havia sincronizado e readiness, sono, VFC e carga aguda vinham vazios: agora os numeros do despertar estao completos. Readiness do DESPERTAR 72 MODERATE as 06:33:36, contexto AFTER_WAKEUP_RESET, feedback RECOVERED_AND_READY. FATORES: sono 80 GOOD, recuperacao 75 GOOD, carga de treino 99 GOOD, VFC 99 GOOD, historico de estresse 100 GOOD, historico de sono 67 MODERATE - o unico fator que nao esta em GOOD. Tempo de recuperacao restante 15,6 h, ou seja o contador do relogio NAO zerou. FCrep 41, dentro da base de 40 a 43 (a leitura parcial das 06:15 marcava 46 e foi corrigida agora). Sono 7,25 h com score 85 GOOD, VFC noturna 72, VFC media semanal 58 (banda 52 a 74). Carga aguda 358, caindo dos 431 de ontem. Nenhuma atividade registrada no Garmin ate as 07:35, entao nada a marcar no checklist. ACHADO DESTA RODADA, registrado por honestidade: entre 07:27 e 07:30 BRT, durante esta execucao, outro processo reagendou a semana no Garmin e reescreveu o bloco SEMANA EM CURSO - a terca 01/12 passou de RUN-RP para RUN-A1, o sabado 05/12 de RUN-A2 para REGEN-B3 e o domingo 06/12 de BRICK para PROVA-10K Circuito das Estacoes Verao a 5:27 por km (workout 1778842574). Esperei o arquivo estabilizar, reli e NAO toquei no SEMANA EM CURSO: ele ja estava identico ao calendario do Garmin. Conferi a AGENDA FUTURA das semanas 17 e 18 contra o Garmin, sem divergencia; a semana 19 (21 a 27/12) segue sem nada agendado. CONFLITO para o Alex decidir: a semana-padrao diz que terca nao tem corrida, e ha RUN-A1 agendado nas tercas 01/12, 08/12 e 15/12. ||| FECHAMENTO DO DIA as 18:56 BRT, segunda, semana 16 de 35, primeiro dia do bloco B Base Especifica, 139 dias para a prova. UMA ATIVIDADE REGISTRADA. FORCA FOR-MAX Pernas e Cadeia Posterior as 08:12, id 25244406643, strength_training, equipamento GARMIN, gravacao unica: 55,2 min (3.314,9 s, moving_duration igual a duration, 1 lap, sem splits), FC media 78 e maxima 140 (minima 46), 199 kcal, training effect aerobico 0,2 com anaerobico 0,8, rotulo UNKNOWN, carga de treino 13,8, 11 min de intensidade moderada, impacto no body battery -6, 398 passos. workout_rpe ausente no retorno do Garmin, gravado como nulo - nao estimo. COMPARACAO com a mesma sessao FOR-MAX de 26/11, quatro dias atras: 55,2 min contra 60,1 min, FC media 78 contra 83, maxima 140 contra 148, 199 kcal contra 246 e carga de treino 13,8 contra 31,2 - sessao mais curta e mais leve em todos os marcadores que o Garmin devolve. Nenhuma das duas tem splits, entao nao ha contagem de series para comparar carga de barra; o que caiu pode ser volume, pausa ou intensidade, e o Garmin nao distingue. Forca nao tem campo proprio em LOG_AUTO, por isso a duracao e a FC ficam registradas aqui. NATACAO NAT-C2b Ritmo Critico 1.700 m, a outra sessao prevista para hoje, NAO consta no Garmin ate as 18:56. CHECKLIST: marcado o indice 1 de 30/11 (FOR-MAX) como auto; a semana 16 fecha esta rodada em 1 de 9 sessoes, com a NAT-C2b de hoje em aberto. NENHUM TREINO DESLOCADO detectado hoje - a forca bate com o dia previsto. LEITURA POS-EXERCICIO, a parte e nao confundida com a do despertar: readiness 74 MODERATE as 09:07:56 (AFTER_POST_EXERCISE_RESET, RECOVERED_AND_READY, recovery time 13,0 h) e 75 HIGH as 10:47:35 (UPDATE_REALTIME_VARIABLES, RESTED_AND_READY, recovery time 11,3 h, fator recuperacao 82 por cento GOOD). O READINESS DO DESPERTAR DO DIA CONTINUA 72 MODERATE das 06:33:36 - o campo read nao foi tocado. NUMEROS DE FECHAMENTO: carga aguda 375 na leitura das 10:47, contra 358 no despertar - alta de 17 pontos, coerente com uma sessao de carga 13,8. Tempo de recuperacao restante 11,3 h as 10:47, contador nao zerado. FCrep 41 e VFC semanal 58 confirmados, iguais aos da rodada da manha; sono 7,25 h com score 85 GOOD tambem confirmado. SEM NATACAO, SEM BIKE E SEM BRICK HOJE - nao ha ritmo por 100 m, potencia media nem pace de 15 min finais para reportar. CRITERIOS DE PARADA, verificacao literal: (1) FCrep igual ou acima de 48 por tres dias - NAO, as tres ultimas sao 41 em 28/11, 42 em 29/11 e 41 hoje; (2) sono abaixo de 6 h por duas noites - NAO, 5,68 h em 29/11 e 7,25 h hoje, so uma noite abaixo de 6; (3) readiness do despertar abaixo de 40 por dois dias - NAO, 37 em 29/11 e 72 hoje, a sequencia quebrou. NENHUM LIMIAR DISPAROU. CONFLITO QUE SEGUE ABERTO, sem mudanca nesta rodada: ha RUN-A1 agendado nas tercas 01/12, 08/12 e 15/12, e a semana-padrao diz que terca nao tem corrida - decisao do Alex. NAO SOU MEDICO NEM TREINADOR.",
   "auto": true
  }
 ];
-var LOG_AUTO_UPDATED = "30/11/2026 06:15";
+var LOG_AUTO_UPDATED = "30/11/2026 18:56";
 /* ==== FIM DADOS AUTOMATICOS ==== */
 
 /* ==== INICIO CHECKLIST DA SEMANA - NAO EDITAR A MAO ====
    Chave: "AAAA-MM-DD|indice". Valor: "auto" (detectado no Garmin) ou "manual". */
-var SESS_DONE ={"2026-08-18|0":"auto","2026-08-20|0":"auto","2026-08-22|0":"auto","2026-08-23|0":"auto","2026-08-24|0":"auto","2026-08-24|1":"auto","2026-08-26|0":"auto","2026-08-27|0":"auto","2026-08-28|0":"auto","2026-08-29|0":"auto","2026-08-29|1":"auto","2026-08-30|0":"auto","2026-08-31|0":"auto","2026-08-31|1":"auto","2026-09-01|0":"auto","2026-09-05|0":"auto","2026-09-05|1":"auto","2026-09-06|0":"auto","2026-09-07|1":"manual","2026-09-12|0":"auto","2026-09-13|0":"auto","2026-09-14|0":"auto","2026-09-14|1":"auto","2026-09-15|0":"auto","2026-09-15|1":"auto","2026-09-16|0":"auto","2026-09-17|0":"auto","2026-09-17|1":"auto","2026-09-19|0":"auto","2026-09-20|0":"auto","2026-09-23|0":"auto","2026-09-24|0":"auto","2026-09-26|0":"auto","2026-09-26|1":"auto","2026-09-27|0":"auto","2026-09-28|0":"auto","2026-09-28|1":"auto","2026-09-29|0":"auto","2026-09-30|0":"auto","2026-09-30|1":"manual","2026-10-02|0":"auto","2026-10-05|0":"auto","2026-10-08|0":"auto","2026-10-10|0":"manual","2026-10-10|1":"auto","2026-10-12|0":"auto","2026-10-17|0":"auto","2026-10-18|0":"manual","2026-10-19|1":"auto","2026-10-20|0":"auto","2026-10-19|0":"manual","2026-10-21|0":"auto","2026-10-21|1":"auto","2026-10-22|0":"auto","2026-10-22|1":"auto","2026-10-24|0":"auto","2026-10-25|0":"manual","2026-10-27|0":"auto","2026-10-27|1":"auto","2026-10-28|0":"auto","2026-10-29|0":"auto","2026-10-29|1":"auto","2026-10-31|0":"auto","2026-11-01|0":"auto","2026-11-02|0":"auto","2026-11-03|0":"auto","2026-11-03|1":"auto","2026-11-04|0":"auto","2026-11-03|2":"manual","2026-11-08|0":"auto","2026-11-09|0":"auto","2026-11-09|1":"auto","2026-11-10|0":"auto","2026-11-10|1":"auto","2026-11-11|0":"auto","2026-11-12|0":"auto","2026-11-15|0":"auto","2026-11-16|0":"auto","2026-11-16|1":"auto","2026-11-17|0":"auto","2026-11-18|0":"auto","2026-11-19|0":"auto","2026-11-17|1":"auto","2026-11-19|1":"manual","2026-11-23|0":"auto","2026-11-24|0":"auto","2026-11-24|1":"auto","2026-11-25|0":"auto","2026-11-26|0":"auto","2026-11-28|0":"auto"};
+var SESS_DONE ={"2026-08-18|0":"auto","2026-08-20|0":"auto","2026-08-22|0":"auto","2026-08-23|0":"auto","2026-08-24|0":"auto","2026-08-24|1":"auto","2026-08-26|0":"auto","2026-08-27|0":"auto","2026-08-28|0":"auto","2026-08-29|0":"auto","2026-08-29|1":"auto","2026-08-30|0":"auto","2026-08-31|0":"auto","2026-08-31|1":"auto","2026-09-01|0":"auto","2026-09-05|0":"auto","2026-09-05|1":"auto","2026-09-06|0":"auto","2026-09-07|1":"manual","2026-09-12|0":"auto","2026-09-13|0":"auto","2026-09-14|0":"auto","2026-09-14|1":"auto","2026-09-15|0":"auto","2026-09-15|1":"auto","2026-09-16|0":"auto","2026-09-17|0":"auto","2026-09-17|1":"auto","2026-09-19|0":"auto","2026-09-20|0":"auto","2026-09-23|0":"auto","2026-09-24|0":"auto","2026-09-26|0":"auto","2026-09-26|1":"auto","2026-09-27|0":"auto","2026-09-28|0":"auto","2026-09-28|1":"auto","2026-09-29|0":"auto","2026-09-30|0":"auto","2026-09-30|1":"manual","2026-10-02|0":"auto","2026-10-05|0":"auto","2026-10-08|0":"auto","2026-10-10|0":"manual","2026-10-10|1":"auto","2026-10-12|0":"auto","2026-10-17|0":"auto","2026-10-18|0":"manual","2026-10-19|1":"auto","2026-10-20|0":"auto","2026-10-19|0":"manual","2026-10-21|0":"auto","2026-10-21|1":"auto","2026-10-22|0":"auto","2026-10-22|1":"auto","2026-10-24|0":"auto","2026-10-25|0":"manual","2026-10-27|0":"auto","2026-10-27|1":"auto","2026-10-28|0":"auto","2026-10-29|0":"auto","2026-10-29|1":"auto","2026-10-31|0":"auto","2026-11-01|0":"auto","2026-11-02|0":"auto","2026-11-03|0":"auto","2026-11-03|1":"auto","2026-11-04|0":"auto","2026-11-03|2":"manual","2026-11-08|0":"auto","2026-11-09|0":"auto","2026-11-09|1":"auto","2026-11-10|0":"auto","2026-11-10|1":"auto","2026-11-11|0":"auto","2026-11-12|0":"auto","2026-11-15|0":"auto","2026-11-16|0":"auto","2026-11-16|1":"auto","2026-11-17|0":"auto","2026-11-18|0":"auto","2026-11-19|0":"auto","2026-11-17|1":"auto","2026-11-19|1":"manual","2026-11-23|0":"auto","2026-11-24|0":"auto","2026-11-24|1":"auto","2026-11-25|0":"auto","2026-11-26|0":"auto","2026-11-28|0":"auto","2026-11-30|1":"auto"};
 /* ==== FIM CHECKLIST DA SEMANA ==== */
 
 /* ==== INICIO ANOTACOES - NAO EDITAR A MAO ====
@@ -6376,7 +6376,7 @@ var AGENDA_FUTURA=[
   ]
  }
 ];
-var AGENDA_FUTURA_UPDATED = "30/11/2026 06:15 - semanas 17 (07 a 13/12) e 18 (14 a 20/12) conferidas contra o Garmin, sem divergencia; semana 19 (21 a 27/12) ainda nao foi agendada";
+var AGENDA_FUTURA_UPDATED = "30/11/2026 07:35 - semanas 17 (07 a 13/12) e 18 (14 a 20/12) reconferidas contra o Garmin nesta rodada, sem divergencia; semana 19 (21 a 27/12) ainda nao foi agendada";
 /* ==== FIM AGENDA FUTURA ==== */
 
 /* ==== INICIO ATIVIDADES - NAO EDITAR A MAO ====
@@ -6387,24 +6387,6 @@ var AGENDA_FUTURA_UPDATED = "30/11/2026 06:15 - semanas 17 (07 a 13/12) e 18 (14
             dur (min totais), mov (min em movimento), fcm, fcx, te, teLabel, rpe, kcal,
             movidoDe:"AAAA-MM-DD" quando o treino era de outro dia} */
 var ATIVIDADES=[
- {
-  "date": "2026-09-30",
-  "t": "b",
-  "nome": "BIKE-FTP Teste 20min POTENCIA (rolo)",
-  "dist": 29.9,
-  "dur": 59.1,
-  "mov": 59.1,
-  "fcm": 104,
-  "fcx": 129,
-  "te": 2.2,
-  "teLabel": "RECOVERY",
-  "rpe": 70,
-  "kcal": 505,
-  "pot": 117,
-  "potNorm": 135,
-  "potMax": 236,
-  "fonte": "atividade unica, id 24554138526, potencia e FC no mesmo registro (sem fusao). Bloco de teste = laps 10+11, 20 min completos: 168 W medios, FC ~122,5 (172 W + 164 W). 95 por cento de 168 = cerca de 160 W, calculo derivado, nao medido. Refaz o teste de 23/09 que parou aos 10 min. FTP do Garmin (230-245 W) continua falso"
- },
  {
   "date": "2026-10-01",
   "t": "f",
@@ -7473,9 +7455,24 @@ var ATIVIDADES=[
   "rpe": 80,
   "kcal": 1058,
   "fonte": "gravacao unica Garmin id 25226930494. Pace medio 5:38/km a 10,64 km/h. Estrutura pelos 15 laps: aquecimento (laps 1-2, step 0) 1.784,8 m em exatos 600,0 s a 5:36/km com FC 124 a 133; BLOCO PRINCIPAL (laps 3-13, step 1) 10.818,1 m em exatos 3.600,0 s a 5:32,8/km; volta a calma (laps 14-15, step 2) 706,1 m em 302,4 s com FC 140. Deriva cardiaca no bloco principal: FC media por km de 146-148 nos cinco primeiros para 151 estaveis nos quatro ultimos, com o pace cedendo de cerca de 5:26/km para cerca de 5:38/km. Training effect aerobico 4,5 rotulo TEMPO, carga de treino 213,5, 73 de 75 min contados como intensidade vigorosa - prescrito como Z2, mas a FC media de 145 esta em 91 por cento do limiar de corrida MEDIDO de 159 bpm, e a media do bloco em 93 por cento, o que e faixa de tempo. Cadencia media 151,5 spm, passada 116,97 cm, contato com o solo 303,2 ms, oscilacao vertical 10,01 cm. Potencia de CORRIDA 365 W medios, 370 W normalizados e 468 W maximos - metrica de corrida, nao comparavel com watts de bike nem com os 187 W da meta de prova, por isso fora dos campos pot."
+ },
+ {
+  "date": "2026-11-30",
+  "t": "f",
+  "nome": "FOR-MAX Pernas e Cadeia Posterior",
+  "dist": null,
+  "dur": 55.2,
+  "mov": 55.2,
+  "fcm": 78,
+  "fcx": 140,
+  "te": 0.2,
+  "teLabel": "UNKNOWN",
+  "rpe": null,
+  "kcal": 199,
+  "fonte": "gravacao unica Garmin id 25244406643, equipamento GARMIN. moving_duration igual a duration (3.314,9 s), 1 lap e sem splits - nao ha contagem de series. Training effect aerobico 0,2 com anaerobico 0,8, rotulo UNKNOWN, carga de treino 13,8, 11 min de intensidade moderada. workout_rpe ausente no retorno do Garmin, gravado como nulo. Contra a FOR-MAX de 26/11: 55,2 min contra 60,1, FC media 78 contra 83 e carga 13,8 contra 31,2"
  }
 ];
-var ATIVIDADES_UPDATED = "29/11/2026 18:55";
+var ATIVIDADES_UPDATED = "30/11/2026 18:56";
 /* ==== FIM ATIVIDADES ==== */
 
 var REFS=[
