@@ -2871,14 +2871,78 @@ var LOG_AUTO = [
   "runT": null,
   "obs": "RODADA DA MANHA as 06:25 BRT, quinta, semana 15 de 35, quarto dia da semana, ULTIMA semana do bloco BA Preparacao Geral / Alfabetizacao, 143 dias para a prova. ESTA RODADA CORRIGE A ANTERIOR: a rodada das 06:20 encontrou readiness, sono e VFC vazios para hoje e registrou nulos; cinco minutos depois o relogio sincronizou e os numeros de hoje agora existem - eles entram aqui. Readiness do DESPERTAR 62 MODERATE, leitura das 06:13:36, contexto AFTER_WAKEUP_RESET, feedback GOOD_SLEEP_HISTORY - UNICA leitura do dia ate agora. Recovery time 11,3 h ainda pedidas, resto do teste de FTP de ontem. FATORES: sono 59 por cento MODERATE (o mais baixo do dia e o que puxou a nota para baixo), recuperacao 82 por cento GOOD, carga de treino 100 por cento VERY_GOOD, VFC 81 por cento GOOD, historico de estresse 87 por cento GOOD, historico de sono 72 por cento GOOD. FCrep 43, mesmo valor da leitura das 06:20, no teto da base medida de 40-43 e dois pontos acima dos 41 de ontem. VFC da noite 60 ms, media semanal 56, status BALANCED dentro da banda 54-71 - sem sinal de fadiga pela VFC. Sono 6,73 h com score 73 FAIR: 9,2 por cento profundo, 81,4 por cento leve, 9,4 por cento REM, 57 movimentos de inquietacao, uma vez acordado - noite curta e fragmentada depois do teste de potencia das 18:40 de ontem. Carga aguda 332 no despertar, contra 340 no despertar de ontem e 413 na leitura pos-exercicio de ontem. NENHUMA ATIVIDADE REGISTRADA em 26/11 ate as 06:25, como esperado a esta hora. TREINO PREVISTO PARA HOJE: duas sessoes, FOR-MAX Pernas e Cadeia Posterior (workout id 1698840890) e NAT-P3 Ritmo de Prova 1.300 m (workout id 1702724669) - bate com a semana-padrao de quinta, forca mais natacao. PASSO 3, reconferencia da semana em curso (23 a 29/11) contra o Garmin nesta rodada: get_scheduled_workouts devolveu os mesmos 5 agendamentos - 26/11 NAT-P3 id 1702724669 e FOR-MAX id 1698840890; 28/11 NAT-E2 id 1702724141 e RUN-A2 id 1666533679; 29/11 BRICK id 1774013303. Os dias 23, 24 e 25/11 nao aparecem porque as sessoes ja foram concluidas e saem da lista de agendados. Para HOJE em diante, dia a dia, tudo bate com SEMANA_ATUAL, mesmos workout_id, e 27/11 segue sem agendamento, coerente com a tag off - NADA A CORRIGIR, nenhum det reescrito. PASSO 4, reconferencia de 30/11 a 20/12: get_scheduled_workouts devolveu os mesmos 18 agendamentos, IDENTICOS ao que AGENDA_FUTURA registra para as semanas 16 e 17 - CONTEUDO MANTIDO. A semana 18 (14 a 20/12) continua sem nada agendado e segue omitida do bloco. CONFLITOS CONTRA A SEMANA-PADRAO, para o Alex decidir, nao corrigidos por mim e repetidos da rodada anterior porque continuam no calendario: (1) CORRIDA NA TERCA em 01/12, RUN-RP 3x3 km em ritmo de prova 5:27/km, e de novo na terca 08/12, RUN-A1 Z2 50 min mais cadencia - a semana-padrao vigente reserva terca para forca mais natacao e diz que terca e quinta NAO tem corrida; (2) FORCA NA SEGUNDA em 30/11 e 07/12, FOR-MAX, enquanto a semana-padrao poe forca na terca e na quinta e deixa a segunda com corrida Z2 mais natacao; (3) a quinta 03/12 tem so FOR-B, sem natacao, e o sabado 12/12 tem so o RUN-L15, tambem sem natacao. Nao ha forca na quarta e nao ha duplicatas. SEMAFORO: AMARELO DE CAUTELA, nao verde limpo. A nota 62 cai na faixa igual ou acima de 60, mas a regra de verde pede recovery proxima de zero e o relogio ainda pede 11,3 h; somando a isso o sono de 6,73 h com fator 59 por cento MODERATE e a FCrep no teto da base, a leitura do dia e de atencao. Minha leitura, nao prescricao - nao sou medico nem treinador: o FOR-MAX e um dia de forca maxima nas pernas um dia depois de um teste de FTP, e a decisao de dose e do Alex. CHECKLIST: nada a marcar hoje, nenhuma atividade registrada. SEMANA 15 segue em 4 de 9 sessoes marcadas (FOR-B de 23/11, RUN-0 e NAT-TESTE2 de 24/11 e o BIKE-FTP de 25/11); em aberto FOR-MAX e NAT-P3 de hoje, RUN-A2 e NAT-E2 de 28/11 e o BRICK de 29/11. CRITERIOS DE PARADA, verificacao literal: (1) FCrep igual ou acima de 48 por tres dias - NAO, as tres ultimas medidas sao 42 em 24/11, 41 em 25/11 e 43 hoje; (2) sono abaixo de 6 h por duas noites - NAO, 6,55 h em 24/11, 7,73 h em 25/11 e 6,73 h hoje, as tres acima de 6; (3) readiness do despertar abaixo de 40 por dois dias - NAO, 78 em 24/11, 69 em 25/11 e 62 hoje. NENHUM LIMIAR DISPAROU. ||| FECHAMENTO DO DIA as 18:55 BRT, quinta, semana 15 de 35, ultima semana do bloco BA Preparacao Geral / Alfabetizacao, 143 dias para a prova. UMA ATIVIDADE REGISTRADA HOJE, a prevista: FOR-MAX Pernas e Cadeia Posterior as 07:17:28, id 25204194179, tipo strength_training, equipamento GARMIN. 60,1 min totais e 59,6 min em movimento, FC media 83 e maxima 148 (minima 53), 246 kcal, 342 passos, TRAINING EFFECT aerobico 0,5 com ANAEROBICO 2,0, rotulo ANAEROBIC_CAPACITY, carga de treino 31,2, 15 min de intensidade moderada e 1 min vigoroso, impacto na bateria de corpo -6. SEM RPE: o campo workout_rpe nao veio no retorno do Garmin, fica nulo e nao estimo. A atividade nao tem splits (has_splits falso, 1 lap), entao nao ha series separadas para contar nesta sessao - diferente do FOR-B de 23/11, que devolveu 21 series. FC media 83 e baixa para musculacao, coerente com trabalho de forca maxima: cargas altas, poucas repeticoes e pausas longas, que e exatamente o que o rotulo ANAEROBIC_CAPACITY com aerobico 0,5 descreve. NATACAO NAT-P3 Ritmo de Prova 1.300 m, a segunda sessao prevista para hoje (indice 1), NAO consta no Garmin ate as 18:55 - fica em aberto, sem marcacao. CHECKLIST da semana 15: 5 de 9 sessoes marcadas (a semana tem 9 sessoes: 1 em 23/11, 2 em 24/11, 1 em 25/11, 2 hoje, 2 em 28/11 e 1 em 29/11; 27/11 e folga com tag off) - FOR-B de 23/11, RUN-0 e NAT-TESTE2 de 24/11, BIKE-FTP de 25/11 e o FOR-MAX de hoje; em aberto a NAT-P3 de hoje, o RUN-A2 e a NAT-E2 de sabado 28/11, mais o BRICK de domingo 29/11. NENHUM TREINO DESLOCADO detectado hoje: o FOR-MAX foi feito no dia em que estava prescrito. SEM NATACAO HOJE ate agora, logo nao ha ritmo por 100 m para reportar; SEM BIKE hoje, logo nao ha potencia nova - a referencia de potencia mais recente segue sendo o teste de ontem, 198 W medios no bloco de 20 min, FTP 178 W pela regra do plano. NUMEROS DE FECHAMENTO: CARGA AGUDA 372 na leitura das 08:19:27 (contexto AFTER_POST_EXERCISE_RESET), contra 332 no despertar - alta de 40 pontos, coerente com uma unica sessao de forca de carga 31,2. RECOVERY TIME 16,3 h pedidas nessa mesma leitura, contra 11,3 h no despertar. FCrep 43, no teto da base medida de 40-43. LEITURA POS-EXERCICIO, A PARTE E ROTULADA: readiness 59 MODERATE as 08:19:27, feedback GOOD_SLEEP_HISTORY, fator recuperacao 74 por cento GOOD, fator sono 59 por cento MODERATE, carga 100 por cento VERY_GOOD, VFC 81 por cento GOOD. O READINESS DO DESPERTAR DO DIA CONTINUA SENDO 62 MODERATE das 06:13:36 (AFTER_WAKEUP_RESET) - nao troco esse valor pela leitura pos-exercicio. CRITERIOS DE PARADA, verificacao literal: (1) FCrep igual ou acima de 48 por tres dias - NAO, as tres ultimas medidas sao 42 (24/11), 41 (25/11) e 43 (26/11); (2) sono abaixo de 6 h por duas noites - NAO, 6,55 h em 24/11, 7,73 h em 25/11 e 6,73 h hoje, as tres acima de 6; (3) readiness do despertar abaixo de 40 por dois dias - NAO, 78 em 24/11, 69 em 25/11 e 62 hoje. NENHUM LIMIAR DISPAROU. ATIVIDADES: bloco podado para a janela de 60 dias (corte em 2026-09-27). NAO SOU MEDICO NEM TREINADOR - suporte analitico apenas.",
   "auto": true
+ },
+ {
+  "date": "2026-11-27",
+  "read": 82,
+  "rhr": 41,
+  "hrv": 55,
+  "sleep": 7.87,
+  "acute": 293,
+  "natM": null,
+  "natT": null,
+  "bikeK": null,
+  "bikeT": null,
+  "runK": null,
+  "runT": null,
+  "obs": "RODADA DA MANHA as 07:16 BRT, sexta, semana 15 de 35, quinto dia da semana, ULTIMA semana do bloco BA Preparacao Geral / Alfabetizacao, 142 dias para a prova. ESTA RODADA CORRIGE A ANTERIOR: a rodada das 06:14 encontrou readiness, sono e VFC vazios para hoje e registrou nulos; o relogio sincronizou depois e os numeros de hoje agora existem - eles entram aqui e substituem os nulos. Readiness do DESPERTAR 82 HIGH, leitura das 06:25:14, contexto AFTER_WAKEUP_RESET, feedback WELL_RECOVERED - UNICA leitura do dia ate agora. Recovery time 0,0 h, ou seja o relogio nao pede mais nenhuma hora de recuperacao. FATORES: sono 86 por cento GOOD, recuperacao 100 por cento VERY_GOOD, carga de treino 100 por cento VERY_GOOD, VFC 72 por cento GOOD, historico de estresse 89 por cento GOOD, historico de sono 63 por cento MODERATE - este ultimo e o unico fator abaixo de GOOD e o que ainda segura a nota, residuo das noites curtas de 19/11 (5,38 h) e 16/11 (5,87 h) dentro da janela de historico. FCrep 41, dentro da base medida de 40-43, dois pontos abaixo dos 43 de ontem e igual ao valor que a rodada das 06:14 ja havia capturado. VFC da noite 56 ms, media semanal 55, status BALANCED com feedback HRV_BALANCED_5, exatamente no piso da banda de equilibrio 55-71 do relogio (a banda medida de referencia do painel e 52-74) - sem sinal de fadiga pela VFC. SONO 7,87 h (7h52) com score 88 GOOD, a melhor nota de sono da semana 15: 14,4 por cento profundo (68 min), 59,7 por cento leve, 25,8 por cento REM (122 min), 8 min acordado com ZERO despertares, 60 momentos de inquietacao, estresse medio de sono 23, SpO2 medio 96 por cento com minimo 91 por cento. Sao 1,14 h mais que a noite de ontem (6,73 h) e a primeira noite da semana acima de 7,8 h. CARGA AGUDA 293 no despertar, contra 332 no despertar de ontem e 372 na leitura de fechamento de ontem - queda de 79 pontos em relacao ao fechamento e a MENOR carga aguda registrada no painel desde os 244 de 16/10, efeito da semana de descarga depois do pico de 593 em 17/11. NENHUMA ATIVIDADE REGISTRADA em 27/11 ate as 07:16, coerente com a tag off do dia. TREINO DE ONTEM, 26/11: FOR-MAX Pernas e Cadeia Posterior as 07:17:28, id 25204194179, strength_training, 60,1 min totais e 59,6 min em movimento, FC media 83 e maxima 148, 246 kcal, training effect aerobico 0,5 e anaerobico 2,0 com rotulo ANAEROBIC_CAPACITY, carga 31,2 - ja registrado pelo fechamento de ontem; a FC media baixa e coerente com forca maxima, cargas altas e pausas longas. A NAT-P3 Ritmo de Prova 1.300 m prevista para ontem, indice 1, continua SEM registro no Garmin e segue em aberto no checklist. ANOTACAO DE NOTAS para 26/11: nao ha entrada manual para aquela data; a entrada manual mais recente do bloco NOTAS e a de 23/11. TREINO PREVISTO PARA HOJE: NENHUM - 27/11 e folga, get_scheduled_workouts nao devolve nada para hoje, SEMANA_ATUAL traz o dia com tag off e s vazio, e a semana-padrao vigente poe a folga na sexta como primeira opcao. PASSO 3, conferencia da semana em curso 23 a 29/11 contra o Garmin: get_scheduled_workouts devolveu 4 agendamentos - 26/11 NAT-P3 id 1702724669 ainda nao concluida; 28/11 NAT-E2 id 1702724141 e RUN-A2 id 1666533679; 29/11 BRICK Bike 1h mais Corrida 20min LAP id 1774013303. De HOJE em diante, dia a dia, tudo bate com SEMANA_ATUAL e com os mesmos workout_id: 27/11 sem agendamento contra tag off com s vazio, 28/11 com RUN-A2 indice 0 e NAT-E2 indice 1, e 29/11 com o BRICK indice 0 - NADA A CORRIGIR, nenhum det reescrito. Os dias 23, 24 e 25/11 nao aparecem na lista porque as sessoes foram concluidas e saem dos agendados; sao dias passados e, por regra, nao mexo neles. O FOR-MAX de 26/11 tambem saiu da lista por ter sido concluido. PASSO 4, conferencia de 30/11 a 20/12: get_scheduled_workouts devolveu 18 agendamentos, IDENTICOS atividade por atividade ao que AGENDA_FUTURA registra para as semanas 16 e 17 - CONTEUDO MANTIDO, apenas o carimbo de conferencia atualizado. A semana 18, de 14 a 20/12, continua sem nada agendado e segue omitida do bloco. CONFLITOS CONTRA A SEMANA-PADRAO, para o Alex decidir, nao corrigidos por mim e repetidos das rodadas anteriores porque continuam no calendario: (1) CORRIDA NA TERCA em 01/12, RUN-RP 3x3 km em ritmo de prova 5:27/km, e de novo na terca 08/12, RUN-A1 Z2 50 min mais cadencia - a semana-padrao vigente reserva terca para forca mais natacao e diz que terca e quinta NAO tem corrida; (2) FORCA NA SEGUNDA em 30/11 e 07/12, FOR-MAX, enquanto a semana-padrao poe forca na terca e na quinta e deixa a segunda com corrida Z2 mais natacao; (3) a quinta 03/12 tem so FOR-B, sem natacao, e o sabado 12/12 tem so o RUN-L15, tambem sem natacao. Nao ha forca na quarta e nao ha duplicatas. Observacao que se mantem, sem correcao automatica: os NAT-C2b de 30/11 e 07/12 (workout id 1743020174) ainda carregam no nome e nos passos o alvo de CSS 2:36, anterior ao teste de 24/11, que mediu 2:23,8/100 m pelos laps de 400 m e 200 m. Nao mexo em workout do Garmin. SEMAFORO VERDE, pela primeira vez na semana 15 sem ressalva de recovery: a nota 82 esta bem acima do corte de 60 E o recovery time esta em 0,0 h, as duas condicoes que a regra do painel pede para o verde. Cinco dos seis fatores estao em GOOD ou VERY_GOOD, a FCrep voltou para o meio da base, a VFC esta BALANCED e o sono foi o melhor da semana. O unico ponto de atencao e o historico de sono em 63 por cento MODERATE, que e memoria das noites curtas da semana passada e nao do dia de hoje. A nota 82 e a mais alta desde os 86 de 22/11. Como hoje e folga prescrita e sem agendamento, o verde nao muda nada na pratica - e um dado de prontidao entrando no fim de semana, que tem RUN-A2 mais NAT-E2 no sabado e o BRICK no domingo. Minha leitura, nao prescricao - nao sou medico nem treinador. CHECKLIST: nada a marcar nesta rodada, nenhuma atividade registrada hoje. SEMANA 15 segue em 5 de 9 sessoes marcadas (FOR-B de 23/11, RUN-0 e NAT-TESTE2 de 24/11, BIKE-FTP de 25/11 e FOR-MAX de 26/11); em aberto a NAT-P3 de 26/11, o RUN-A2 e a NAT-E2 de sabado 28/11 e o BRICK de domingo 29/11. SEM NATACAO nova, logo nao ha ritmo por 100 m em tempo de movimento para reportar nesta rodada; a referencia mais recente segue sendo o teste de CSS de 24/11, 2:23,8/100 m pelos laps. CRITERIOS DE PARADA, verificacao literal: (1) FCrep igual ou acima de 48 por tres dias - NAO, as tres ultimas medidas sao 41 em 25/11, 43 em 26/11 e 41 hoje, todas dentro ou no teto da base de 40-43; (2) sono abaixo de 6 h por duas noites - NAO, 7,73 h em 25/11, 6,73 h em 26/11 e 7,87 h hoje, as tres acima de 6; (3) readiness do despertar abaixo de 40 por dois dias - NAO, 69 em 25/11, 62 em 26/11 e 82 hoje. NENHUM LIMIAR DISPAROU. NAO SOU MEDICO NEM TREINADOR - suporte analitico apenas. ||| FECHAMENTO DO DIA as 18:55 BRT, sexta, semana 15 de 35, ULTIMA semana do bloco BA Preparacao Geral / Alfabetizacao, 142 dias para a prova. NENHUMA ATIVIDADE REGISTRADA HOJE: get_activities_by_date para 27/11 devolveu count zero, e a conferencia da janela de 26 a 28/11 devolveu uma unica atividade, o FOR-MAX de 26/11 (id 25204194179), ja registrado no fechamento de ontem. A FOLGA PRESCRITA FOI CUMPRIDA - 27/11 tem tag off com s vazio em SEMANA_ATUAL e nenhum agendamento no Garmin, e a semana-padrao vigente poe a folga na sexta como primeira opcao. Nada a marcar no checklist, nada a acrescentar em NOTAS (nao houve treino fora do plano) e nenhuma entrada nova em ATIVIDADES. READINESS: segue 82 HIGH das 06:25:14, contexto AFTER_WAKEUP_RESET, feedback WELL_RECOVERED - UNICA leitura do dia inteiro. get_training_readiness nao devolveu nenhuma leitura pos-exercicio nem UPDATE_REALTIME_VARIABLES, o que e coerente com um dia sem treino; portanto NAO existe leitura pos-exercicio para reportar a parte hoje. Campo read mantido em 82. CARGA AGUDA 293 no fechamento, o MESMO valor do despertar, justamente porque nao houve leitura posterior - e a menor carga aguda registrada no painel desde os 244 de 16/10, efeito da semana de descarga depois do pico de 593 em 17/11. RECOVERY TIME 0,0 h, estado recovered, change_phrase REACHED_ZERO, carimbo 06:25:14. FCrep 41, dentro da base medida de 40-43. VFC da noite 56 ms com media semanal 55. SONO 7,87 h com score 88 GOOD, a melhor nota de sono da semana 15 - os tres confirmados identicos ao que a rodada das 07:16 gravou, sem revisao. CHECKLIST da semana 15: segue em 5 de 9 sessoes marcadas (FOR-B de 23/11, RUN-0 e NAT-TESTE2 de 24/11, BIKE-FTP de 25/11 e FOR-MAX de 26/11). EM ABERTO: a NAT-P3 Ritmo de Prova 1.300 m de 26/11, que continua sem registro no Garmin; o RUN-A2 Longo Z2 75 min e a NAT-E2 Economia 1.800 m de sabado 28/11; e o BRICK Bike 1 h mais Corrida 20 min de domingo 29/11. TREINO DESLOCADO: nenhum detectado hoje, porque nao houve atividade. Registro para a analise de domingo que a NAT-P3 de 26/11 completa hoje o primeiro dia sem execucao e AINDA ESTA dentro da janela de 3 dias em que o painel marcaria a etiqueta movido - se ela for feita no sabado ou no domingo, aparecera como deslocada. SEM NATACAO hoje, logo nao ha ritmo por 100 m em tempo de movimento novo; a referencia medida mais recente segue sendo o teste de CSS de 24/11, com 400 m em 9:09,4 (2:17,3/100 m) e 200 m em 4:21,8 (2:10,9/100 m), CSS calculado de 2:23,8/100 m. SEM BIKE hoje, logo nao ha potencia nova; a referencia segue sendo o BIKE-FTP de 25/11, 198 W de media ponderada nos 20 min com FC media 134, FTP de 178 W pela regra do plano. SEM BRICK hoje, logo nao ha pace de 15 min finais para reportar. CRITERIOS DE PARADA, verificacao literal: (1) FCrep igual ou acima de 48 por tres dias - NAO, as tres ultimas medidas sao 41 em 25/11, 43 em 26/11 e 41 hoje; (2) sono abaixo de 6 h por duas noites - NAO, 7,73 h em 25/11, 6,73 h em 26/11 e 7,87 h hoje, as tres acima de 6; (3) readiness do despertar abaixo de 40 por dois dias - NAO, 69 em 25/11, 62 em 26/11 e 82 hoje. NENHUM LIMIAR DISPAROU. ATIVIDADES: nenhuma entrada nova e poda da janela de 60 dias com corte em 28/09/2026 - sairam as DUAS entradas de 27/09 (BRICK-B1 bike 60 min e BRICK-B1 corrida 20 min), de 74 para 72 itens. NAO SOU MEDICO NEM TREINADOR - suporte analitico apenas.",
+  "auto": true
+ },
+ {
+  "date": "2026-11-28",
+  "read": 88,
+  "rhr": 40,
+  "hrv": 57,
+  "sleep": 7.55,
+  "acute": 510,
+  "natM": null,
+  "natT": null,
+  "bikeK": null,
+  "bikeT": null,
+  "runK": 13.31,
+  "runT": 75,
+  "obs": "RODADA DA MANHA as 06:15 BRT, sabado, semana 15 de 35, sexto dia da semana, ULTIMA semana do bloco BA Preparacao Geral / Alfabetizacao, 141 dias para a prova. RELOGIO AINDA NAO SINCRONIZOU: readiness, sono, VFC e carga aguda de hoje vieram VAZIOS as 06:15 (get_training_readiness sem dado, get_sleep_summary vazio, get_training_load_trend sem linha para 28/11) - ficam NULOS aqui e o fechamento das 19h deve corrigir, como aconteceu em 26 e 27/11. UNICO dado de hoje: FCrep 45, quatro pontos acima dos 41 de ontem e dois acima do teto da base medida de 40-43, mas e valor preliminar, medido sem registro de sono sincronizado - trato como provisorio, nao como alta real. SEMAFORO LIDO PELA LEITURA DE ONTEM, por falta de dado de hoje: readiness do DESPERTAR de 27/11 foi 82 HIGH as 06:25:14 (contexto AFTER_WAKEUP_RESET, feedback WELL_RECOVERED), recovery time 0,0 h. FATORES de 27/11: sono 86 por cento GOOD, recuperacao 100 por cento VERY_GOOD, carga de treino 100 por cento VERY_GOOD, VFC 72 por cento GOOD, historico de estresse 89 por cento GOOD, historico de sono 63 por cento MODERATE - o unico fator abaixo de GOOD, e o mesmo que vem segurando a nota ha varios dias. Sono de 27/11: 7,87 h (7h52) com score 88 GOOD, VFC da noite 56. CARGA AGUDA em queda franca na semana: 434 em 24/11, 413 em 25/11, 372 em 26/11, 293 em 27/11; ACWR 0,6 LOW, carga cronica 460 dentro da faixa otima de 368 a 690, training status RECOVERY_2, VO2max do relogio 49. NENHUMA ATIVIDADE REGISTRADA HOJE ate as 06:15, o que e esperado nesta hora. SEXTA 27/11 foi folga completa, zero atividade no Garmin - a folga saiu da sexta, primeira opcao da semana-padrao. PENDENCIA DA SEMANA: o NAT-P3 de quinta 26/11 nao foi feito e segue agendado e nao marcado; a quinta teve so o FOR-MAX. CRITERIOS DE PARADA, verificacao literal: (1) FCrep igual ou acima de 48 por tres dias - NAO, as tres ultimas sao 43 em 26/11, 41 em 27/11 e 45 hoje, nenhuma chega a 48; (2) sono abaixo de 6 h por duas noites - NAO, 6,73 h em 26/11 e 7,87 h em 27/11, e a noite de hoje nao sincronizou; (3) readiness abaixo de 40 por dois dias - NAO, 62 em 26/11 e 82 em 27/11. Nenhuma regra de parada acionada. PASSO 3, conferencia da semana em curso 23 a 29/11 contra o Garmin: get_scheduled_workouts devolveu 4 agendamentos ainda abertos - 26/11 NAT-P3 (nao feito), 28/11 NAT-E2 Economia 1800m e RUN-A2 Longo Z2 75min, 29/11 BRICK Bike 1h + Corrida 20min LAP. Os dias de hoje em diante CONFEREM com o SEMANA_ATUAL, nada foi corrigido. PASSO 4, agenda futura de 30/11 a 20/12: 18 agendamentos, identicos aos ja registrados nas semanas 16 e 17 - conteudo mantido, semana 18 (14 a 20/12) segue sem nada agendado. CONFLITO QUE PERMANECE: corrida na terca em 01/12 (RUN-RP 3x3 km a 5:27/km) e em 08/12 (RUN-A1 Z2 50 min), contra a semana-padrao de 22/08 que diz que terca e quinta nao tem corrida - nao corrigi, e decisao do Alex. OUTRA PENDENCIA JA REPORTADA: os workouts NAT-C2b de 30/11 e 07/12 ainda carregam CSS 2:36 no nome e nos passos, anterior ao teste de 24/11, que mediu 2:23,8/100 m pelos laps (400 m em 9:09,4 e 200 m em 4:21,8). Nao mexo em workout do Garmin. ||| FECHAMENTO DO DIA as 17:50 BRT, sabado, semana 15 de 35, sexto dia da semana, ULTIMA semana do bloco BA Preparacao Geral / Alfabetizacao, 141 dias para a prova. ESTA RODADA CORRIGE A DAS 06:15: naquela hora o relogio nao tinha sincronizado e readiness, sono, VFC e carga aguda ficaram nulos; agora os numeros de hoje existem e entram aqui. READINESS DO DESPERTAR 88 HIGH, leitura das 08:03:36, contexto AFTER_WAKEUP_RESET, feedback WELL_RECOVERED, recovery time 0,0 h - campo read preenchido com 88, que estava nulo. E a MAIOR nota de prontidao do despertar registrada no painel desde os 86 de 22/11 e supera os 82 de ontem. FATORES do despertar: sono 92 por cento VERY_GOOD, recuperacao 100 por cento VERY_GOOD, carga de treino 100 por cento VERY_GOOD, VFC 89 por cento GOOD, historico de estresse 98 por cento GOOD, historico de sono 76 por cento GOOD - os seis fatores em GOOD ou VERY_GOOD pela primeira vez na semana 15, e o historico de sono finalmente saiu do MODERATE (era 63 por cento ontem). FCREP CORRIGIDA PARA 40: o valor 45 gravado as 06:15 era preliminar, medido sem sono sincronizado, e o dado consolidado de hoje e 40 - piso da base medida de 40-43 e a MENOR FCrep do ciclo ate agora. A alta aparente de 45 nao era real, como a propria rodada da manha advertiu. VFC da noite 60 ms, media semanal 57, dentro da banda de referencia 52-74 - sem sinal de fadiga. SONO 7,55 h (7h33) com score 92 EXCELLENT, a melhor nota de sono da semana 15 e do ciclo recente: 13,2 por cento profundo (60 min), 58,7 por cento leve, 28,0 por cento REM (127 min), ZERO despertares e ZERO minutos acordado, 46 momentos de inquietacao, estresse medio de sono 13, SpO2 medio 97 por cento com minimo 91 por cento. UMA ATIVIDADE REGISTRADA HOJE, a prevista no indice 0: RUN-A2 Longo Z2 75 min as 11:28:21, id 25226930494, tipo running, equipamento GARMIN. 13,31 km em 75,0 min totais e 75,0 min em movimento (praticamente sem pausa: 4.502,4 s decorridos contra 4.499,3 s em movimento), PACE MEDIO 5:38/km a 10,64 km/h, FC media 145 e maxima 157 (minima 82), 1.058 kcal, 11.298 passos, cadencia media 151,5 spm e maxima 162, passada media 116,97 cm, tempo de contato com o solo 303,2 ms, oscilacao vertical 10,01 cm, 84 m de ganho e 66 m de perda de elevacao, TRAINING EFFECT aerobico 4,5 com rotulo TEMPO e anaerobico 0,0, carga de treino 213,5, 73 min de intensidade vigorosa contra 1 min moderada, RPE 80, workout_feel 100, recuperacao de FC 29 bpm em um minuto, impacto na bateria de corpo -20. ESTRUTURA PELOS 15 LAPS, com os step_index do workout: aquecimento nos laps 1 e 2 (step 0), 1.784,8 m em exatos 600,0 s, pace 5:36/km, FC subindo de 124 para 133; BLOCO PRINCIPAL nos laps 3 a 13 (step 1), 10.818,1 m em exatos 3.600,0 s - uma hora cheia - a 10,82 km/h, PACE 5:32,8/km; volta a calma nos laps 14 e 15 (step 2), 706,1 m em 302,4 s, FC 140. PACES DO BLOCO PRINCIPAL, km a km, com a FC media de cada um: 5:43,7 a 143 (este km teve 25 m de ganho de elevacao, o maior da sessao, o que explica ser o mais lento), 5:24,5 a 146, 5:25,7 a 146, 5:27,1 a 148, 5:34,2 a 147, 5:28,9 a 146, 5:25,4 a 148, 5:34,0 a 151, 5:34,8 a 151, 5:44,6 a 151 e os 818,1 m finais a 5:38,9 a 151. DERIVA CARDIACA NA SEGUNDA METADE: a FC media por km subiu de 146-148 nos primeiros cinco quilometros do bloco para 151 nos quatro ultimos, estaveis em 151, enquanto o pace cedeu de cerca de 5:26/km para cerca de 5:38/km - ou seja mais batimento para menos velocidade, o padrao classico de deriva em esforco prolongado. Registro factual, sem avaliacao clinica. O ROTULO TEMPO CONTRA A PRESCRICAO Z2: o treino estava prescrito como Longo Z2 e o relogio classificou o efeito como TEMPO com training effect aerobico 4,5, o mais alto do ciclo para uma corrida continua, e contou 73 dos 75 min como intensidade VIGOROSA. Pelas zonas de corrida MEDIDAS do painel - limiar 159 bpm e 13,8 km/h - a FC media de 145 esta em 91 por cento do limiar e a media do bloco principal, cerca de 148, em 93 por cento. Isso e faixa de tempo, nao de Z2. Nao chamo de erro nem de acerto: e o que os numeros dizem, e a decisao de dose e do Alex - nao sou medico nem treinador. CONTEXTO CONTRA A META, so como referencia: a meta de 5h40 com transicoes pede a meia maratona em cerca de 1:55, o que da 5:27/km. O bloco principal de hoje saiu a 5:32,8/km em pernas descansadas, 6 s por km acima desse ritmo - e o numero que importa continua sendo o pace dos 15 min finais do brick, que e amanha, porque e la que aparece o custo de vir da bike. NATACAO NAT-E2 Economia 1.800 m, a segunda sessao prevista para hoje (indice 1), NAO consta no Garmin ate as 17:50 - fica em aberto, sem marcacao. Registro a hora porque esta rodada e das 17:50 e nao das 19h: se ele nadar no fim da tarde, a sessao sera capturada pela rodada da manha de amanha. SEM NATACAO hoje ate agora, logo nao ha ritmo por 100 m novo; a referencia medida mais recente segue sendo o teste de CSS de 24/11, 400 m em 9:09,4 (2:17,3/100 m) e 200 m em 4:21,8 (2:10,9/100 m), CSS calculado de 2:23,8/100 m. SEM BIKE hoje, logo nao ha potencia nova; a referencia segue sendo o BIKE-FTP de 25/11, 198 W medios no bloco de 20 min com FC media 134, FTP 178 W pela regra do plano. SEM BRICK hoje, logo nao ha pace de 15 min finais para reportar. A corrida registrou 365 W medios, 370 W normalizados e 468 W maximos, mas isso e POTENCIA DE CORRIDA do relogio e NAO se compara com os watts de bike nem com os 187 W que a meta de prova exige na bike - nao entra nos campos de potencia do bloco ATIVIDADES, que sao reservados a bike. NUMEROS DE FECHAMENTO: CARGA AGUDA 510 na leitura das 12:46:47 (contexto AFTER_POST_EXERCISE_RESET), contra 238 no despertar das 08:03:36 - alta de 272 pontos em uma unica sessao, coerente com uma carga de treino de 213,5, a maior de uma corrida no ciclo. O valor 510 e o segundo mais alto do painel, atras do pico de 593 de 17/11, e desfaz em um dia a descarga que havia levado a carga aguda de 434 em 24/11 a 293 em 27/11. RECOVERY TIME 59,1 h pedidas, contra 0,0 h no despertar - a maior janela de recuperacao aberta por uma corrida neste ciclo, e ela atravessa o BRICK de amanha. LEITURA POS-EXERCICIO, A PARTE E ROTULADA: readiness 17 POOR as 12:46:47, nivel POOR, feedback LET_YOUR_BODY_RECOVER, fator recuperacao 21 por cento POOR, fator sono 92 por cento VERY_GOOD, carga de treino 89 por cento GOOD, VFC 89 por cento GOOD, historico de estresse 98 por cento GOOD. O READINESS DO DESPERTAR DO DIA CONTINUA SENDO 88 HIGH das 08:03:36 (AFTER_WAKEUP_RESET) - nao troco esse valor pela leitura pos-exercicio, e a nota 17 nao e a prontidao do dia, e o retrato do estado 40 min depois de uma hora em ritmo de tempo. CHECKLIST da semana 15: 6 de 9 sessoes marcadas (a semana tem 9: 1 em 23/11, 2 em 24/11, 1 em 25/11, 2 em 26/11, 2 hoje e 1 em 29/11; 27/11 e folga com tag off) - FOR-B de 23/11, RUN-0 e NAT-TESTE2 de 24/11, BIKE-FTP de 25/11, FOR-MAX de 26/11 e o RUN-A2 de hoje. EM ABERTO: a NAT-P3 Ritmo de Prova 1.300 m de 26/11, a NAT-E2 Economia 1.800 m de hoje e o BRICK Bike 1 h mais Corrida 20 min de amanha. TREINO DESLOCADO: nenhum detectado hoje - o RUN-A2 foi feito no dia em que estava prescrito, indice 0 de 28/11. Registro para a analise de domingo que a NAT-P3 de 26/11 completa hoje o SEGUNDO dia sem execucao e ainda esta dentro da janela de 3 dias em que o painel marcaria a etiqueta movido: se ela for feita amanha 29/11, aparecera como deslocada; a partir de 30/11 sai da janela e vira sessao perdida. CRITERIOS DE PARADA, verificacao literal: (1) FCrep igual ou acima de 48 por tres dias - NAO, as tres ultimas medidas sao 43 em 26/11, 41 em 27/11 e 40 hoje, nenhuma chega a 48 e a de hoje e a mais baixa do ciclo; (2) sono abaixo de 6 h por duas noites - NAO, 6,73 h em 26/11, 7,87 h em 27/11 e 7,55 h hoje, as tres acima de 6; (3) readiness do despertar abaixo de 40 por dois dias - NAO, 62 em 26/11, 82 em 27/11 e 88 hoje. NENHUM LIMIAR DISPAROU - e a nota 17 da leitura pos-exercicio nao conta para este critério, que e definido sobre o readiness do DESPERTAR. ATIVIDADES: uma entrada nova (o RUN-A2) e poda da janela de 60 dias com corte em 29/09/2026. NAO SOU MEDICO NEM TREINADOR - suporte analitico apenas. ||| SEGUNDA PASSAGEM DE FECHAMENTO as 18:52 BRT, uma hora depois da rodada das 17:50 - a rotina noturna disparou de novo e encontrou o fechamento do dia JA FEITO e completo. Reconferi o Garmin e NADA mudou no essencial: get_activities_by_date para 28/11 continua devolvendo UMA UNICA atividade, o RUN-A2 id 25226930494, e a NAT-E2 Economia 1.800 m (indice 1 de hoje) SEGUE SEM REGISTRO as 18:52 - continua em aberto, sem marcacao. O QUE E NOVO desde as 17:50: uma terceira leitura de prontidao, as 18:47:35, contexto UPDATE_REALTIME_VARIABLES, nota 26 nivel LOW, feedback HIGH_RECOVERY_NEEDS, fator recuperacao 26 por cento POOR, com RECOVERY TIME de 53,1 h pedidas - eram 59,1 h na leitura das 12:46, ou seja a janela cedeu 6 h em seis horas e segue atravessando o BRICK de amanha. Fatores dessa leitura: sono 92 por cento VERY_GOOD, carga de treino 89 por cento GOOD, VFC 89 por cento GOOD, historico de estresse 98 por cento GOOD, historico de sono 76 por cento GOOD. CARGA AGUDA SEM MUDANCA: 510, o mesmo valor das 12:46 - campo acute mantido em 510. O readiness do DESPERTAR do dia continua sendo 88 HIGH das 08:03:36; a nota 26 das 18:47 nao o substitui nem conta para o criterio de parada, que e definido sobre o despertar. UMA CORRECAO FEITA POR ESTA PASSAGEM: o campo hrv estava em 60, que e a VFC DA NOITE (avg_overnight_hrv do get_sleep_summary); em todo o resto do painel esse campo guarda a VFC SEMANAL (exemplos: 21/11 hrv 56 com VFC da noite 47; 27/11 hrv 55 com VFC da noite 56). Corrigido para 57, que e o hrv_weekly_avg das tres leituras de prontidao de hoje, dentro da banda 52-74 - a VFC da noite de 60 fica registrada aqui no texto, nao no campo. CHECKLIST sem alteracao: segue 6 de 9 na semana 15, em aberto a NAT-P3 de 26/11, a NAT-E2 de hoje e o BRICK de amanha. Nenhum treino deslocado novo. ATIVIDADES sem entrada nova e sem poda - o bloco segue com 71 itens e carimbo das 17:50. CRITERIOS DE PARADA, reconferidos: (1) FCrep igual ou acima de 48 por tres dias - NAO, 43 em 26/11, 41 em 27/11 e 40 hoje; (2) sono abaixo de 6 h por duas noites - NAO, 6,73 h, 7,87 h e 7,55 h; (3) readiness do despertar abaixo de 40 por dois dias - NAO, 62, 82 e 88. NENHUM LIMIAR DISPAROU. NAO SOU MEDICO NEM TREINADOR - suporte analitico apenas.",
+  "auto": true
+ },
+ {
+  "date": "2026-11-29",
+  "read": 37,
+  "rhr": 42,
+  "hrv": 55,
+  "sleep": 5.68,
+  "acute": 431,
+  "natM": null,
+  "natT": null,
+  "bikeK": null,
+  "bikeT": null,
+  "runK": null,
+  "runT": null,
+  "obs": "RODADA DA MANHA as 06:15 BRT, domingo, semana 15 de 35, ultimo dia da semana e ultimo do bloco BA Preparacao Geral / Alfabetizacao, 140 dias para a prova. RELOGIO SINCRONIZADO POR ULTIMO as 00:31:15 de hoje (get_device_last_used, fenix 8 - 51mm AMOLED), ou seja ANTES de a noite fechar: readiness, sono, VFC e carga aguda de hoje vieram VAZIOS (get_training_readiness e get_morning_training_readiness sem dado, get_sleep_summary vazio, get_hrv_data sem dado, get_training_load_trend sem linha para 29/11) e ficam NULOS aqui. A FC de repouso de hoje voltou 45 bpm, mas calculada sobre um dia parcial encerrado as 00:31 - trate com reserva e deixe o fechamento das 19h confirmar ou corrigir. CONTEXTO DE ONTEM 28/11, ja gravado pelo fechamento: readiness do DESPERTAR 88 HIGH WELL_RECOVERED as 08:03:36 com recovery time 0,0 h, FCrep 40, VFC semanal 57, sono 7,55 h com score 92 EXCELLENT, carga aguda 510 e ACWR 1,0 OPTIMAL; a leitura das 18:47 caiu para 26 LOW HIGH_RECOVERY_NEEDS pedindo 53,1 h de recuperacao, efeito do RUN-A2 de 13,31 km. SEMAFORO: sem readiness de hoje para medir, a ultima leitura conhecida e a das 18:47 de ontem (score 26) - fica AMARELO por prudencia, sem VERDE confirmado. Nenhuma REGRA DE PARADA acionada: FCrep 45/40/41 nos tres ultimos dias (alerta e 48), sono 7,55 e 7,87 h nas duas ultimas noites (alerta e menos de 6 h), readiness do despertar 88 e 82 nos dois ultimos dias (alerta e menos de 40). Treino de hoje no painel: BRICK Bike 1 h + Corrida 20 min LAP, workout id 1774013303, confirmado no calendario do Garmin para 29/11. Nenhuma atividade registrada hoje ate as 06:15. A natacao NAT-E2 prevista para ontem 28/11 nao consta no Garmin - ontem entrou so a corrida RUN-A2, 13,31 km em 75 min, FC 145/157. PASSO 3: SEMANA_ATUAL confere com o calendario do Garmin para hoje, nada corrigido. PASSO 4: agenda de 30/11 a 20/12 reconferida, 18 agendamentos identicos ao que ja estava no painel, conteudo mantido; semana 18 de 14 a 20/12 continua sem nada agendado. CONFLITO QUE SEGUE ABERTO para o Alex decidir: a semana-padrao diz que terca nao tem corrida, mas o Garmin mantem RUN-RP em terca 01/12 e RUN-A1 em terca 08/12 - nao corrigi sozinho. ||| FECHAMENTO DO DIA as 18:55 BRT, domingo 29/11, semana 15 de 35, ultimo dia da semana e ultimo do bloco BA Preparacao Geral / Alfabetizacao, 140 dias para a prova. NENHUMA ATIVIDADE REGISTRADA HOJE - get_activities_by_date e get_activities_fordate devolveram zero para 29/11, e o relogio JA SINCRONIZOU: get_device_last_used marca o ultimo envio do fenix 8 - 51mm AMOLED hoje as 12:14:02, contra as 00:31:15 que a rodada da manha encontrou. Ou seja, a ausencia de treino nao e falta de sincronizacao: o BRICK Bike 1 h + Corrida 20 min LAP (workout id 1774013303), unica sessao prevista para hoje na SEMANA_ATUAL, NAO consta no Garmin ate as 18:55. DADOS QUE A MANHA NAO TINHA E AGORA EXISTEM, todos medidos: READINESS DO DESPERTAR 37 LOW as 08:35:49 (contexto AFTER_WAKEUP_RESET, feedback HIGH_RECOVERY_NEEDS) - esta e a UNICA leitura de prontidao do dia, nao houve leitura pos-exercicio porque nao houve exercicio, e o campo read estava nulo, por isso foi preenchido agora sem violar a regra de ouro. FATORES do readiness, lidos um por um: sono 56 por cento MODERATE, recuperacao 38 por cento POOR com 39,3 h de recovery time ainda pedidas, carga de treino 94 por cento GOOD, VFC 74 por cento GOOD, historico de estresse 91 por cento GOOD, historico de sono 90 por cento VERY_GOOD. O que derruba a nota e a RECUPERACAO pedida pelo RUN-A2 de ontem (13,31 km, 75 min, FC 145/157), nao um sinal fisiologico ruim: FCrep e VFC estao bem. CORRECAO DA FCrep: a rodada da manha gravou 45, calculada sobre um dia parcial encerrado as 00:31, e ela mesma pediu que o fechamento confirmasse ou corrigisse. get_rhr_day para 29/11 agora devolve 42 - valor corrigido de 45 para 42, dentro da base medida de 40-43. VFC semanal 55, dentro da banda 52-74, status BALANCED (baseline balanceada 54-71); VFC da ultima noite 52, contra 60 na noite anterior. SONO 5,68 h (5h41) com score 71 FAIR - 15,0 por cento profundo, 68,9 por cento leve, 16,1 por cento REM, zero despertares e 1 min acordado, estresse medio de sono 21, SpO2 medio 97 por cento. A janela de sono foi 01:50 as 07:32: foi noite CURTA por hora de deitar tardia, nao por sono picado. Contra 7,55 h com score 92 EXCELLENT na noite anterior. CARGA AGUDA 431 (ATL), contra 510 no fechamento de ontem - queda de 79 pontos, coerente com um dia sem treino. CTL 465, TSB +34, ACWR 0,9 OPTIMAL (38 por cento), training status MAINTAINING_2, VO2max do relogio 50, dentro da faixa 49-53 que confere com o TCPE de esteira de 51,4. Carga cronica otima pedida pelo relogio entre 372 e 697,5. CHECKLIST DA SEMANA 15: 6 de 9 sessoes marcadas - FOR-B 23/11, RUN-0 e NAT-TESTE2 24/11, BIKE-FTP 25/11, FOR-MAX 26/11 e RUN-A2 28/11. SEGUEM EM ABERTO tres: NAT-P3 de 26/11, NAT-E2 de 28/11 e o BRICK de hoje. NADA FOI MARCADO nesta rodada porque nao houve atividade, e nada foi desmarcado. NENHUM TREINO DESLOCADO detectado hoje - nao houve atividade para casar com outro dia. As tres sessoes em aberto da semana sao de natacao (duas) e o brick de hoje; se alguma delas for feita ate 3 dias depois do dia prescrito, o painel marca sozinho a etiqueta movido. NADA ACRESCENTADO EM NOTAS: a regra de treino fora do plano vale para atividade em dia off ou sem sessao prevista, e hoje nao houve atividade nenhuma. Nada acrescentado em ATIVIDADES pelo mesmo motivo; o bloco foi apenas podado para a janela de 60 dias (corte em 30/09), saindo a unica entrada de 29/09 - de 71 para 70 itens. CRITERIOS DE PARADA, verificacao literal: (1) FCrep igual ou acima de 48 por tres dias - NAO, as tres ultimas medidas sao 41 (27/11), 40 (28/11) e 42 (29/11), todas na base; (2) sono abaixo de 6 h por duas noites - NAO, a de hoje tem 5,68 h e esta abaixo de 6, mas a anterior teve 7,55 h, logo e UMA noite curta, nao duas; se a noite de 29 para 30/11 tambem ficar abaixo de 6 h, o criterio dispara amanha; (3) readiness do despertar abaixo de 40 por dois dias - NAO, 88 em 28/11 e 37 hoje, logo UM dia, nao dois; se o despertar de amanha vier abaixo de 40, o criterio dispara. NENHUM LIMIAR DISPAROU, mas dois dos tres estao a um dia de disparar - registro isso como fato, sem recomendacao. NAO SOU MEDICO NEM NUTRICIONISTA NEM TREINADOR - a decisao sobre fazer ou remarcar o brick e sobre a hora de deitar e do Alex.",
+  "auto": true
+ },
+ {
+  "date": "2026-11-30",
+  "read": null,
+  "rhr": 46,
+  "hrv": null,
+  "sleep": null,
+  "acute": null,
+  "natM": null,
+  "natT": null,
+  "bikeK": null,
+  "bikeT": null,
+  "runK": null,
+  "runT": null,
+  "obs": "RODADA DA MANHA as 06:15 BRT, segunda, semana 16 de 35, primeiro dia da semana e primeiro do bloco B Base Especifica, 139 dias para a prova. RELOGIO SINCRONIZADO POR ULTIMO as 02:53:29 de hoje (get_device_last_used, fenix 8 - 51mm AMOLED), ou seja ANTES de o despertar fechar: readiness, sono, VFC e carga aguda de hoje vieram VAZIOS (get_training_readiness e get_morning_training_readiness sem dado, get_sleep_summary vazio, get_training_load_trend sem linha para 30/11) - ficam NULOS aqui e o fechamento das 19h captura. FCrep de hoje SAIU: 46 bpm, 4 acima de ontem (42) e acima da base de 40-43, mas abaixo do alerta de 48. Semaforo desta manha lido no dado de ONTEM ao despertar (AFTER_WAKEUP_RESET de 29/11): readiness 37 LOW, HIGH_RECOVERY_NEEDS, recovery 39,3 h, sono 5,68 h FAIR, VFC semanal 55 GOOD, carga aguda 431 e ACWR 0,9 OPTIMAL. Domingo 29/11 fechou SEM atividade no Garmin e nenhuma atividade foi registrada hoje ate as 06:15. Semana conferida contra o calendario do Garmin: SEMANA_ATUAL (30/11 a 06/12) e AGENDA_FUTURA (semanas 17 e 18) batem com os 9 e 18 agendamentos lidos, nada corrigido e nenhuma duplicata. Corrida em terca 01/12 (RUN-RP) e intencional pela regra confirmada pelo Alex em 31/10, nao e conflito.",
+  "auto": true
  }
 ];
-var LOG_AUTO_UPDATED = "26/11/2026 18:55";
+var LOG_AUTO_UPDATED = "30/11/2026 06:15";
 /* ==== FIM DADOS AUTOMATICOS ==== */
 
 /* ==== INICIO CHECKLIST DA SEMANA - NAO EDITAR A MAO ====
    Chave: "AAAA-MM-DD|indice". Valor: "auto" (detectado no Garmin) ou "manual". */
-var SESS_DONE ={"2026-08-18|0":"auto","2026-08-20|0":"auto","2026-08-22|0":"auto","2026-08-23|0":"auto","2026-08-24|0":"auto","2026-08-24|1":"auto","2026-08-26|0":"auto","2026-08-27|0":"auto","2026-08-28|0":"auto","2026-08-29|0":"auto","2026-08-29|1":"auto","2026-08-30|0":"auto","2026-08-31|0":"auto","2026-08-31|1":"auto","2026-09-01|0":"auto","2026-09-05|0":"auto","2026-09-05|1":"auto","2026-09-06|0":"auto","2026-09-07|1":"manual","2026-09-12|0":"auto","2026-09-13|0":"auto","2026-09-14|0":"auto","2026-09-14|1":"auto","2026-09-15|0":"auto","2026-09-15|1":"auto","2026-09-16|0":"auto","2026-09-17|0":"auto","2026-09-17|1":"auto","2026-09-19|0":"auto","2026-09-20|0":"auto","2026-09-23|0":"auto","2026-09-24|0":"auto","2026-09-26|0":"auto","2026-09-26|1":"auto","2026-09-27|0":"auto","2026-09-28|0":"auto","2026-09-28|1":"auto","2026-09-29|0":"auto","2026-09-30|0":"auto","2026-09-30|1":"manual","2026-10-02|0":"auto","2026-10-05|0":"auto","2026-10-08|0":"auto","2026-10-10|0":"manual","2026-10-10|1":"auto","2026-10-12|0":"auto","2026-10-17|0":"auto","2026-10-18|0":"manual","2026-10-19|1":"auto","2026-10-20|0":"auto","2026-10-19|0":"manual","2026-10-21|0":"auto","2026-10-21|1":"auto","2026-10-22|0":"auto","2026-10-22|1":"auto","2026-10-24|0":"auto","2026-10-25|0":"manual","2026-10-27|0":"auto","2026-10-27|1":"auto","2026-10-28|0":"auto","2026-10-29|0":"auto","2026-10-29|1":"auto","2026-10-31|0":"auto","2026-11-01|0":"auto","2026-11-02|0":"auto","2026-11-03|0":"auto","2026-11-03|1":"auto","2026-11-04|0":"auto","2026-11-03|2":"manual","2026-11-08|0":"auto","2026-11-09|0":"auto","2026-11-09|1":"auto","2026-11-10|0":"auto","2026-11-10|1":"auto","2026-11-11|0":"auto","2026-11-12|0":"auto","2026-11-15|0":"auto","2026-11-16|0":"auto","2026-11-16|1":"auto","2026-11-17|0":"auto","2026-11-18|0":"auto","2026-11-19|0":"auto","2026-11-17|1":"auto","2026-11-19|1":"manual","2026-11-23|0":"auto","2026-11-24|0":"auto","2026-11-24|1":"auto","2026-11-25|0":"auto","2026-11-26|0":"auto"};
+var SESS_DONE ={"2026-08-18|0":"auto","2026-08-20|0":"auto","2026-08-22|0":"auto","2026-08-23|0":"auto","2026-08-24|0":"auto","2026-08-24|1":"auto","2026-08-26|0":"auto","2026-08-27|0":"auto","2026-08-28|0":"auto","2026-08-29|0":"auto","2026-08-29|1":"auto","2026-08-30|0":"auto","2026-08-31|0":"auto","2026-08-31|1":"auto","2026-09-01|0":"auto","2026-09-05|0":"auto","2026-09-05|1":"auto","2026-09-06|0":"auto","2026-09-07|1":"manual","2026-09-12|0":"auto","2026-09-13|0":"auto","2026-09-14|0":"auto","2026-09-14|1":"auto","2026-09-15|0":"auto","2026-09-15|1":"auto","2026-09-16|0":"auto","2026-09-17|0":"auto","2026-09-17|1":"auto","2026-09-19|0":"auto","2026-09-20|0":"auto","2026-09-23|0":"auto","2026-09-24|0":"auto","2026-09-26|0":"auto","2026-09-26|1":"auto","2026-09-27|0":"auto","2026-09-28|0":"auto","2026-09-28|1":"auto","2026-09-29|0":"auto","2026-09-30|0":"auto","2026-09-30|1":"manual","2026-10-02|0":"auto","2026-10-05|0":"auto","2026-10-08|0":"auto","2026-10-10|0":"manual","2026-10-10|1":"auto","2026-10-12|0":"auto","2026-10-17|0":"auto","2026-10-18|0":"manual","2026-10-19|1":"auto","2026-10-20|0":"auto","2026-10-19|0":"manual","2026-10-21|0":"auto","2026-10-21|1":"auto","2026-10-22|0":"auto","2026-10-22|1":"auto","2026-10-24|0":"auto","2026-10-25|0":"manual","2026-10-27|0":"auto","2026-10-27|1":"auto","2026-10-28|0":"auto","2026-10-29|0":"auto","2026-10-29|1":"auto","2026-10-31|0":"auto","2026-11-01|0":"auto","2026-11-02|0":"auto","2026-11-03|0":"auto","2026-11-03|1":"auto","2026-11-04|0":"auto","2026-11-03|2":"manual","2026-11-08|0":"auto","2026-11-09|0":"auto","2026-11-09|1":"auto","2026-11-10|0":"auto","2026-11-10|1":"auto","2026-11-11|0":"auto","2026-11-12|0":"auto","2026-11-15|0":"auto","2026-11-16|0":"auto","2026-11-16|1":"auto","2026-11-17|0":"auto","2026-11-18|0":"auto","2026-11-19|0":"auto","2026-11-17|1":"auto","2026-11-19|1":"manual","2026-11-23|0":"auto","2026-11-24|0":"auto","2026-11-24|1":"auto","2026-11-25|0":"auto","2026-11-26|0":"auto","2026-11-28|0":"auto"};
 /* ==== FIM CHECKLIST DA SEMANA ==== */
 
 /* ==== INICIO ANOTACOES - NAO EDITAR A MAO ====
@@ -2939,7 +3003,7 @@ var NOTAS = {
 };
 /* ==== FIM ANOTACOES ==== */
 
-var RACE=new Date(2027,3,18), START=new Date(2026,7,17), TOTAL_WEEKS=35, TODAY=new Date(2026,10,26);
+var RACE=new Date(2027,3,18), START=new Date(2026,7,17), TOTAL_WEEKS=35, TODAY=new Date(2026,10,30);
 
 var SECOES=[
  ["s-visao","01","Visão geral"],["s-atual","02","Hoje"],["s-trilhas","03","As três trilhas"],
@@ -5530,9 +5594,200 @@ var SEMANAS_FEITAS=[
     "s": []
    }
   ]
+ },
+ {
+  "sem": 15,
+  "ini": "2026-11-23",
+  "fim": "2026-11-29",
+  "alvo": 7,
+  "dias": [
+   {
+    "date": "2026-11-23",
+    "dow": "Seg",
+    "s": [
+     {
+      "t": "f",
+      "n": "FOR-B · Tronco, Ombro e Core",
+      "o": "força de tronco e ombro na volta da viagem; a natação da semana começa na terça, com o teste de CSS",
+      "det": [
+       "<b>Rotação externa de ombro com elástico</b> 3x15 · pausa 45 s",
+       "<b>Remada unilateral com halter</b> 3x10 · pausa 75 s",
+       "<b>Puxada alta ou barra fixa assistida</b> 3x8 · pausa 90 s",
+       "<b>Flexão de braço</b> 3x12 · pausa 60 s",
+       "<b>Desenvolvimento de ombro em pé</b> 3x10 · pausa 75 s",
+       "<b>Farmers carry 40 m</b> 3 séries · pausa 75 s",
+       "<b>Prancha frontal 45 s e lateral 30 s cada lado</b> 3 séries · pausa 45 s",
+       "<b>Pallof press anti-rotação</b> 3x10 · pausa 45 s",
+       "FOR-B base na volta da viagem, sem carga de perna. O painel estima 42 min",
+       "<b>Confere com o workout 703 FOR-B · Tronco, Ombro e Core (v2)</b> agendado no Garmin (id 1698840822)"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-11-24",
+    "dow": "Ter",
+    "s": [
+     {
+      "t": "r",
+      "n": "RUN-0 · Retomada Z1/Z2 35 min",
+      "o": "primeira corrida depois da viagem; sem força na véspera do BIKE-FTP",
+      "det": [
+       "<b>5 min de aquecimento</b> (sem alvo de FC)",
+       "<b>25 min de corrida a 115-140 bpm</b>",
+       "<b>5 min de desaquecimento</b>",
+       "<b>Total 35 min.</b> Primeira corrida depois da viagem, leve. A terça não tem força porque a quarta é o BIKE-FTP",
+       "<b>Confere com o workout 703 RUN-0 · Retomada Z1/Z2 35min</b> agendado no Garmin (id 1666536253)"
+      ]
+     },
+     {
+      "t": "n",
+      "n": "NAT-TESTE2 · CSS 400+200 (piscina de 50 m)",
+      "o": "reteste do CSS antecipado de 08/12 para a terça, a pedido dele, para ser feito na piscina de 50 m",
+      "det": [
+       "<b>Aquecimento de 400 m</b>, completo e sem pressa, terminando com 4x25 progressivos · em piscina de 50 m são 8 piscinas",
+       "<b>Descanso TOTAL de 3 min</b> parado na borda — o teste começa depois dele",
+       "<b>TESTE 1 · 400 m</b> em ritmo máximo sustentável, saída constante · conte as 8 piscinas; se o relógio apitar antes, ignore e termine · anote o tempo",
+       "<b>Recuperação de 5 min</b> — faz parte do protocolo, encurtar invalida o teste",
+       "<b>TESTE 2 · 200 m</b> (4 piscinas), mesmo protocolo · anote o tempo",
+       "<b>Volta à calma de 200 m</b>, solta, alternando nados",
+       "<b>CSS por 100 m = (tempo dos 400 − tempo dos 200) ÷ 2.</b> Valor vigente: 2:36,3/100 m, medido em 20/10 (400 m em 9:55,0 e 200 m em 4:42,4)",
+       "<b>Nado real:</b> os passos somam 400+400+200+200 = 1.200 m; o Garmin estima 1.680 m — vale a soma dos passos",
+       "<b>Por que agora:</b> em 11/11 os 6x100 m do NAT-E2 saíram entre 2:08 e 2:16/100 m com 25 s de pausa, bem abaixo do alvo de 2:36; série com pausa não é CSS, o teste é que mede. Os alvos de NAT-C e NAT-P são recalibrados depois dele. Véspera do BIKE-FTP: a corrida do dia é o RUN-0 leve",
+       "<b>Confere com o workout 703 NAT-TESTE2 · CSS 400+200 (piscina 50m)</b> agendado no Garmin (id 1681307336)"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-11-25",
+    "dow": "Qua",
+    "tag": "hard",
+    "s": [
+     {
+      "t": "b",
+      "n": "BIKE-FTP · Teste 20 min em potência (rolo)",
+      "o": "reteste de 8 semanas depois do de 30/09",
+      "det": [
+       "<b>15 min de aquecimento</b> a 80-105 W / FC 90-115, cadência 85-95 rpm. Faça o <b>spindown do rolo antes</b> e pareie o rolo ao relógio como sensor de potência (uma atividade só)",
+       "<b>3x (1 min a 120-150 W + 2 min soltos a 70-100 W)</b> para abrir a perna",
+       "<b>5 min de recuperação completa</b> a 70-100 W, com água e ventilador",
+       "<b>TESTE: 20 min na maior potência média que você sustenta os 20 min inteiros.</b> O workout não traz alvo de potência neste passo. Erro clássico: sair forte demais — nos primeiros 5 min tem que parecer que dá para fazer mais",
+       "<b>10 min de volta à calma</b> a 65-95 W / FC 85-110",
+       "<b>FTP = média dos 20 min x 0,90</b> (regra do plano). Referência de 30/09: 20 min a 168 W de média, FC cerca de 123, FTP de 152 W pela regra; em 23/09 o teste parou aos 10 min por pane no rolo. O FTP de 230-245 W cadastrado no Garmin é falso: ignore as zonas de potência do relógio",
+       "<b>Sem força na véspera:</b> terça 24/11 só tem RUN-0. É o reteste de 8 semanas depois do de 30/09. O Garmin estima 59 min (3.540 s) para o workout",
+       "<b>Confere com o workout 703 BIKE-FTP · Teste 20min POTENCIA+FC (rolo)</b> agendado no Garmin (id 1700620063)"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-11-26",
+    "dow": "Qui",
+    "s": [
+     {
+      "t": "f",
+      "n": "FOR-MAX · Pernas e Cadeia Posterior",
+      "o": "a força progride pela trava de 15/11: FOR-MAX no lugar do FOR-A, no dia seguinte ao BIKE-FTP",
+      "det": [
+       "<b>Agachamento livre</b> 4x5 a 80-85% de 1RM · pausa 180 s",
+       "<b>Levantamento terra romeno</b>, pesado, 4x5 · pausa 180 s",
+       "<b>Afundo búlgaro com halteres</b> 3x8 · pausa 120 s",
+       "<b>Elevação de panturrilha em pé com carga</b> 4x8 · pausa 90 s",
+       "<b>Flexão nórdica ou mesa flexora excêntrica</b> 3x6 · pausa 120 s",
+       "<b>Prancha frontal e lateral</b> 3 séries · pausa 60 s",
+       "<b>Trava de 15/11:</b> força 2 de 2 na semana 13 → progride. Fica na quinta, depois do BIKE-FTP de quarta. O Garmin não traz duração; estimo 57 min pelas séries e pausas (conta minha). <b>Semana 15 provisória</b>",
+       "<b>Confere com o workout 703 FOR-MAX · Pernas e Cadeia Posterior (v2)</b> agendado no Garmin (id 1698840890)"
+      ]
+     },
+     {
+      "t": "n",
+      "n": "NAT-P3 · Ritmo de Prova 1.300 m",
+      "o": "entrada do ritmo de prova",
+      "det": [
+       "<b>200 m de aquecimento</b> solto, 4x25 progressivos no fim · <b>PAUSA 45 s</b> parado",
+       "<b>100 m de largada simulada</b>, um pouco acima do ritmo; NÃO pare no fim",
+       "<b>800 m contínuos em ritmo de prova</b>, sem parar; fácil demais nos primeiros 300 m; respiração bilateral; levante os olhos 2 vezes a cada 100 m",
+       "<b>100 m finais</b> acelerando até o CSS · <b>PAUSA 30 s</b> parado: anote o tempo dos 800 m",
+       "<b>100 m de volta à calma</b>; anote como estava o ombro",
+       "<b>Nado real: 1.300 m</b> (200+100+800+100+100); o Garmin estima 1.375 m. Os 1.000 m do meio são sem pausa de propósito",
+       "Referência de 08/11: 750 m em águas abertas em 19:13 = 2:33,7/100 m",
+       "<b>Confere com o workout 703 NAT-P3 · Ritmo de Prova 1300m (pausas)</b> agendado no Garmin (id 1702724669)"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-11-27",
+    "dow": "Sex",
+    "tag": "off",
+    "s": []
+   },
+   {
+    "date": "2026-11-28",
+    "dow": "Sab",
+    "s": [
+     {
+      "t": "r",
+      "n": "RUN-A2 · Longo Z2 75 min",
+      "o": "a corrida progride (decisão dele em 15/11): longo em Z2 estrito, teto 150",
+      "det": [
+       "<b>10 min de aquecimento</b> em Z1, FC 105-132",
+       "<b>60 min em Z2 estrito, FC 130-150.</b> Histórico de estourar o teto: se passar de 150, caminhe. Cadência de 155 ou mais quando lembrar",
+       "<b>5 min de volta à calma</b> em Z1, FC 105-130",
+       "<b>Total 75 min.</b> Referência: 24/10, bloco Z2 de 60 min a 5:35/km com FC 147",
+       "<b>Atenção:</b> a corrida do brick de 15/11 saiu com FC média 152 e 159 nos 3 km finais, acima do teto de 150 do Z2",
+       "<b>Semana 15 provisória:</b> depende de como a semana 14 e a volta da viagem (20 a 22/11) saírem. Entra no lugar do RUN-A1 de 45 min; o último RUN-A2 feito foi o de 24/10",
+       "<b>Confere com o workout 703 RUN-A2 · Longo Z2 75min</b> agendado no Garmin (id 1666533679)"
+      ]
+     },
+     {
+      "t": "n",
+      "n": "NAT-E2 · Economia 1.800 m",
+      "o": "economia de braçada",
+      "det": [
+       "<b>300 m de aquecimento</b> em crawl suave, expirando dentro da água · <b>PAUSA 30 s</b> parado na borda",
+       "<b>4x 50 m de CONTAGEM BASE</b>, 15 s parado; conte as braçadas de cada piscina e anote",
+       "<b>PAUSA 45 s</b> entre blocos (com os 15 s do último 50, são 60 s); confira a contagem base antes de seguir",
+       "<b>10x 50 m com UMA braçada a menos</b> que a base, no mesmo tempo, 20 s parado; foco externo: empurrar a água para trás",
+       "<b>PAUSA 60 s</b> entre blocos (com os 20 s do último 50, são 80 s) — a maior pausa, porque vem o teste real",
+       "<b>6x 100 m em nado completo</b> mantendo a contagem reduzida, 25 s parado",
+       "<b>200 m de soltura</b>. Anote contagem base e contagem final",
+       "<b>Nado real: 1.800 m</b> (300+200+500+600+200); o Garmin estima 2.345 m. O alvo é braçada, não tempo",
+       "<b>Semana 15 provisória:</b> depende de como a semana 14 e a volta da viagem (20 a 22/11) saírem",
+       "<b>Confere com o workout 703 NAT-E2 · Economia 1800m (pausas)</b> agendado no Garmin (id 1702724141)"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-11-29",
+    "dow": "Dom",
+    "s": [
+     {
+      "t": "b",
+      "n": "BRICK · Bike 1 h + Corrida 20 min (LAP)",
+      "o": "dose do plano, avanço no botão",
+      "det": [
+       "<b>AQUECIMENTO 10 MIN</b> a 90-112 bpm / 70-110 W — avança sozinho",
+       "<b>BIKE — ALVO 50 MIN</b> (1 h de bike no total), cerca de 23 km no seu ritmo de rua. 112-132 bpm, cadência 85-90 rpm. Nos últimos 5 min: posição de prova e cadência 95",
+       "<b>CORRIDA — primeiros 5 min</b> a 120-145 bpm, avança sozinho",
+       "<b>CORRIDA — ALVO 15 MIN</b> (20 min no total), cerca de 2,7 km, Z2 a 130-150 bpm",
+       "<b>SOLTURA 1 MIN</b> e o treino fecha sozinho",
+       "<b>A DOSE É DO PLANO, O AVANÇO É SEU.</b> Os passos principais só passam quando você aperta LAP — se o tempo do alvo fechar e você ainda não chegou no ponto de largar a bike, siga e aperte aos 61, 62, 63 min, onde for",
+       "<b>Quatro apertos:</b> LAP para encerrar a bike · o relógio entra sozinho na transição · LAP ao começar a correr · LAP para encerrar a corrida",
+       "<b>A soltura final é por tempo e fecha o treino sozinha</b> — não precisa apertar mais nada",
+       "<b>ANOTE o pace do bloco de corrida</b> — é o seu custo de brick. Marco de 25/10 a bater: <b>5:28/km com FC 147</b>",
+       "<b>Cadência alvo 158-165 spm</b>; você está em 153",
+       "<b>Confere com o workout 703 BRICK · Bike 1h + Corrida 20min (LAP)</b> agendado no Garmin (id 1774013303)"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ];
-var SEMANAS_FEITAS_UPDATED = "22/11/2026 - semana 14 (16/11 a 22/11) arquivada pelo fechamento semanal, com todos os det. Alvo 6,7 h; prescrito 375 min (6,25 h); realizado 342,0 min = 5,70 h (85 por cento do alvo, 91 por cento do prescrito), em 7 de 8 sessoes. Feitas: NAT-C3 e FOR-A em 16/11, RUN-RP 3x3 km em 17/11, REGEN-B3 em 18/11, FOR-B em 19/11, NAT-P3 deslocada de 17/11 para 19/11, e o BRICK-B1L deslocado de 19/11 para 20/11 (este ultimo registrado APENAS pelas fotos do relogio - nunca sincronizou com o Garmin). Nao feita: NAT-E2 Economia 1.800 m de 18/11. Folga de viagem em 20, 21 e 22/11 conforme a reorganizacao de 09/11. Anterior: 15/11/2026 - semana 13 (09/11 a 15/11) arquivada pelo fechamento semanal. Alvo 10,0 h; prescrito 425 min (7,08 h, semana de recuperacao); realizado 491,7 min = 8,19 h no Garmin (82 por cento do alvo, 116 por cento do prescrito): 3 natacoes (aula do professor em 09/11 no lugar do NAT-C3, NAT-E2 deslocado de 10/11 para 11/11, natacao de 1.650 m em 13/11 no lugar do NAT-P3 de 12/11), RUN-RP 3x3 km em...";
+var SEMANAS_FEITAS_UPDATED = "29/11/2026 - semana 15 (23/11 a 29/11) arquivada pelo fechamento semanal, com todos os det. 15 semanas no array, nenhuma apagada";
 /* ==== FIM SEMANAS ARQUIVADAS ==== */
 
 /* ==== INICIO SEMANA EM CURSO - NAO EDITAR A MAO ====
@@ -5550,93 +5805,30 @@ var SEMANAS_FEITAS_UPDATED = "22/11/2026 - semana 14 (16/11 a 22/11) arquivada p
    `det` e OPCIONAL: sem ele o painel mostra um aviso de que nao foi gerado. */
 var SEMANA_ATUAL=[
  {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "dow": "Seg",
   "s": [
    {
-    "t": "f",
-    "n": "FOR-B · Tronco, Ombro e Core",
-    "o": "força de tronco e ombro na volta da viagem; a natação da semana começa na terça, com o teste de CSS",
+    "t": "n",
+    "n": "NAT-C2b · Ritmo Crítico 1.700 m (CSS 2:36)",
+    "o": "versão cheia do ritmo crítico, alvo 2:36",
     "det": [
-     "<b>Rotação externa de ombro com elástico</b> 3x15 · pausa 45 s",
-     "<b>Remada unilateral com halter</b> 3x10 · pausa 75 s",
-     "<b>Puxada alta ou barra fixa assistida</b> 3x8 · pausa 90 s",
-     "<b>Flexão de braço</b> 3x12 · pausa 60 s",
-     "<b>Desenvolvimento de ombro em pé</b> 3x10 · pausa 75 s",
-     "<b>Farmers carry 40 m</b> 3 séries · pausa 75 s",
-     "<b>Prancha frontal 45 s e lateral 30 s cada lado</b> 3 séries · pausa 45 s",
-     "<b>Pallof press anti-rotação</b> 3x10 · pausa 45 s",
-     "FOR-B base na volta da viagem, sem carga de perna. O painel estima 42 min",
-     "<b>Confere com o workout 703 FOR-B · Tronco, Ombro e Core (v2)</b> agendado no Garmin (id 1698840822)"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-24",
-  "dow": "Ter",
-  "s": [
-   {
-    "t": "r",
-    "n": "RUN-0 · Retomada Z1/Z2 35 min",
-    "o": "primeira corrida depois da viagem; sem força na véspera do BIKE-FTP",
-    "det": [
-     "<b>5 min de aquecimento</b> (sem alvo de FC)",
-     "<b>25 min de corrida a 115-140 bpm</b>",
-     "<b>5 min de desaquecimento</b>",
-     "<b>Total 35 min.</b> Primeira corrida depois da viagem, leve. A terça não tem força porque a quarta é o BIKE-FTP",
-     "<b>Confere com o workout 703 RUN-0 · Retomada Z1/Z2 35min</b> agendado no Garmin (id 1666536253)"
+     "<b>300 m de aquecimento</b>: 200 solto + 100 progressivo terminando no ritmo da série (2:36 por 100) · <b>PAUSA 30 s</b> parado na borda",
+     "<b>4x 50 m de ativação</b> progressiva, 15 s parado; o quarto já no ritmo alvo, <b>1:18 nos 50 m</b>",
+     "<b>PAUSA 60 s</b> antes da série principal — com os 15 s do último 50, são 75 s parado",
+     "<b>8x 100 m em 2:36</b>, 20 s parado entre eles; o oitavo tem que sair no mesmo tempo do primeiro (se cair mais de 5 s, saiu rápido demais)",
+     "<b>100 m bem solto</b>, alternando nados (recuperação ativa de propósito) · <b>PAUSA 30 s</b> parado",
+     "<b>3x 200 m em 5:13</b>, 35 s parado entre eles · <b>200 m de soltura</b>. Anote o 1o e o 8o cem e os três 200",
+     "<b>Nado real: 2.200 m</b> (300+200+800+100+600+200). O nome diz 1.700 m e o Garmin estima 2.645 m — vale a soma dos passos; alvo 2:36 (CSS remedido em 20/10: 2:36,3)",
+     "<b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11. O alvo de 2:36 vale até o NAT-TESTE2 de terça 24/11; se o CSS mudar, este treino é recalibrado",
+     "<b>ALVO DEFASADO:</b> o texto deste workout foi calibrado no CSS de 20/10 (2:36/100 m). O <b>CSS medido em 24/11 e 2:23,8/100 m</b> - no ritmo novo os alvos seriam <b>2:24/100 m</b> e <b>4:48/200 m</b>. Recriar o workout e decisao do Alex",
+     "<b>Confere com o workout 703 NAT-C2b · Ritmo Critico 1700m (CSS 2:36)</b> agendado no Garmin (id 1743020174)"
     ]
    },
    {
-    "t": "n",
-    "n": "NAT-TESTE2 · CSS 400+200 (piscina de 50 m)",
-    "o": "reteste do CSS antecipado de 08/12 para a terça, a pedido dele, para ser feito na piscina de 50 m",
-    "det": [
-     "<b>Aquecimento de 400 m</b>, completo e sem pressa, terminando com 4x25 progressivos · em piscina de 50 m são 8 piscinas",
-     "<b>Descanso TOTAL de 3 min</b> parado na borda — o teste começa depois dele",
-     "<b>TESTE 1 · 400 m</b> em ritmo máximo sustentável, saída constante · conte as 8 piscinas; se o relógio apitar antes, ignore e termine · anote o tempo",
-     "<b>Recuperação de 5 min</b> — faz parte do protocolo, encurtar invalida o teste",
-     "<b>TESTE 2 · 200 m</b> (4 piscinas), mesmo protocolo · anote o tempo",
-     "<b>Volta à calma de 200 m</b>, solta, alternando nados",
-     "<b>CSS por 100 m = (tempo dos 400 − tempo dos 200) ÷ 2.</b> Valor vigente: 2:36,3/100 m, medido em 20/10 (400 m em 9:55,0 e 200 m em 4:42,4)",
-     "<b>Nado real:</b> os passos somam 400+400+200+200 = 1.200 m; o Garmin estima 1.680 m — vale a soma dos passos",
-     "<b>Por que agora:</b> em 11/11 os 6x100 m do NAT-E2 saíram entre 2:08 e 2:16/100 m com 25 s de pausa, bem abaixo do alvo de 2:36; série com pausa não é CSS, o teste é que mede. Os alvos de NAT-C e NAT-P são recalibrados depois dele. Véspera do BIKE-FTP: a corrida do dia é o RUN-0 leve",
-     "<b>Confere com o workout 703 NAT-TESTE2 · CSS 400+200 (piscina 50m)</b> agendado no Garmin (id 1681307336)"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-25",
-  "dow": "Qua",
-  "tag": "hard",
-  "s": [
-   {
-    "t": "b",
-    "n": "BIKE-FTP · Teste 20 min em potência (rolo)",
-    "o": "reteste de 8 semanas depois do de 30/09",
-    "det": [
-     "<b>15 min de aquecimento</b> a 80-105 W / FC 90-115, cadência 85-95 rpm. Faça o <b>spindown do rolo antes</b> e pareie o rolo ao relógio como sensor de potência (uma atividade só)",
-     "<b>3x (1 min a 120-150 W + 2 min soltos a 70-100 W)</b> para abrir a perna",
-     "<b>5 min de recuperação completa</b> a 70-100 W, com água e ventilador",
-     "<b>TESTE: 20 min na maior potência média que você sustenta os 20 min inteiros.</b> O workout não traz alvo de potência neste passo. Erro clássico: sair forte demais — nos primeiros 5 min tem que parecer que dá para fazer mais",
-     "<b>10 min de volta à calma</b> a 65-95 W / FC 85-110",
-     "<b>FTP = média dos 20 min x 0,90</b> (regra do plano). Referência de 30/09: 20 min a 168 W de média, FC cerca de 123, FTP de 152 W pela regra; em 23/09 o teste parou aos 10 min por pane no rolo. O FTP de 230-245 W cadastrado no Garmin é falso: ignore as zonas de potência do relógio",
-     "<b>Sem força na véspera:</b> terça 24/11 só tem RUN-0. É o reteste de 8 semanas depois do de 30/09. O Garmin estima 59 min (3.540 s) para o workout",
-     "<b>Confere com o workout 703 BIKE-FTP · Teste 20min POTENCIA+FC (rolo)</b> agendado no Garmin (id 1700620063)"
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-26",
-  "dow": "Qui",
-  "s": [
-   {
     "t": "f",
     "n": "FOR-MAX · Pernas e Cadeia Posterior",
-    "o": "a força progride pela trava de 15/11: FOR-MAX no lugar do FOR-A, no dia seguinte ao BIKE-FTP",
+    "o": "força máxima de perna na segunda, com cinco dias de folga antes da prova de domingo",
     "det": [
      "<b>Agachamento livre</b> 4x5 a 80-85% de 1RM · pausa 180 s",
      "<b>Levantamento terra romeno</b>, pesado, 4x5 · pausa 180 s",
@@ -5644,49 +5836,29 @@ var SEMANA_ATUAL=[
      "<b>Elevação de panturrilha em pé com carga</b> 4x8 · pausa 90 s",
      "<b>Flexão nórdica ou mesa flexora excêntrica</b> 3x6 · pausa 120 s",
      "<b>Prancha frontal e lateral</b> 3 séries · pausa 60 s",
-     "<b>Trava de 15/11:</b> força 2 de 2 na semana 13 → progride. Fica na quinta, depois do BIKE-FTP de quarta. O Garmin não traz duração; estimo 57 min pelas séries e pausas (conta minha). <b>Semana 15 provisória</b>",
+     "<b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11. O Garmin não traz duração; estimo 57 min pelas séries e pausas (conta minha)",
      "<b>Confere com o workout 703 FOR-MAX · Pernas e Cadeia Posterior (v2)</b> agendado no Garmin (id 1698840890)"
-    ]
-   },
-   {
-    "t": "n",
-    "n": "NAT-P3 · Ritmo de Prova 1.300 m",
-    "o": "entrada do ritmo de prova",
-    "det": [
-     "<b>200 m de aquecimento</b> solto, 4x25 progressivos no fim · <b>PAUSA 45 s</b> parado",
-     "<b>100 m de largada simulada</b>, um pouco acima do ritmo; NÃO pare no fim",
-     "<b>800 m contínuos em ritmo de prova</b>, sem parar; fácil demais nos primeiros 300 m; respiração bilateral; levante os olhos 2 vezes a cada 100 m",
-     "<b>100 m finais</b> acelerando até o CSS · <b>PAUSA 30 s</b> parado: anote o tempo dos 800 m",
-     "<b>100 m de volta à calma</b>; anote como estava o ombro",
-     "<b>Nado real: 1.300 m</b> (200+100+800+100+100); o Garmin estima 1.375 m. Os 1.000 m do meio são sem pausa de propósito",
-     "Referência de 08/11: 750 m em águas abertas em 19:13 = 2:33,7/100 m",
-     "<b>Confere com o workout 703 NAT-P3 · Ritmo de Prova 1300m (pausas)</b> agendado no Garmin (id 1702724669)"
     ]
    }
   ]
  },
  {
-  "date": "2026-11-27",
-  "dow": "Sex",
-  "tag": "off",
-  "s": []
- },
- {
-  "date": "2026-11-28",
-  "dow": "Sab",
+  "date": "2026-12-01",
+  "dow": "Ter",
   "s": [
    {
     "t": "r",
-    "n": "RUN-A2 · Longo Z2 75 min",
-    "o": "a corrida progride (decisão dele em 15/11): longo em Z2 estrito, teto 150",
+    "n": "RUN-A1 · Z2 50 min + Cadência 158-165",
+    "o": "o RUN-RP saiu: a prova de domingo e controlada no ritmo de prova e passa a ser a sessao de ritmo da semana. Entra Z2 com blocos de cadencia, que e o marcador parado em 151,5 spm",
     "det": [
      "<b>10 min de aquecimento</b> em Z1, FC 105-132",
-     "<b>60 min em Z2 estrito, FC 130-150.</b> Histórico de estourar o teto: se passar de 150, caminhe. Cadência de 155 ou mais quando lembrar",
-     "<b>5 min de volta à calma</b> em Z1, FC 105-130",
-     "<b>Total 75 min.</b> Referência: 24/10, bloco Z2 de 60 min a 5:35/km com FC 147",
-     "<b>Atenção:</b> a corrida do brick de 15/11 saiu com FC média 152 e 159 nos 3 km finais, acima do teto de 150 do Z2",
-     "<b>Semana 15 provisória:</b> depende de como a semana 14 e a volta da viagem (20 a 22/11) saírem. Entra no lugar do RUN-A1 de 45 min; o último RUN-A2 feito foi o de 24/10",
-     "<b>Confere com o workout 703 RUN-A2 · Longo Z2 75min</b> agendado no Garmin (id 1666533679)"
+     "<b>6x 2 min com CADÊNCIA 158-165 spm</b> no MESMO ritmo: passada mais curta e mais frequente, nao e para correr mais rapido",
+     "<b>3 min de recuperacao</b> entre os blocos em Z2, FC 130-150, cadencia livre",
+     "<b>5 min de volta a calma</b> em Z1, FC 105-130",
+     "<b>Duracao estimada pelo Garmin: 45 min</b> (10 + 6 blocos de 5 + 5)",
+     "<b>Por que esta sessao volta:</b> a cadencia media dos blocos de 3 km de 17/11 ficou entre 152 e 157 spm, abaixo do alvo de 158-165, e a media da sessao inteira foi 150 spm",
+     "Base do alvo: Heiderscheit 2011 mediu 20 por cento menos absorcao de energia no joelho com mais 5 por cento de cadencia; os 175-180 nunca fizeram sentido para 1,90 m em Z2",
+     "<b>Confere com o workout 703 RUN-A1 · Z2 50min + Cadencia 158-165</b> agendado no Garmin (id 1666533088)"
     ]
    },
    {
@@ -5701,36 +5873,120 @@ var SEMANA_ATUAL=[
      "<b>PAUSA 60 s</b> entre blocos (com os 20 s do último 50, são 80 s) — a maior pausa, porque vem o teste real",
      "<b>6x 100 m em nado completo</b> mantendo a contagem reduzida, 25 s parado",
      "<b>200 m de soltura</b>. Anote contagem base e contagem final",
-     "<b>Nado real: 1.800 m</b> (300+200+500+600+200); o Garmin estima 2.345 m. O alvo é braçada, não tempo",
-     "<b>Semana 15 provisória:</b> depende de como a semana 14 e a volta da viagem (20 a 22/11) saírem",
+     "<b>Nado real: 1.800 m</b> (300+200+500+600+200); o Garmin estima 2.345 m. O alvo é braçada, não tempo. Referência de 11/11: os 6x100 saíram entre 2:08 e 2:16 por 100 m",
+     "<b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11",
+     "<b>ALVO DEFASADO:</b> o texto deste workout foi calibrado no CSS de 20/10 (2:36/100 m). O <b>CSS medido em 24/11 e 2:23,8/100 m</b> - no ritmo novo os alvos seriam <b>2:24/100 m</b> e <b>4:48/200 m</b>. Recriar o workout e decisao do Alex",
      "<b>Confere com o workout 703 NAT-E2 · Economia 1800m (pausas)</b> agendado no Garmin (id 1702724141)"
     ]
    }
   ]
  },
  {
-  "date": "2026-11-29",
-  "dow": "Dom",
+  "date": "2026-12-02",
+  "dow": "Qua",
+  "tag": "hard",
   "s": [
    {
     "t": "b",
-    "n": "BRICK · Bike 1 h + Corrida 20 min (LAP)",
-    "o": "dose do plano, avanço no botão",
+    "n": "BIKE-B2D · Cadência 75 min (rolo)",
+    "o": "a trava de 29/11 fez a bike REPETIR, não progredir: mantive o estímulo de cadência de 75 min em vez de rebaixar para 60 min, porque o corte da trava caiu no brick de domingo, que saiu para a prova",
     "det": [
-     "<b>AQUECIMENTO 10 MIN</b> a 90-112 bpm / 70-110 W — avança sozinho",
-     "<b>BIKE — ALVO 50 MIN</b> (1 h de bike no total), cerca de 23 km no seu ritmo de rua. 112-132 bpm, cadência 85-90 rpm. Nos últimos 5 min: posição de prova e cadência 95",
-     "<b>CORRIDA — primeiros 5 min</b> a 120-145 bpm, avança sozinho",
-     "<b>CORRIDA — ALVO 15 MIN</b> (20 min no total), cerca de 2,7 km, Z2 a 130-150 bpm",
-     "<b>SOLTURA 1 MIN</b> e o treino fecha sozinho",
-     "<b>A DOSE É DO PLANO, O AVANÇO É SEU.</b> Os passos principais só passam quando você aperta LAP — se o tempo do alvo fechar e você ainda não chegou no ponto de largar a bike, siga e aperte aos 61, 62, 63 min, onde for",
-     "<b>Quatro apertos:</b> LAP para encerrar a bike · o relógio entra sozinho na transição · LAP ao começar a correr · LAP para encerrar a corrida",
-     "<b>A soltura final é por tempo e fecha o treino sozinha</b> — não precisa apertar mais nada",
-     "<b>ANOTE o pace do bloco de corrida</b> — é o seu custo de brick. Marco de 25/10 a bater: <b>5:28/km com FC 147</b>",
-     "<b>Cadência alvo 158-165 spm</b>; você está em 153",
-     "<b>Confere com o workout 703 BRICK · Bike 1h + Corrida 20min (LAP)</b> agendado no Garmin (id 1774013303)"
+     "<b>15 min de aquecimento</b> progressivo, 90-112 bpm e 70-110 W (FC primária, potência secundária)",
+     "<b>6x [3 min de cadência 95-105 rpm + 2 min soltos]</b>: marcha LEVE, quadril parado no selim; o alvo é a cadência e a FC é secundária (105-132, se passar de 132 alivie a marcha). Nos 2 min soltos: FC 95-115 e 70-110 W",
+     "<b>20 min de base aeróbica</b> a 112-128 bpm e 90-145 W, cadência 88-92 rpm. Anote a potência média",
+     "<b>10 min de volta à calma</b> girando leve, 85-110 bpm e 65-105 W",
+     "<b>Soma dos passos: 75 min</b> (15 + 6x5 + 20 + 10); o Garmin estima 4.500 s. Referências: 127 W médios e NP 137 em 04/11; 131 W e NP 141 em 21/10",
+     "<b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11. Se o BIKE-FTP de 25/11 medir um FTP novo, as janelas de watts deste treino precisam ser revistas",
+     "<b>Confere com o workout 703 BIKE-B2D · Cadencia 75min (CAD+FC+POT)</b> agendado no Garmin (id 1700619909)"
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "dow": "Qui",
+  "s": [
+   {
+    "t": "f",
+    "n": "FOR-B · Tronco, Ombro e Core",
+    "o": "força de tronco e ombro, sem perna, três dias antes da prova; a quinta segue sem corrida",
+    "det": [
+     "<b>Rotação externa de ombro com elástico</b> 3x15 · pausa 45 s",
+     "<b>Remada unilateral com halter</b> 3x10 · pausa 75 s",
+     "<b>Puxada alta ou barra fixa assistida</b> 3x8 · pausa 90 s",
+     "<b>Flexão de braço</b> 3x12 · pausa 60 s",
+     "<b>Desenvolvimento de ombro em pé</b> 3x10 · pausa 75 s",
+     "<b>Farmers carry 40 m</b> 3 séries · pausa 75 s",
+     "<b>Prancha frontal 45 s e lateral 30 s cada lado</b> 3 séries · pausa 45 s",
+     "<b>Pallof press anti-rotação</b> 3x10 · pausa 45 s",
+     "O Garmin não traz duração; o painel estima 42 min. <b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11",
+     "<b>Confere com o workout 703 FOR-B · Tronco, Ombro e Core (v2)</b> agendado no Garmin (id 1698840822)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "dow": "Sex",
+  "tag": "off",
+  "s": []
+ },
+ {
+  "date": "2026-12-05",
+  "dow": "Sab",
+  "s": [
+   {
+    "t": "b",
+    "n": "REGEN-B3 · Z1 Bike 40 min (rolo)",
+    "o": "vespera de prova: o longo de 75 min sai e entra Z1 de 40 min, que tambem repoe o piso de 2 bikes perdido com a saida do brick",
+    "det": [
+     "<b>40 min em Z1 estrito, 85-112 bpm e 75-105 W</b>, cadencia leve 85-95 rpm, quadril parado no selim",
+     "Se a FC passar de 112 ou a potencia de 105 W, alivie",
+     "<b>Vespera de prova: circulacao, nao estimulo.</b> Entrou no lugar do RUN-A2 longo de 75 min, que nao faz sentido no dia anterior a um 10 km",
+     "<b>Tambem resolve o piso de 2 bikes da semana</b>, que o brick de domingo levava embora ao sair para a prova",
+     "<b>Ressalva de calibracao:</b> a faixa de 75-105 W veio do treino de 16/09, quando o FTP medido era 152 W. Com os <b>178 W de 25/11</b> o teto de 105 W ficou mais conservador do que era",
+     "<b>Confere com o workout 703 REGEN-B3 · Z1 Bike 40min (FC+POT)</b> agendado no Garmin (id 1700620101)"
+    ]
+   },
+   {
+    "t": "n",
+    "n": "NAT-P3 · Ritmo de Prova 1.300 m",
+    "o": "ritmo de prova na versão de entrada: o bloco contínuo de 1.000 m não sai desde outubro",
+    "det": [
+     "<b>200 m de aquecimento</b> solto, 4x25 progressivos no fim · <b>PAUSA 45 s</b> parado",
+     "<b>100 m de largada simulada</b>, um pouco acima do ritmo; NÃO pare no fim",
+     "<b>800 m contínuos em ritmo de prova</b>, sem parar; fácil demais nos primeiros 300 m; respiração bilateral; levante os olhos 2 vezes a cada 100 m",
+     "<b>100 m finais</b> acelerando até o CSS · <b>PAUSA 30 s</b> parado: anote o tempo dos 800 m",
+     "<b>100 m de volta à calma</b>; anote como estava o ombro",
+     "<b>Nado real: 1.300 m</b> (200+100+800+100+100); o Garmin estima 1.375 m. Os 1.000 m do meio são sem pausa de propósito",
+     "<b>Por que ainda o P3 e não o NAT-Pb de 1.900 m:</b> a trava liberou o volume, mas o maior nado contínuo da semana 13 foi de 300 m; o NAT-Pb entra depois de um P3 completo. <b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11",
+     "<b>ALVO DEFASADO:</b> o texto deste workout foi calibrado no CSS de 20/10 (2:36/100 m). O <b>CSS medido em 24/11 e 2:23,8/100 m</b> - no ritmo novo os alvos seriam <b>2:24/100 m</b> e <b>4:48/200 m</b>. Recriar o workout e decisao do Alex",
+     "<b>Confere com o workout 703 NAT-P3 · Ritmo de Prova 1300m (pausas)</b> agendado no Garmin (id 1702724669)"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "dow": "Dom",
+  "s": [
+   {
+    "t": "r",
+    "n": "PROVA 10 km · Circuito das Estações Verão",
+    "o": "informado por ele em 30/11; substitui o BRICK de bike 1 h + corrida 20 min, que sai do calendario",
+    "det": [
+     "<b>PROVA: 10 km do Circuito das Estacoes, etapa Verao, Brasilia</b> - domingo 06/12/2026",
+     "<b>Decisao dele em 30/11: correr CONTROLADO, no ritmo de prova</b> - cerca de <b>5:27/km</b>, o que daria <b>54:30</b> nos 10 km. A prova entra como a sessao de ritmo de prova da semana, e por isso o RUN-RP saiu da terca",
+     "<b>Alvo de FC 142-155 bpm</b>, a mesma faixa do passo de ritmo de prova do RUN-RP. O limiar de corrida MEDIDO e <b>159 bpm</b>: passar de 155 e sair do combinado",
+     "<b>Erro a evitar:</b> largada de prova puxa todo mundo para cima. Nos primeiros 2 km o ritmo vai parecer facil demais - e esse e o ponto",
+     "<b>Cadencia alvo 158-165 spm.</b> Voce esta em 151,5 spm, o unico marcador tecnico de corrida que nao andou no ciclo - a prova e uma boa hora para contar",
+     "<b>NAO CONFIRMADO para a edicao 2026:</b> horario de largada, local exato e retirada de kit. Na edicao de 2025 foi as 7h na Praca do Buriti, mas isso e 2025 - confira no site oficial",
+     "<b>O workout e so o alvo na tela:</b> da para correr a prova como corrida normal, sem inicia-lo. O id existe para o painel e o plano concordarem",
+     "<b>Confere com o workout 703 PROVA-10K · Circuito das Estacoes Verao 06/12 a 5:27/km</b> agendado no Garmin (id 1778842574)"
+    ]
+   }
+  ],
+  "tag": "hard"
  }
 ];
 /* ==== FIM SEMANA EM CURSO ==== */
@@ -5741,197 +5997,6 @@ var SEMANA_ATUAL=[
    atividade LEVA `det` - o teste-painel.js cobra isso.
    Formato: [ {sem:N, dias:[{date,dow,tag,s:[{t,n,o,det}]}]}, ... ] */
 var AGENDA_FUTURA=[
- {
-  "sem": 16,
-  "dias": [
-   {
-    "date": "2026-11-30",
-    "dow": "Seg",
-    "s": [
-     {
-      "t": "n",
-      "n": "NAT-C2b · Ritmo Crítico 1.700 m (CSS 2:36)",
-      "o": "versão cheia do ritmo crítico, alvo 2:36",
-      "det": [
-       "<b>300 m de aquecimento</b>: 200 solto + 100 progressivo terminando no ritmo da série (2:36 por 100) · <b>PAUSA 30 s</b> parado na borda",
-       "<b>4x 50 m de ativação</b> progressiva, 15 s parado; o quarto já no ritmo alvo, <b>1:18 nos 50 m</b>",
-       "<b>PAUSA 60 s</b> antes da série principal — com os 15 s do último 50, são 75 s parado",
-       "<b>8x 100 m em 2:36</b>, 20 s parado entre eles; o oitavo tem que sair no mesmo tempo do primeiro (se cair mais de 5 s, saiu rápido demais)",
-       "<b>100 m bem solto</b>, alternando nados (recuperação ativa de propósito) · <b>PAUSA 30 s</b> parado",
-       "<b>3x 200 m em 5:13</b>, 35 s parado entre eles · <b>200 m de soltura</b>. Anote o 1o e o 8o cem e os três 200",
-       "<b>Nado real: 2.200 m</b> (300+200+800+100+600+200). O nome diz 1.700 m e o Garmin estima 2.645 m — vale a soma dos passos; alvo 2:36 (CSS remedido em 20/10: 2:36,3)",
-       "<b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11. O alvo de 2:36 vale até o NAT-TESTE2 de terça 24/11; se o CSS mudar, este treino é recalibrado",
-       "<b>Confere com o workout 703 NAT-C2b · Ritmo Critico 1700m (CSS 2:36)</b> agendado no Garmin (id 1743020174)"
-      ]
-     },
-     {
-      "t": "f",
-      "n": "FOR-MAX · Pernas e Cadeia Posterior",
-      "o": "força máxima de perna, longe do longo de sábado e do brick de domingo",
-      "det": [
-       "<b>Agachamento livre</b> 4x5 a 80-85% de 1RM · pausa 180 s",
-       "<b>Levantamento terra romeno</b>, pesado, 4x5 · pausa 180 s",
-       "<b>Afundo búlgaro com halteres</b> 3x8 · pausa 120 s",
-       "<b>Elevação de panturrilha em pé com carga</b> 4x8 · pausa 90 s",
-       "<b>Flexão nórdica ou mesa flexora excêntrica</b> 3x6 · pausa 120 s",
-       "<b>Prancha frontal e lateral</b> 3 séries · pausa 60 s",
-       "<b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11. O Garmin não traz duração; estimo 57 min pelas séries e pausas (conta minha)",
-       "<b>Confere com o workout 703 FOR-MAX · Pernas e Cadeia Posterior (v2)</b> agendado no Garmin (id 1698840890)"
-      ]
-     }
-    ]
-   },
-   {
-    "date": "2026-12-01",
-    "dow": "Ter",
-    "s": [
-     {
-      "t": "r",
-      "n": "RUN-RP · 3x3 km ritmo de prova 5:27/km",
-      "o": "a corrida progride (decisão dele em 15/11): ritmo de prova no lugar do RUN-A1",
-      "det": [
-       "<b>15 min de aquecimento</b> fáceis em Z1/Z2, FC 110-140, terminando com 3 acelerações de 20 s",
-       "<b>3x 3 km a 5:27/km</b>, FC alvo 142-155 (esperada 145-152; se passar de 155, está rápido demais). O terceiro bloco tem que sair no mesmo tempo do primeiro",
-       "<b>3 min de trote bem leve</b> entre os blocos, FC 115-140; não caminhe",
-       "<b>10 min de volta à calma</b> bem leves, FC 105-135. Anote o tempo dos três blocos e a cadência média",
-       "<b>Duração:</b> cerca de 83 min pelos passos (15 + 3 blocos de cerca de 16:21 + 3 trotes de 3 min + 10), conta minha; o Garmin não estima. Em 10/11 saiu em 72,0 min e 12,23 km",
-       "<b>Alvo provisório de 5:27/km:</b> se a aferição de 17/11 fechar com FC de 150 ou menos no 3o bloco, este treino é trocado pela versão a 5:15-5:20/km. <b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11",
-       "<b>Confere com o workout 703 RUN-RP · 3x3km ritmo de prova 5:27/km</b> agendado no Garmin (id 1743020591)"
-      ]
-     },
-     {
-      "t": "n",
-      "n": "NAT-E2 · Economia 1.800 m",
-      "o": "economia de braçada",
-      "det": [
-       "<b>300 m de aquecimento</b> em crawl suave, expirando dentro da água · <b>PAUSA 30 s</b> parado na borda",
-       "<b>4x 50 m de CONTAGEM BASE</b>, 15 s parado; conte as braçadas de cada piscina e anote",
-       "<b>PAUSA 45 s</b> entre blocos (com os 15 s do último 50, são 60 s); confira a contagem base antes de seguir",
-       "<b>10x 50 m com UMA braçada a menos</b> que a base, no mesmo tempo, 20 s parado; foco externo: empurrar a água para trás",
-       "<b>PAUSA 60 s</b> entre blocos (com os 20 s do último 50, são 80 s) — a maior pausa, porque vem o teste real",
-       "<b>6x 100 m em nado completo</b> mantendo a contagem reduzida, 25 s parado",
-       "<b>200 m de soltura</b>. Anote contagem base e contagem final",
-       "<b>Nado real: 1.800 m</b> (300+200+500+600+200); o Garmin estima 2.345 m. O alvo é braçada, não tempo. Referência de 11/11: os 6x100 saíram entre 2:08 e 2:16 por 100 m",
-       "<b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11",
-       "<b>Confere com o workout 703 NAT-E2 · Economia 1800m (pausas)</b> agendado no Garmin (id 1702724141)"
-      ]
-     }
-    ]
-   },
-   {
-    "date": "2026-12-02",
-    "dow": "Qua",
-    "tag": "hard",
-    "s": [
-     {
-      "t": "b",
-      "n": "BIKE-B2D · Cadência 75 min (rolo)",
-      "o": "a bike progride pela trava de 15/11: cadência e base no rolo",
-      "det": [
-       "<b>15 min de aquecimento</b> progressivo, 90-112 bpm e 70-110 W (FC primária, potência secundária)",
-       "<b>6x [3 min de cadência 95-105 rpm + 2 min soltos]</b>: marcha LEVE, quadril parado no selim; o alvo é a cadência e a FC é secundária (105-132, se passar de 132 alivie a marcha). Nos 2 min soltos: FC 95-115 e 70-110 W",
-       "<b>20 min de base aeróbica</b> a 112-128 bpm e 90-145 W, cadência 88-92 rpm. Anote a potência média",
-       "<b>10 min de volta à calma</b> girando leve, 85-110 bpm e 65-105 W",
-       "<b>Soma dos passos: 75 min</b> (15 + 6x5 + 20 + 10); o Garmin estima 4.500 s. Referências: 127 W médios e NP 137 em 04/11; 131 W e NP 141 em 21/10",
-       "<b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11. Se o BIKE-FTP de 25/11 medir um FTP novo, as janelas de watts deste treino precisam ser revistas",
-       "<b>Confere com o workout 703 BIKE-B2D · Cadencia 75min (CAD+FC+POT)</b> agendado no Garmin (id 1700619909)"
-      ]
-     }
-    ]
-   },
-   {
-    "date": "2026-12-03",
-    "dow": "Qui",
-    "s": [
-     {
-      "t": "f",
-      "n": "FOR-B · Tronco, Ombro e Core",
-      "o": "força de tronco e ombro; o RUN-0 do dia saiu para o brick de 60 km caber em +20% do alvo",
-      "det": [
-       "<b>Rotação externa de ombro com elástico</b> 3x15 · pausa 45 s",
-       "<b>Remada unilateral com halter</b> 3x10 · pausa 75 s",
-       "<b>Puxada alta ou barra fixa assistida</b> 3x8 · pausa 90 s",
-       "<b>Flexão de braço</b> 3x12 · pausa 60 s",
-       "<b>Desenvolvimento de ombro em pé</b> 3x10 · pausa 75 s",
-       "<b>Farmers carry 40 m</b> 3 séries · pausa 75 s",
-       "<b>Prancha frontal 45 s e lateral 30 s cada lado</b> 3 séries · pausa 45 s",
-       "<b>Pallof press anti-rotação</b> 3x10 · pausa 45 s",
-       "O Garmin não traz duração; o painel estima 42 min. <b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11",
-       "<b>Confere com o workout 703 FOR-B · Tronco, Ombro e Core (v2)</b> agendado no Garmin (id 1698840822)"
-      ]
-     }
-    ]
-   },
-   {
-    "date": "2026-12-04",
-    "dow": "Sex",
-    "tag": "off",
-    "s": []
-   },
-   {
-    "date": "2026-12-05",
-    "dow": "Sab",
-    "tag": "hard",
-    "s": [
-     {
-      "t": "r",
-      "n": "RUN-A2 · Longo Z2 75 min",
-      "o": "longo em Z2 estrito, teto 150, na véspera do brick de 60 km",
-      "det": [
-       "<b>10 min de aquecimento</b> em Z1, FC 105-132",
-       "<b>60 min em Z2 estrito, FC 130-150.</b> Histórico de estourar o teto: se passar de 150, caminhe. Cadência de 155 ou mais quando lembrar",
-       "<b>5 min de volta à calma</b> em Z1, FC 105-130",
-       "<b>Total 75 min.</b> Referência: 24/10, bloco Z2 de 60 min a 5:35/km com FC 147",
-       "<b>Atenção:</b> a corrida do brick de 15/11 saiu com FC média 152 e 159 nos 3 km finais, acima do teto de 150 do Z2",
-       "<b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11. O último RUN-A2 feito foi o de 24/10; o de 07/11 não saiu",
-       "<b>Confere com o workout 703 RUN-A2 · Longo Z2 75min</b> agendado no Garmin (id 1666533679)"
-      ]
-     },
-     {
-      "t": "n",
-      "n": "NAT-P3 · Ritmo de Prova 1.300 m",
-      "o": "ritmo de prova na versão de entrada: o bloco contínuo de 1.000 m não sai desde outubro",
-      "det": [
-       "<b>200 m de aquecimento</b> solto, 4x25 progressivos no fim · <b>PAUSA 45 s</b> parado",
-       "<b>100 m de largada simulada</b>, um pouco acima do ritmo; NÃO pare no fim",
-       "<b>800 m contínuos em ritmo de prova</b>, sem parar; fácil demais nos primeiros 300 m; respiração bilateral; levante os olhos 2 vezes a cada 100 m",
-       "<b>100 m finais</b> acelerando até o CSS · <b>PAUSA 30 s</b> parado: anote o tempo dos 800 m",
-       "<b>100 m de volta à calma</b>; anote como estava o ombro",
-       "<b>Nado real: 1.300 m</b> (200+100+800+100+100); o Garmin estima 1.375 m. Os 1.000 m do meio são sem pausa de propósito",
-       "<b>Por que ainda o P3 e não o NAT-Pb de 1.900 m:</b> a trava liberou o volume, mas o maior nado contínuo da semana 13 foi de 300 m; o NAT-Pb entra depois de um P3 completo. <b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11",
-       "<b>Confere com o workout 703 NAT-P3 · Ritmo de Prova 1300m (pausas)</b> agendado no Garmin (id 1702724669)"
-      ]
-     }
-    ]
-   },
-   {
-    "date": "2026-12-06",
-    "dow": "Dom",
-    "s": [
-     {
-      "t": "b",
-      "n": "BRICK-LONGO · Bike 2 h + Corrida 40 min (LAP)",
-      "o": "a sessão que mais se parece com a prova",
-      "det": [
-       "<b>AQUECIMENTO 15 MIN</b> a 90-112 bpm / 70-110 W — avança sozinho",
-       "<b>BIKE — ALVO 1H45</b> (2 h de bike no total), cerca de 47 km no seu ritmo de rua. 110-128 bpm, cadência 85-90 rpm. Teto de FC mais baixo que no brick curto <b>de propósito</b>: a sessão é longa e a FC sobe sozinha. Nos últimos 10 min: posição de prova e cadência 95",
-       "<b>CORRIDA — primeiros 5 min</b> a 120-145 bpm, avança sozinho",
-       "<b>CORRIDA — ALVO 35 MIN</b> (40 min no total), cerca de 6,4 km, Z2 a 130-150 bpm",
-       "<b>SOLTURA 2 MIN</b> e o treino fecha sozinho",
-       "<b>A DOSE É DO PLANO, O AVANÇO É SEU.</b> Os passos principais só passam quando você aperta LAP — se o tempo do alvo fechar e você ainda não chegou no ponto de largar a bike, siga e aperte aos 61, 62, 63 min, onde for",
-       "<b>Quatro apertos:</b> LAP para encerrar a bike · o relógio entra sozinho na transição · LAP ao começar a correr · LAP para encerrar a corrida",
-       "<b>A soltura final é por tempo e fecha o treino sozinha</b> — não precisa apertar mais nada",
-       "<b>TREINAR O ESTÔMAGO:</b> 1 gel + água a cada 40 min mesmo sem fome, alvo de 75-90 g de carboidrato por hora. Levante do selim 30 s a cada 20 min",
-       "<b>Se a FC subir sozinha na segunda hora com os watts estáveis, é deriva cardiovascular</b> (Wingo 2005: +12% entre os minutos 15 e 45). Mantenha os watts, não o batimento",
-       "<b>ANOTE o pace do bloco de corrida</b> — é o custo de brick que mais vale, porque a bike foi longa",
-       "<b>Confere com o workout 703 BRICK-LONGO · Bike 2h + Corrida 40min (LAP)</b> agendado no Garmin (id 1774013417)"
-      ]
-     }
-    ],
-    "tag": "hard"
-   }
-  ]
- },
  {
   "sem": 17,
   "dias": [
@@ -5952,7 +6017,8 @@ var AGENDA_FUTURA=[
        "<b>3x 200 m em 5:13</b>, 35 s parado entre eles · <b>200 m de soltura</b>. Anote o 1o e o 8o cem e os três 200",
        "<b>Nado real: 2.200 m</b> (300+200+800+100+600+200). O nome diz 1.700 m e o Garmin estima 2.645 m — vale a soma dos passos; alvo 2:36 (CSS remedido em 20/10: 2:36,3)",
        "<b>Semana 17 (07 a 13/12):</b> mesma sessao da segunda 30/11, repetida aqui; o alvo de 2:36 por 100 pode mudar se o NAT-TESTE2 de 24/11 devolver um CSS novo",
-       "<b>Confere com o workout 703 NAT-C2b · Ritmo Critico 1700m (CSS 2:36)</b> agendado no Garmin (id 1743020174)"
+       "<b>Confere com o workout 703 NAT-C2b · Ritmo Critico 1700m (CSS 2:36)</b> agendado no Garmin (id 1743020174)",
+       "<b>ALVO DEFASADO:</b> o texto deste workout foi calibrado no CSS de 20/10 (2:36/100 m). O <b>CSS medido em 24/11 e 2:23,8/100 m</b> - no ritmo novo os alvos seriam <b>2:24/100 m</b> e <b>4:48/200 m</b>. Recriar o workout e decisao do Alex"
       ]
      },
      {
@@ -6005,7 +6071,8 @@ var AGENDA_FUTURA=[
        "<b>200 m de soltura</b>. Anote contagem base e contagem final",
        "<b>Nado real: 1.800 m</b> (300+200+500+600+200); o Garmin estima 2.345 m. O alvo é braçada, não tempo. Referência de 11/11: os 6x100 saíram entre 2:08 e 2:16 por 100 m",
        "<b>Semana 17:</b> mesma sessao de terca 01/12",
-       "<b>Confere com o workout 703 NAT-E2 · Economia 1800m (pausas)</b> agendado no Garmin (id 1702724141)"
+       "<b>Confere com o workout 703 NAT-E2 · Economia 1800m (pausas)</b> agendado no Garmin (id 1702724141)",
+       "<b>ALVO DEFASADO:</b> o texto deste workout foi calibrado no CSS de 20/10 (2:36/100 m). O <b>CSS medido em 24/11 e 2:23,8/100 m</b> - no ritmo novo os alvos seriam <b>2:24/100 m</b> e <b>4:48/200 m</b>. Recriar o workout e decisao do Alex"
       ]
      }
     ]
@@ -6064,7 +6131,8 @@ var AGENDA_FUTURA=[
        "<b>100 m de volta à calma</b>; anote como estava o ombro",
        "<b>Nado real: 1.300 m</b> (200+100+800+100+100); o Garmin estima 1.375 m. Os 1.000 m do meio são sem pausa de propósito",
        "<b>Semana 17:</b> mesma sessao de sabado 05/12, movida para quinta. Referencia medida em 19/11: os 800 m continuos sairam a 2:26,2 por 100 m com FC media 123",
-       "<b>Confere com o workout 703 NAT-P3 · Ritmo de Prova 1300m (pausas)</b> agendado no Garmin (id 1702724669)"
+       "<b>Confere com o workout 703 NAT-P3 · Ritmo de Prova 1300m (pausas)</b> agendado no Garmin (id 1702724669)",
+       "<b>ALVO DEFASADO:</b> o texto deste workout foi calibrado no CSS de 20/10 (2:36/100 m). O <b>CSS medido em 24/11 e 2:23,8/100 m</b> - no ritmo novo os alvos seriam <b>2:24/100 m</b> e <b>4:48/200 m</b>. Recriar o workout e decisao do Alex"
       ]
      }
     ]
@@ -6123,9 +6191,192 @@ var AGENDA_FUTURA=[
     ]
    }
   ]
+ },
+ {
+  "sem": 18,
+  "dias": [
+   {
+    "date": "2026-12-14",
+    "dow": "Seg",
+    "s": [
+     {
+      "t": "n",
+      "n": "NAT-P3 · Ritmo de Prova 1.300 m",
+      "o": "descarga: a sessao mais leve em intensidade do catalogo, pelo texto do proprio workout",
+      "det": [
+       "<b>200 m de aquecimento</b> solto, 4x25 progressivos no fim · <b>PAUSA 45 s</b> parado",
+       "<b>100 m de largada simulada</b>, um pouco acima do ritmo; NÃO pare no fim",
+       "<b>800 m contínuos em ritmo de prova</b>, sem parar; fácil demais nos primeiros 300 m; respiração bilateral; levante os olhos 2 vezes a cada 100 m",
+       "<b>100 m finais</b> acelerando até o CSS · <b>PAUSA 30 s</b> parado: anote o tempo dos 800 m",
+       "<b>100 m de volta à calma</b>; anote como estava o ombro",
+       "<b>Nado real: 1.300 m</b> (200+100+800+100+100); o Garmin estima 1.375 m. Os 1.000 m do meio são sem pausa de propósito",
+       "<b>Por que ainda o P3 e não o NAT-Pb de 1.900 m:</b> a trava liberou o volume, mas o maior nado contínuo da semana 13 foi de 300 m; o NAT-Pb entra depois de um P3 completo. <b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11",
+       "<b>Confere com o workout 703 NAT-P3 · Ritmo de Prova 1300m (pausas)</b> agendado no Garmin (id 1702724669)"
+      ]
+     },
+     {
+      "t": "f",
+      "n": "FOR-B · Tronco, Ombro e Core",
+      "o": "tronco e ombro mantidos; o FOR-MAX sai da semana por ser forca maxima",
+      "det": [
+       "<b>Rotação externa de ombro com elástico</b> 3x15 · pausa 45 s",
+       "<b>Remada unilateral com halter</b> 3x10 · pausa 75 s",
+       "<b>Puxada alta ou barra fixa assistida</b> 3x8 · pausa 90 s",
+       "<b>Flexão de braço</b> 3x12 · pausa 60 s",
+       "<b>Desenvolvimento de ombro em pé</b> 3x10 · pausa 75 s",
+       "<b>Farmers carry 40 m</b> 3 séries · pausa 75 s",
+       "<b>Prancha frontal 45 s e lateral 30 s cada lado</b> 3 séries · pausa 45 s",
+       "<b>Pallof press anti-rotação</b> 3x10 · pausa 45 s",
+       "O Garmin não traz duração; o painel estima 42 min. <b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11",
+       "<b>Confere com o workout 703 FOR-B · Tronco, Ombro e Core (v2)</b> agendado no Garmin (id 1698840822)"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "dow": "Ter",
+    "s": [
+     {
+      "t": "r",
+      "n": "RUN-A1 · Z2 50 min + Cadência 158-165",
+      "o": "Z2 com blocos de cadencia; sem bloco de ritmo de prova nesta semana",
+      "det": [
+       "<b>10 min de aquecimento</b> em Z1, FC 105-132",
+       "<b>6x 2 min com CADÊNCIA 158-165 spm</b> no MESMO ritmo: passada mais curta e mais frequente, nao e para correr mais rapido",
+       "<b>3 min de recuperacao</b> entre os blocos em Z2, FC 130-150, cadencia livre",
+       "<b>5 min de volta a calma</b> em Z1, FC 105-130",
+       "<b>Duracao estimada pelo Garmin: 45 min</b> (10 + 6 blocos de 5 + 5)",
+       "<b>Por que esta sessao volta:</b> a cadencia media dos blocos de 3 km de 17/11 ficou entre 152 e 157 spm, abaixo do alvo de 158-165, e a media da sessao inteira foi 150 spm",
+       "Base do alvo: Heiderscheit 2011 mediu 20 por cento menos absorcao de energia no joelho com mais 5 por cento de cadencia; os 175-180 nunca fizeram sentido para 1,90 m em Z2",
+       "<b>Confere com o workout 703 RUN-A1 · Z2 50min + Cadencia 158-165</b> agendado no Garmin (id 1666533088)"
+      ]
+     },
+     {
+      "t": "n",
+      "n": "NAT-E2 · Economia 1.800 m",
+      "o": "economia de bracada, sem alvo de tempo",
+      "det": [
+       "<b>300 m de aquecimento</b> em crawl suave, expirando dentro da água · <b>PAUSA 30 s</b> parado na borda",
+       "<b>4x 50 m de CONTAGEM BASE</b>, 15 s parado; conte as braçadas de cada piscina e anote",
+       "<b>PAUSA 45 s</b> entre blocos (com os 15 s do último 50, são 60 s); confira a contagem base antes de seguir",
+       "<b>10x 50 m com UMA braçada a menos</b> que a base, no mesmo tempo, 20 s parado; foco externo: empurrar a água para trás",
+       "<b>PAUSA 60 s</b> entre blocos (com os 20 s do último 50, são 80 s) — a maior pausa, porque vem o teste real",
+       "<b>6x 100 m em nado completo</b> mantendo a contagem reduzida, 25 s parado",
+       "<b>200 m de soltura</b>. Anote contagem base e contagem final",
+       "<b>Nado real: 1.800 m</b> (300+200+500+600+200); o Garmin estima 2.345 m. O alvo é braçada, não tempo. Referência de 11/11: os 6x100 saíram entre 2:08 e 2:16 por 100 m",
+       "<b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11",
+       "<b>Confere com o workout 703 NAT-E2 · Economia 1800m (pausas)</b> agendado no Garmin (id 1702724141)"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "dow": "Qua",
+    "s": [
+     {
+      "t": "b",
+      "n": "REGEN-B3 · Z1 Bike 40 min (rolo)",
+      "o": "a quarta perde o status de dia duro nesta semana: Z1 em vez da cadencia de 75 min",
+      "det": [
+       "<b>40 min em Z1 estrito, 85-112 bpm e 75-105 W</b>, cadencia leve 85-95 rpm, quadril parado no selim",
+       "Se a FC passar de 112 ou a potencia de 105 W, alivie",
+       "<b>Circulacao, nao estimulo</b> - e semana de descarga",
+       "<b>Ressalva de calibracao:</b> a faixa de 75-105 W veio do treino de 16/09, quando o FTP medido era 152 W. Com os <b>178 W de 25/11</b> o teto de 105 W ficou mais conservador do que era",
+       "<b>Confere com o workout 703 REGEN-B3 · Z1 Bike 40min (FC+POT)</b> agendado no Garmin (id 1700620101)"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "dow": "Qui",
+    "s": [
+     {
+      "t": "f",
+      "n": "FOR-A · Forca Base Triatlo",
+      "o": "forca base no lugar do FOR-MAX, para manter a frequencia sem a carga maxima",
+      "det": [
+       "<b>Agachamento livre 3x8</b>, 120 s de descanso",
+       "<b>Levantamento terra romeno 3x8</b>, 120 s de descanso",
+       "<b>Afundo caminhando 3x10</b> e <b>Remada curvada 3x10</b> e <b>Puxada alta ou barra fixa assistida 3x8</b>, 90 s entre series",
+       "<b>Desenvolvimento de ombro 3x10</b>, 90 s · <b>Prancha frontal e lateral 3x</b>, 60 s · <b>Elevacao de panturrilha 3x15</b>, 60 s",
+       "<b>Oito exercicios, versao v2</b>, com as series de verdade no relogio (a v1 mostrava 1/1 em vez de 3x8)",
+       "<b>Entra no lugar do FOR-MAX nesta semana</b> porque e semana de descarga e o FOR-MAX e a sessao de forca maxima, a 80-85 por cento de 1RM",
+       "<b>CrossFit e oficial nesta vaga</b>; se o WOD for pesado de perna, prefira a quinta",
+       "<b>Confere com o workout 703 FOR-A · Forca Base Triatlo (v2)</b> agendado no Garmin (id 1698840673)"
+      ]
+     },
+     {
+      "t": "n",
+      "n": "NAT-P3 · Ritmo de Prova 1.300 m",
+      "o": "terceira natacao da semana, para nao furar o piso de 3 (Neufer 1987)",
+      "det": [
+       "<b>200 m de aquecimento</b> solto, 4x25 progressivos no fim · <b>PAUSA 45 s</b> parado",
+       "<b>100 m de largada simulada</b>, um pouco acima do ritmo; NÃO pare no fim",
+       "<b>800 m contínuos em ritmo de prova</b>, sem parar; fácil demais nos primeiros 300 m; respiração bilateral; levante os olhos 2 vezes a cada 100 m",
+       "<b>100 m finais</b> acelerando até o CSS · <b>PAUSA 30 s</b> parado: anote o tempo dos 800 m",
+       "<b>100 m de volta à calma</b>; anote como estava o ombro",
+       "<b>Nado real: 1.300 m</b> (200+100+800+100+100); o Garmin estima 1.375 m. Os 1.000 m do meio são sem pausa de propósito",
+       "<b>Por que ainda o P3 e não o NAT-Pb de 1.900 m:</b> a trava liberou o volume, mas o maior nado contínuo da semana 13 foi de 300 m; o NAT-Pb entra depois de um P3 completo. <b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11",
+       "<b>Confere com o workout 703 NAT-P3 · Ritmo de Prova 1300m (pausas)</b> agendado no Garmin (id 1702724669)"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "dow": "Sex",
+    "tag": "off",
+    "s": []
+   },
+   {
+    "date": "2026-12-19",
+    "dow": "Sab",
+    "s": [
+     {
+      "t": "r",
+      "n": "RUN-A2 · Longo Z2 75 min",
+      "o": "o longo volta a 75 min depois dos 90 min do RUN-L15 de 12/12",
+      "det": [
+       "<b>10 min de aquecimento</b> em Z1, FC 105-132",
+       "<b>60 min em Z2 estrito, FC 130-150.</b> Histórico de estourar o teto: se passar de 150, caminhe. Cadência de 155 ou mais quando lembrar",
+       "<b>5 min de volta à calma</b> em Z1, FC 105-130",
+       "<b>Total 75 min.</b> Referência: 24/10, bloco Z2 de 60 min a 5:35/km com FC 147",
+       "<b>Atenção:</b> a corrida do brick de 15/11 saiu com FC média 152 e 159 nos 3 km finais, acima do teto de 150 do Z2",
+       "<b>Semana 16 provisória:</b> primeira do Bloco B (Base Específica), alvo 9,2 h; depende das travas de 22/11 e 29/11. O último RUN-A2 feito foi o de 24/10; o de 07/11 não saiu",
+       "<b>Confere com o workout 703 RUN-A2 · Longo Z2 75min</b> agendado no Garmin (id 1666533679)"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-12-20",
+    "dow": "Dom",
+    "s": [
+     {
+      "t": "b",
+      "n": "BRICK · Bike 1 h + Corrida 20 min (LAP)",
+      "o": "o brick e mantido na descarga porque e ele que treina correr com a perna cansada; o corte foi de volume, nao de estimulo",
+      "det": [
+       "<b>BIKE aquecimento 10 min</b>, avanca sozinho, solto e cadencia livre. FC 90-112 bpm e <b>potencia 70-110 W</b>. No rolo, faca o spindown antes",
+       "<b>BIKE alvo 50 min</b> (1 h de bike no total), cerca de 23 km no ritmo de rua. FC 112-132 bpm e <b>potencia 90-150 W</b>, cadencia 85-90 rpm. Nos ultimos 5 min, posicao de prova e cadencia 95",
+       "<b>O passo da bike so termina no LAP</b>: se a hora fechar antes do ponto de largar a bike, siga pedalando e aperte aos 61, 62 ou 63 min",
+       "<b>TRANSICAO</b>: o relogio entra sozinho na T2 ao fim do passo da bike; aperte LAP ao comecar a correr",
+       "<b>CORRIDA primeiros 5 min</b>, avanca sozinho, FC 120-145 bpm. Nao force o ritmo: cadencia alta e passada curta destravam a perna",
+       "<b>CORRIDA alvo 15 min</b> (20 min no total), cerca de 2,7 km, Z2 a 130-150 bpm, cadencia alvo 158-165 spm. <b>So termina no LAP</b>",
+       "<b>Soltura 1 min</b> e o treino fecha sozinho, por tempo, de proposito: workout que termina no botao nunca fecha so",
+       "<b>Custo de brick</b>: anote o pace do bloco de corrida. Marco de 25/10 a bater: 5:28/km com FC 147",
+       "<b>Confere com o workout 703 BRICK - Bike 1h + Corrida 20min (LAP)</b> agendado no Garmin (id 1774013303)"
+      ]
+     }
+    ]
+   }
+  ]
  }
 ];
-var AGENDA_FUTURA_UPDATED = "26/11/2026 06:25 - reconferido contra o Garmin, 18 agendamentos identicos, conteudo mantido";
+var AGENDA_FUTURA_UPDATED = "30/11/2026 06:15 - semanas 17 (07 a 13/12) e 18 (14 a 20/12) conferidas contra o Garmin, sem divergencia; semana 19 (21 a 27/12) ainda nao foi agendada";
 /* ==== FIM AGENDA FUTURA ==== */
 
 /* ==== INICIO ATIVIDADES - NAO EDITAR A MAO ====
@@ -6136,81 +6387,6 @@ var AGENDA_FUTURA_UPDATED = "26/11/2026 06:25 - reconferido contra o Garmin, 18 
             dur (min totais), mov (min em movimento), fcm, fcx, te, teLabel, rpe, kcal,
             movidoDe:"AAAA-MM-DD" quando o treino era de outro dia} */
 var ATIVIDADES=[
- {
-  "date": "2026-09-27",
-  "t": "b",
-  "nome": "BRICK-B1 bike 60 min",
-  "dist": 26.15,
-  "dur": 60,
-  "mov": 59.6,
-  "fcm": 119,
-  "fcx": 155,
-  "te": 3.2,
-  "teLabel": "AEROBIC_BASE",
-  "rpe": 60,
-  "kcal": 564,
-  "fonte": "brick multiesporte, atividade unica 24518358220 - lap 1. Sem medidor de potencia nesta pedalada. T2 de 3,6 min entre os dois segmentos"
- },
- {
-  "date": "2026-09-27",
-  "t": "r",
-  "nome": "BRICK-B1 corrida 20 min",
-  "dist": 3.79,
-  "dur": 20.1,
-  "mov": 20.1,
-  "fcm": 147,
-  "fcx": 158,
-  "te": 3.2,
-  "teLabel": "AEROBIC_BASE",
-  "rpe": 60,
-  "kcal": 294,
-  "fonte": "brick multiesporte, atividade unica 24518358220 - lap 3. Pace medio 5:18,7/km em tempo de movimento. TE e RPE sao da atividade inteira, o Garmin nao separa por segmento. Os 15 min finais nao sao separaveis: o segmento e um unico lap e has_splits e falso"
- },
- {
-  "date": "2026-09-28",
-  "t": "n",
-  "nome": "Aula de natacao com o professor (NAT-E2 previsto)",
-  "dist": 1450,
-  "dur": 48,
-  "mov": 31.4,
-  "fcm": 114,
-  "fcx": 144,
-  "te": 2.1,
-  "teLabel": "AEROBIC_BASE",
-  "rpe": null,
-  "kcal": 434,
-  "fonte": "Garmin atividade 24527155598. Aula com o professor, informado pelo Alex - contada como realizada. Ritmo em movimento 2:09,8/100 m nao serve de referencia por ser aula"
- },
- {
-  "date": "2026-09-28",
-  "t": "r",
-  "nome": "RUN-V3 4x4min 90-95% FCmax",
-  "dist": 7.88,
-  "dur": 48.1,
-  "mov": 47.9,
-  "fcm": 137,
-  "fcx": 182,
-  "te": 3.6,
-  "teLabel": "ANAEROBIC_CAPACITY",
-  "rpe": 90,
-  "kcal": 609,
-  "fonte": "Garmin atividade 24528646808. Pace medio 6:05/km, 12 laps, splits dos blocos nao puxados"
- },
- {
-  "date": "2026-09-29",
-  "t": "n",
-  "nome": "NAT-C2 Ritmo Critico 1700 m",
-  "dist": 1700,
-  "dur": 49.6,
-  "mov": 41.6,
-  "fcm": 122,
-  "fcx": 139,
-  "te": 2.6,
-  "teLabel": "AEROBIC_BASE",
-  "rpe": 80,
-  "kcal": 529,
-  "fonte": "Garmin atividade 24539553046. Ritmo em movimento 2:26,8/100 m. Plano previa 2.200 m; parou em 1.700 m por falta de tempo, informado pelo Alex (nao foi fadiga nem problema)"
- },
  {
   "date": "2026-09-30",
   "t": "b",
@@ -7282,9 +7458,24 @@ var ATIVIDADES=[
   "rpe": null,
   "kcal": 246,
   "fonte": "gravacao unica Garmin id 25204194179. Training effect anaerobico 2,0 contra aerobico 0,5 - rotulo ANAEROBIC_CAPACITY, carga de treino 31,2. Sem splits (1 lap), entao nao ha contagem de series nesta sessao. workout_rpe ausente no retorno do Garmin, gravado como nulo"
+ },
+ {
+  "date": "2026-11-28",
+  "t": "r",
+  "nome": "RUN-A2 Longo Z2 75 min",
+  "dist": 13.31,
+  "dur": 75,
+  "mov": 75,
+  "fcm": 145,
+  "fcx": 157,
+  "te": 4.5,
+  "teLabel": "TEMPO",
+  "rpe": 80,
+  "kcal": 1058,
+  "fonte": "gravacao unica Garmin id 25226930494. Pace medio 5:38/km a 10,64 km/h. Estrutura pelos 15 laps: aquecimento (laps 1-2, step 0) 1.784,8 m em exatos 600,0 s a 5:36/km com FC 124 a 133; BLOCO PRINCIPAL (laps 3-13, step 1) 10.818,1 m em exatos 3.600,0 s a 5:32,8/km; volta a calma (laps 14-15, step 2) 706,1 m em 302,4 s com FC 140. Deriva cardiaca no bloco principal: FC media por km de 146-148 nos cinco primeiros para 151 estaveis nos quatro ultimos, com o pace cedendo de cerca de 5:26/km para cerca de 5:38/km. Training effect aerobico 4,5 rotulo TEMPO, carga de treino 213,5, 73 de 75 min contados como intensidade vigorosa - prescrito como Z2, mas a FC media de 145 esta em 91 por cento do limiar de corrida MEDIDO de 159 bpm, e a media do bloco em 93 por cento, o que e faixa de tempo. Cadencia media 151,5 spm, passada 116,97 cm, contato com o solo 303,2 ms, oscilacao vertical 10,01 cm. Potencia de CORRIDA 365 W medios, 370 W normalizados e 468 W maximos - metrica de corrida, nao comparavel com watts de bike nem com os 187 W da meta de prova, por isso fora dos campos pot."
  }
 ];
-var ATIVIDADES_UPDATED = "26/11/2026 18:55";
+var ATIVIDADES_UPDATED = "29/11/2026 18:55";
 /* ==== FIM ATIVIDADES ==== */
 
 var REFS=[
@@ -7838,9 +8029,21 @@ function renderMini(){ renderRegistro(); }
    Le o LOG_AUTO (permanente, escrito pelas tarefas) e monta o acumulado.
    O arquivo HISTORICO_703.md na pasta e a fonte de verdade; isto e a vista. */
 var DECISOES=[
- ["25/11/2026","<b>A dose do brick volta a ser prescrita</b> — o que o LAP controla é o fim, não o quanto","<b>Ajuste no pedido do dia anterior.</b> Ao liberar a bike e a corrida no botao, eu tinha tirado a duracao dos passos e deixado tudo em aberto. Ele corrigiu: a <b>dose continua sendo do plano</b> — se e para pedalar uma hora, isso tem de estar escrito — e o botao serve so para ele <b>encerrar onde puder</b>, porque as vezes a hora fecha antes de chegar no ponto de largar a bike. Agora cada passo mostra o alvo e termina no LAP: <b>BIKE ALVO 50 MIN</b> (1 h no total) e <b>CORRIDA ALVO 15 MIN</b> (20 min no total) no brick padrao; <b>1H45</b> e <b>35 MIN</b> no longo. As descricoes trazem tambem a referencia em distancia, calculada sobre os ritmos medidos dele: 27 km/h na rua e 5:28/km na corrida pos-bike. <b>Detalhe tecnico encontrado:</b> tentei pôr o alvo no campo <code>stepName</code> do Garmin, que apareceria melhor no relogio, mas a API <b>descarta esse campo</b> — testei e ele nao volta na leitura. Por isso a dose vai no <b>inicio da descricao</b>, em maiusculas, que e o que o relogio exibe. Workouts: <b>BRICK</b> id 1774013303 e <b>BRICK-LONGO</b> id 1774013417; as versoes sem dose, de algumas horas antes, foram apagadas"],
- ["24/11/2026","<b>A corrida do brick também passa a terminar no LAP</b> — e o treino ainda fecha sozinho","<b>Segundo pedido dele no mesmo dia</b>, logo depois de liberar a bike: querer correr um pouco mais em alguns treinos. O pedido conflitava com a regra que eu tinha acabado de escrever — <b>nada de lap.button no último passo</b>, porque um workout assim nunca fecha sozinho e isso é a principal suspeita para os bricks que não sincronizaram. <b>A solução não exigiu escolher entre as duas coisas:</b> o bloco de corrida termina no LAP, e depois dele entra <b>1 min de soltura por tempo</b> (2 min na versão longa). Ele corre o quanto quiser, aperta o botão, e o relógio fecha o treino sozinho no minuto seguinte — sem depender de mais nenhum toque. Agora são <b>quatro apertos de LAP</b>: um para encerrar a bike, um para iniciar a corrida, um para encerrar a corrida, e nada no fim. <b>Os dois workouts foram refeitos</b> (BRICK id 1773136757 e BRICK-LONGO id 1773137015) e os de algumas horas antes, que tinham a corrida por tempo fixo, foram apagados — a biblioteca segue com dois bricks e nenhuma variante órfã"],
- ["24/11/2026","<b>Um brick só, com a bike terminando no botão LAP</b> — e 11 versões antigas foram apagadas","<b>Pedido dele, e resolve um problema prático real:</b> o percurso nunca fecha no km exato, então a bike não pode acabar por distância ou por tempo. Agora a sequência é: pedala o quanto der, <b>aperta LAP</b>, o relógio entra sozinho na transição, aperta LAP de novo ao começar a correr, e <b>a corrida termina sozinha por tempo</b>. <b>O que eu encontrei ao revisar:</b> havia <b>11 workouts de brick na biblioteca</b>, em três gerações — os originais por tempo (set/26), uma leva LAP de 15/11 e outra LAP v2 de 20/11. Onze opções no relógio para o mesmo treino, o que por si só explica confusão na hora de abrir. <b>Uma diferença técnica entre elas pode importar:</b> na geração de 15/11 o último passo da corrida terminava por <b>distância</b>, e essa sincronizou (o BRICK-L1 de 15/11 está registrado, 50,7 km em 2h13). Na v2 de 20/11 o último passo terminava em <b>lap.button</b> — ou seja, o treino <b>nunca fechava sozinho</b>, ficava aguardando um toque. Não é causa provada, mas é uma diferença real entre uma versão que funcionou e outra que não, e por isso a versão nova <b>termina por tempo</b>. Ficaram <b>dois workouts</b>: <b>BRICK</b> (corrida de 20 min, id 1773127644) e <b>BRICK-LONGO</b> (corrida de 40 min, nutrição de prova, id 1773127926). Com a bike livre, os antigos B1, D1, B3, L1 e L60 viraram o mesmo treino — a diferença entre eles era justamente o tempo de bike, que agora quem decide é ele"],
+ [
+  "25/11/2026",
+  "<b>A dose do brick volta a ser prescrita</b> — o que o LAP controla é o fim, não o quanto",
+  "<b>Ajuste no pedido do dia anterior.</b> Ao liberar a bike e a corrida no botao, eu tinha tirado a duracao dos passos e deixado tudo em aberto. Ele corrigiu: a <b>dose continua sendo do plano</b> — se e para pedalar uma hora, isso tem de estar escrito — e o botao serve so para ele <b>encerrar onde puder</b>, porque as vezes a hora fecha antes de chegar no ponto de largar a bike. Agora cada passo mostra o alvo e termina no LAP: <b>BIKE ALVO 50 MIN</b> (1 h no total) e <b>CORRIDA ALVO 15 MIN</b> (20 min no total) no brick padrao; <b>1H45</b> e <b>35 MIN</b> no longo. As descricoes trazem tambem a referencia em distancia, calculada sobre os ritmos medidos dele: 27 km/h na rua e 5:28/km na corrida pos-bike. <b>Detalhe tecnico encontrado:</b> tentei pôr o alvo no campo <code>stepName</code> do Garmin, que apareceria melhor no relogio, mas a API <b>descarta esse campo</b> — testei e ele nao volta na leitura. Por isso a dose vai no <b>inicio da descricao</b>, em maiusculas, que e o que o relogio exibe. Workouts: <b>BRICK</b> id 1774013303 e <b>BRICK-LONGO</b> id 1774013417; as versoes sem dose, de algumas horas antes, foram apagadas"
+ ],
+ [
+  "24/11/2026",
+  "<b>A corrida do brick também passa a terminar no LAP</b> — e o treino ainda fecha sozinho",
+  "<b>Segundo pedido dele no mesmo dia</b>, logo depois de liberar a bike: querer correr um pouco mais em alguns treinos. O pedido conflitava com a regra que eu tinha acabado de escrever — <b>nada de lap.button no último passo</b>, porque um workout assim nunca fecha sozinho e isso é a principal suspeita para os bricks que não sincronizaram. <b>A solução não exigiu escolher entre as duas coisas:</b> o bloco de corrida termina no LAP, e depois dele entra <b>1 min de soltura por tempo</b> (2 min na versão longa). Ele corre o quanto quiser, aperta o botão, e o relógio fecha o treino sozinho no minuto seguinte — sem depender de mais nenhum toque. Agora são <b>quatro apertos de LAP</b>: um para encerrar a bike, um para iniciar a corrida, um para encerrar a corrida, e nada no fim. <b>Os dois workouts foram refeitos</b> (BRICK id 1773136757 e BRICK-LONGO id 1773137015) e os de algumas horas antes, que tinham a corrida por tempo fixo, foram apagados — a biblioteca segue com dois bricks e nenhuma variante órfã"
+ ],
+ [
+  "24/11/2026",
+  "<b>Um brick só, com a bike terminando no botão LAP</b> — e 11 versões antigas foram apagadas",
+  "<b>Pedido dele, e resolve um problema prático real:</b> o percurso nunca fecha no km exato, então a bike não pode acabar por distância ou por tempo. Agora a sequência é: pedala o quanto der, <b>aperta LAP</b>, o relógio entra sozinho na transição, aperta LAP de novo ao começar a correr, e <b>a corrida termina sozinha por tempo</b>. <b>O que eu encontrei ao revisar:</b> havia <b>11 workouts de brick na biblioteca</b>, em três gerações — os originais por tempo (set/26), uma leva LAP de 15/11 e outra LAP v2 de 20/11. Onze opções no relógio para o mesmo treino, o que por si só explica confusão na hora de abrir. <b>Uma diferença técnica entre elas pode importar:</b> na geração de 15/11 o último passo da corrida terminava por <b>distância</b>, e essa sincronizou (o BRICK-L1 de 15/11 está registrado, 50,7 km em 2h13). Na v2 de 20/11 o último passo terminava em <b>lap.button</b> — ou seja, o treino <b>nunca fechava sozinho</b>, ficava aguardando um toque. Não é causa provada, mas é uma diferença real entre uma versão que funcionou e outra que não, e por isso a versão nova <b>termina por tempo</b>. Ficaram <b>dois workouts</b>: <b>BRICK</b> (corrida de 20 min, id 1773127644) e <b>BRICK-LONGO</b> (corrida de 40 min, nutrição de prova, id 1773127926). Com a bike livre, os antigos B1, D1, B3, L1 e L60 viraram o mesmo treino — a diferença entre eles era justamente o tempo de bike, que agora quem decide é ele"
+ ],
  [
   "26/10/2026",
   "<b>CSS remedido: 2:36,3/100 m</b> — 9,7 segundos de ganho em sete semanas",
@@ -8365,6 +8568,36 @@ var DECISOES=[
   "22/11/2026",
   "<b>Semana 14 fecha em 85% do alvo com 7 de 8 sessoes</b> — natacao progride, a semana 15 vai como ele a deixou, semana 17 criada",
   "<b>ADERENCIA:</b> 342,0 min = <b>5,70 h</b> contra alvo de 6,7 h (<b>85%</b>) e contra 375 min prescritos (<b>91%</b>). Natacao 67,2 min e 2.400 m (2 de 3) · corrida 91,8 min e 16,3 km somando o brick (1 de 1) · bike 100,1 min e 47,1 km somando o brick (2 de 2) · forca 77,8 min (2 de 2) · brick 1 de 1. Unica sessao perdida: <b>NAT-E2 Economia 1.800 m de 18/11</b>. Dois deslocamentos: NAT-P3 de 17/11 feita em 19/11 e BRICK-B1L de 19/11 feito em 20/11. Folga de tres dias (20 a 22/11) conforme a reorganizacao de 09/11 — e plano, nao falha. <b>TRAVA DE PROGRESSAO, conduta por modalidade:</b> corrida, bike, forca e brick fecharam <b>tudo o que foi prescrito</b> → <b>progridem normalmente</b>. Natacao fechou <b>2 de 3</b>, ou seja mais da metade e abaixo do total → progride <b>so se</b> readiness medio ≥ 60 <b>e</b> FCrep na base: readiness do despertar medio <b>71,1</b> (66, 84, 47, 66, 75, 74, 86) e FCrep medio <b>42,1</b> dentro da base medida de 40–43 (40, 44, 43, 45, 41, 43, 39) → <b>condicao atendida, a natacao progride</b> e as versoes cheias ficam liberadas. <b>O QUE NAO MUDEI, E POR QUE:</b> a semana 15 entra <b>exatamente como ele a definiu em 15/11</b> — sem o NAT-C2b de 23/11, com o NAT-TESTE2 antecipado para terca 24/11 em piscina de 50 m e o RUN-A2 em 28/11. Com a progressao liberada eu poderia repor o NAT-C2b, mas isso levaria a semana de 475 para 523 min, <b>8,72 h contra alvo de 7,0 h (+25%)</b>, acima do teto de +20%. Fica em <b>475 min = 7,92 h (+13%)</b>, com os pisos todos respeitados: 3 natacoes (TESTE2, P3, E2), 2 corridas mais a do brick, 2 bikes (BIKE-FTP e a do brick), 2 forcas, folga na sexta. Tambem nao troquei o NAT-P3 de 26/11 pela versao cheia: rodar uma sessao calibrada no CSS velho <b>dois dias depois</b> do teste que vai redefinir o CSS seria desperdicio. <b>ACHADO QUE MUDA A LEITURA DA NATACAO:</b> no NAT-P3 de 19/11 o bloco continuo de <b>800 m</b> saiu em 19:29,9 = <b>2:26,2/100 m</b> em tempo de movimento (2:23,3 descontando o primeiro length, que teve 59,5 s de atraso de largada), com FC media 123 e maxima 131. <b>Isso e mais rapido que o ritmo de prova de 2:30/100 m da meta de 5h40</b>, e o <b>800 m mais rapido do ciclo</b>: 2:46,3 em 16/09, 2:38,1 em 26/09, 2:31,8 em 23/10 e 2:26,2 agora, melhora monotona em quatro tentativas (o marco dos 800 m ja estava cumprido desde 16/09). <b>E ha mais:</b> os tres passos do bloco de prova — largada de 100 m em 2:14,1, os 800 m e os 100 m finais em 2:40,3 — vieram <b>contiguos no arquivo, sem lap de descanso entre eles</b>: <b>1.000 m em 24:24,3 = 2:26,4/100 m</b>. Era exatamente o dado que faltava para liberar o NAT-Pb de 1.900 m, segurado desde 20/09 por ser um salto de 90% na distancia ininterrupta. <b>Ressalva honesta:</b> o primeiro comprimento dos 100 m finais levou 52,3 s contra 34–36 s dos demais, o que parece pausa na borda; nao consigo confirmar pelo arquivo se ele parou. A decisao de subir para o NAT-Pb e dele. No NAT-C3 de 16/11 os cinco 100 m limpos sairam a 2:13,5, 2:14,3, 2:15,2, 2:11,5 e 2:14,1, com o sexto no mesmo tempo do primeiro, e os 200 m a 2:14,25/100 m. <b>Tudo isso e mais rapido que o CSS medido de 2:36,3 (20/10) e que o melhor ritmo ja medido de 2:24,9.</b> Registro a contradicao sem resolve-la: ou o CSS de 20/10 subestimou, ou estas sessoes foram nadadas acima da intensidade prescrita. <b>O NAT-TESTE2 de terca 24/11 e quem decide</b> — e por isso ele vale mais nesta semana do que qualquer sessao de volume. <b>O RUN-RP NAO FOI A AFERICAO QUE ELE PEDIU:</b> a decisao de 15/11 era correr <b>no 5:27/km, nao mais rapido</b>, para comparar com 10/11. Em 17/11 os blocos sairam a <b>5:08,6, 5:11,7 e 5:11,7/km</b> — 15 a 18 s/km mais rapidos que o prescrito — com FC media de bloco 144, 151 e 156 (o terceiro um ponto acima do teto de 155 do passo). Contra 10/11 (5:24, 5:26, 5:29/km com FC 144, 150, 154): <b>15 s/km mais rapido com a FC praticamente igual</b>, e com readiness do despertar 84 contra 39. O numero e bom, mas <b>o criterio que ele escreveu nao pode ser avaliado</b>, porque exigia o mesmo ritmo. A decisao de subir o RUN-RP para 5:15–5:20/km na semana 16 <b>fica aberta e e dele</b>; o RUN-RP de 01/12 segue agendado a 5:27. <b>SEMANA 17 CRIADA (07 a 13/12, alvo 10,8 h):</b> Seg NAT-C2b + FOR-MAX · Ter RUN-A1 + NAT-E2 · Qua BIKE-B2D no rolo · Qui FOR-B + NAT-P3 · Sex folga · Sab <b>RUN-L15, longo de 90 min</b> · Dom <b>BRICK-B3 LAP v2, 2h20</b>. Soma <b>607 min = 10,12 h (−6%)</b>. Ficou abaixo do alvo de proposito: fechar os 10,8 h exigiria um BIKE-B3D de <b>2 h no rolo</b> na quarta, e o maior rolo que ele ja fez tem 75 min — preferi por o volume longo de bike no brick de domingo e declarar o deficit a prescrever um salto de 60% num equipamento que ele nunca usou tanto tempo. O RUN-L15 de 12/12 ja e um salto: o maior longo do ciclo e 12,44 km (17/11). <b>PORTAO DO BLOCO B, que e esta semana 15:</b> metade cumprida. O teste de 400 m de CSS esta agendado para 24/11. A <b>bike de 60 km</b> segue fora de qualquer sessao da semana 15 — ela esta no BRICK-L60 de <b>domingo 06/12</b>, ja na semana 16, por decisao dele em 15/11. Registro que o portao da semana 15 nao fecha dentro da semana 15. <b>NAO SOU MEDICO, NUTRICIONISTA NEM TREINADOR</b> — as decisoes de ritmo, de repor o NAT-C2b e de subir o RUN-RP sao dele."
+ ],
+ [
+  "29/11/2026",
+  "<b>Trava da semana 15: corrida, forca e natacao PROGRIDEM; a BIKE REPETE</b> - o BRICK-LONGO de 06/12 foi trocado pelo brick de 1 h + 20 min",
+  "<b>ADERENCIA:</b> 333,7 min = <b>5,56 h</b> contra alvo de 7,0 h (<b>79%</b>) e contra 479 min prescritos (<b>70%</b>), em <b>6 de 9 sessoes</b>, mais uma natacao livre fora do plano na segunda. Natacao 89,3 min e 2.500 m (2 de 3 contando a livre) · corrida 108,0 min e 19,06 km (2 de 2) · bike 59,1 min e 30,54 km, so no rolo (1 de 2) · forca 77,3 min (2 de 2). Perdidas: <b>NAT-P3 de 26/11, NAT-E2 de 28/11 e o BRICK de 29/11</b>, as tres sem substituicao. Nenhum deslocamento de dia. <b>BIKE 1 de 2 = exatamente metade</b>, e a tabela manda REPETIR, nao progredir. <b>Consequencia:</b> o BRICK-LONGO de bike 2 h + corrida 40 min (id 1774013417) saiu do domingo 06/12 e entrou o <b>BRICK de bike 1 h + corrida 20 min (id 1774013303)</b>, a mesma sessao perdida em 29/11. Minutos de bike da semana 16: <b>135</b> (BIKE-B2D 75 + 60 do brick) contra <b>120 prescritos na semana 15</b>, +12,5%; com o BRICK-LONGO seriam 195 min, +63%. <b>Mantive o BIKE-B2D de quarta</b> em vez de rebaixar para o BIKE-B1D de 60 min, porque cortar os 15 min custaria o estimulo de cadencia inteiro - a licao de 16/09 foi cortar volume e nao estimulo. <b>NATACAO 2 de 3 progride</b> (readiness medio 70,7 e FCrep medio 41,1, na base de 40-43). <b>Declaro a ambiguidade:</b> contando so sessoes prescritas cumpridas seriam 1 de 3, que mandaria repetir - usei a leitura de sessoes realizadas da modalidade porque o que a regra protege e a frequencia (Neufer 1987). <b>CORRIDA 2 de 2</b> e <b>FORCA 2 de 2</b> progridem normalmente. Semana de recuperacao NAO disparou: readiness abaixo de 40 em 1 dia e FCrep maximo 43. <b>O pedal de 60 km do Portao do Bloco B segue pendente</b>; proxima janela e o BRICK-LONGO de 13/12. Se ele quiser o pedal em 06/12 contra a trava, e decisao dele"
+ ],
+ [
+  "29/11/2026",
+  "<b>CSS remedido em 2:23,8/100 m</b>: a natacao deixa de ser deficit da meta de 5h40 e o gargalo passa a ser a bike",
+  "O NAT-TESTE2 de 24/11, em piscina de 50 m, deu <b>400 m em 9:09,4 (2:17,3/100 m)</b> e <b>200 m em 4:21,8 (2:10,9/100 m)</b>, CSS = <b>2:23,8/100 m</b>. Historico: 2:46,0 em 31/08, 2:36,3 em 20/10 e 2:23,8 em 24/11 - <b>22,2 s/100 m de ganho em tres meses</b>. O alvo de prova e 2:30/100 m, entao o CSS esta agora <b>6,2 s/100 m MAIS RAPIDO que o alvo</b>, e 1,9 km nesse ritmo dariam <b>45:32</b> contra os 47:30 da meta. <b>A nota que tratava a natacao como deficit de cerca de 5 min esta superada.</b> Em paralelo, o BIKE-FTP de 25/11 deu <b>178 W</b> contra 152 W em 30/09: <b>95% dos 187 W</b> da meta de prova, mas so <b>74% dos cerca de 240 W de FTP</b> que a meta de 31,8 km/h pede - <b>a bike passa a ser o gargalo</b>. <b>RESSALVAS HONESTAS:</b> CSS e ritmo critico de piscina, nao ritmo sustentado por 1,9 km em aguas abertas com roupa de borracha; FTP de 20 min nao e potencia sustentavel por 2h50. Os dois numeros sao tetos, nao previsoes. NAO alterei nenhum alvo de prova - rever os 47:30 da natacao e decisao dele"
+ ],
+ [
+  "29/11/2026",
+  "<b>Alvos escritos nos treinos de natacao estao 12 s/100 m defasados</b>; avisei no painel em vez de recriar os workouts",
+  "O NAT-C2b (id 1743020174), agendado para 30/11 e 07/12, manda <b>2:36/100 m e 5:13/200 m</b> - texto calibrado no CSS de 20/10. Com o CSS de 24/11 os alvos equivalentes sao <b>2:24/100 m e 4:48/200 m</b>. Rodar as natacoes no texto velho e nadar aerobio leve, nao ritmo critico - e o padrao dele ja e nadar mais forte que o alvo (100 m a 2:11-2:15 contra alvo de 2:36 em 16/11). <b>NAO recriei os treinos:</b> verifiquei que os passos de natacao nao tem campo de alvo de pace, o alvo vive apenas no texto da descricao, e recriar seis workouts sem ele por perto seria decidir por ele. Em vez disso <b>acrescentei um passo de aviso ao det de cada natacao das semanas 16 e 17</b>, com o numero novo, para ele ver o alvo correto na hora da sessao. <b>MESMO PROBLEMA NA BIKE:</b> as faixas de potencia vieram do FTP de 152 W e ficaram conservadoras com 178 W (bloco de base do BIKE-B2D em 90-145 W, teto do REGEN-B3 em 105 W). A FC segue sendo o alvo primario, entao a sessao nao fica errada. O <b>FTP cadastrado no Garmin segue em 230 W, falso</b>, e o MCP nao grava esse campo: a correcao para 178 W e manual, no app"
+ ],
+ [
+  "29/11/2026",
+  "<b>Semana 18 criada e agendada (14 a 20/12)</b> como descarga, 8% acima do alvo",
+  "A AGENDA_FUTURA precisa de duas semanas e a semana 18 nao existia em lugar nenhum - mesmo motivo pelo qual a semana 17 foi criada em 22/11. Alvo de <b>7,2 h</b>, que e descarga depois dos 10,8 h da semana 17, entao <b>cortei a qualidade e mantive a frequencia</b>: Seg <b>NAT-P3 + FOR-B</b> · Ter <b>RUN-A1 + NAT-E2</b> · Qua <b>REGEN-B3 Z1 40 min</b> (a quarta perde o status de dia duro) · Qui <b>FOR-A + NAT-P3</b> · Sex folga · Sab <b>RUN-A2 75 min</b> · Dom <b>BRICK de 1 h + 20 min</b>. Soma <b>467 min = 7,78 h (+8%)</b>, dentro do teto de +20%. <b>FOR-A no lugar do FOR-MAX</b> porque o FOR-MAX e forca maxima a 80-85% de 1RM; sem BIKE-B2D e sem RUN-RP pelo mesmo motivo. <b>O brick fica</b>, mesmo na descarga, porque e ele que treina correr com a perna cansada - o corte foi de volume, nao de estimulo. Pisos respeitados: 3 natacoes, 2 corridas mais a do brick, 2 bikes, 2 forcas, 1 folga. No Garmin: <b>9 agendamentos novos</b>, nada removido, nenhuma duplicata. <b>Provisoria:</b> depende das travas de 06/12 e 13/12"
+ ],
+ [
+  "29/11/2026",
+  "<b>Segunda-feira recebeu natacao fora do plano e isso mudou a leitura da trava</b>",
+  "Em 15/11 ele tirou o NAT-C2b da segunda 23/11. Em 23/11 ele <b>nadou de todo jeito</b>: 1.175 m livres, sem a estrutura do workout, 43,6 min totais e 21,6 min em movimento, FC 111/137, TE 2,0 RECOVERY. <b>Nao e deslocamento, e adicao</b> - e foi essa sessao que levou a natacao de 1 de 3 para 2 de 3 na trava, ou seja, de repetir para progredir. Registro porque a diferenca entre as duas leituras mudou a conduta de uma modalidade inteira. <b>Ressalva sobre o arquivo:</b> 14 laps de 25 m foram gravados com 8 a 18 s, fisicamente impossiveis, entao <b>a sessao nao tem ritmo medio valido</b>; usei so trechos continuos confiaveis (200 m livre a 2:23,8/100 m com FC 102, 100 m a 2:04,4 e 2:10,0/100 m). <b>A semana-padrao do prompt</b> (corrida na segunda, nada em terca e quinta) continua contrariada pela pratica dele de 19/10, e <b>segui a pratica dele</b>, como em 22/11: a semana 16 tem corrida em terca e sabado e nenhuma na segunda"
+ ],
+ [
+  "30/11/2026",
+  "<b>Ele vai correr os 10 km do Circuito das Estacoes (Verao, Brasilia) no domingo 06/12</b> - a semana 16 foi reescrita em tres pontos",
+  "Ele informou a prova em 30/11 e <b>escolheu correr controlado, no ritmo de prova</b> (cerca de 5:27/km, o que daria 54:30), nao como teste maximo. <b>TRES TROCAS, todas no Garmin:</b> (1) o <b>BRICK de bike 1 h + corrida 20 min saiu do domingo 06/12</b> (agendamento 1856775797 removido) e entrou a prova; (2) o <b>RUN-RP de terca 01/12 saiu</b> (agendamento 1842243044 removido) e entrou o <b>RUN-A1</b> (id 1666533088) - com a prova sendo corrida no ritmo de prova, ela PASSA A SER a sessao de ritmo da semana, e repetir o estimulo na terca seria dose dobrada; o RUN-A1 traz os blocos de cadencia, que e o marcador parado em 151,5 spm; (3) o <b>RUN-A2 longo de 75 min de sabado 05/12 saiu</b> (agendamento 1842209398 removido) e entrou o <b>REGEN-B3 Z1 de 40 min</b> (id 1700620101) - longo em Z2 na vespera de um 10 km nao faz sentido, <b>e</b> sem o brick a semana ficaria com uma bike so, furando o piso de 2; a bike leve de sabado resolve as duas coisas e mantem a sexta como folga. Escolha dele entre tres opcoes que ofereci para a vespera. <b>Criei o workout 703 PROVA-10K · Circuito das Estacoes Verao 06/12 a 5:27/km (id 1778842574)</b>, 3.270 s continuos com alvo de <b>FC 142-155 bpm</b>, a mesma faixa do passo de ritmo de prova do RUN-RP, e agendei em 06/12. <b>O workout e so o alvo na tela</b> - da para correr a prova como corrida normal; o id existe para o painel e o plano concordarem, e porque o teste-painel.js exige id em todo det. <b>VOLUME: 469 min = 7,82 h contra alvo de 9,2 h, -15%, e isso e declarado.</b> A prova vale cerca de 70 min contra os <b>155 min</b> do brick mais o longo que ela substituiu, e a <b>trava da bike de 29/11</b> (repetir, nao progredir) nao deixa compensar pedalando: os minutos de bike ficaram em <b>115</b> contra 120 prescritos na semana 15. Nao forcei o alvo com um quarto nado nem com bike extra na sexta - <b>se ele quiser chegar mais perto dos 9,2 h, a opcao de menor risco e uma quarta natacao na quinta 03/12</b>, que nao castiga a perna antes da prova. <b>A OBSERVAR:</b> a semana 16 fica <b>sem longo de corrida</b> (o ultimo foi o de 13,31 km em 28/11) e o <b>RUN-L15 de 90 min, o maior longo do ciclo, esta no sabado 12/12</b> - seis dias depois do 10 km. <b>NAO CONFIRMADO para a edicao 2026:</b> horario de largada, local exato e retirada de kit. O site oficial e montado por JavaScript e nao abre para leitura; o largada.vip confirma <b>domingo 06/12/2026 com 10 km e 5 km em Brasilia</b>, e a materia do Visite Brasilia que traz 7h na Praca do Buriti e da <b>edicao de 2025</b>, entao nao serve de confirmacao - ele precisa checar no site oficial. Nao sou treinador: a decisao de ritmo foi dele, a reorganizacao da semana e consequencia dela"
  ]
 ];
 
