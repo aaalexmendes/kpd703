@@ -396,6 +396,60 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--grid);font-si
   .shead p{margin-left:0;text-align:left;max-width:none}
   .toast{left:50%}
 }
+/* ---------- RELATORIO PARA O TREINADOR (PDF) ---------- */
+#relatorio{display:none;
+  --surface-0:#ffffff;--surface-1:#ffffff;--surface-2:#f7f8fa;--surface-3:#eef1f5;
+  --ink-1:#16181c;--ink-2:#3d434c;--ink-3:#5f6670;--grid:#e1e4e8;--axis:#b9c1cc;--border:rgba(0,0,0,.14);
+  --nat:#2a78d6;--bike:#eb6834;--run:#1baf7a;color-scheme:light}
+#relatorio .card{background:#fff;border:1px solid #d5dae1;box-shadow:none;margin:10px 0}
+#relatorio .callout{color:#3d434c}
+#relatorio .rel-graf{break-inside:avoid;page-break-inside:avoid}
+#relatorio .chart-wrap svg{width:100%;height:auto}
+#relatorio section,#relatorio .cols2{margin:0}
+html.rel-on #relatorio{display:block;position:fixed;inset:0;z-index:300;overflow:auto;background:#fff;color:#16181c;font-size:12.5px;line-height:1.45}
+html.rel-on body{overflow:hidden}
+#relatorio .rel-bar{position:sticky;top:0;z-index:2;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 18px;background:#eef1f5;border-bottom:1px solid #cfd5dd}
+#relatorio .rel-bar span{font-size:12.5px;color:#4a5260;margin-right:auto}
+#relatorio .rel-bar button{font:inherit;font-size:13px;padding:6px 12px;border-radius:7px;border:1px solid #b9c1cc;background:#fff;color:#16181c;cursor:pointer}
+#relatorio .rel-bar button.pri{background:#2a78d6;border-color:#2a78d6;color:#fff;font-weight:600}
+#relatorio .rel-doc{max-width:1000px;margin:0 auto;padding:22px 26px 60px}
+#relatorio h1{font-size:21px;margin-bottom:4px}
+#relatorio h2{font-size:15.5px;margin:26px 0 8px;padding-bottom:4px;border-bottom:2px solid #2a78d6}
+#relatorio h3{font-size:13px;margin:14px 0 5px}
+#relatorio p{margin:4px 0}
+#relatorio .rel-sub{color:#4a5260;font-size:12px}
+#relatorio .rel-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}
+#relatorio .rel-kpi div{border:1px solid #d5dae1;border-radius:7px;padding:7px 9px}
+#relatorio .rel-kpi b{display:block;font-size:15px}
+#relatorio .rel-kpi small{color:#4a5260;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+#relatorio table{width:100%;border-collapse:collapse;margin:6px 0 10px;font-size:11px;font-variant-numeric:tabular-nums}
+#relatorio th,#relatorio td{border:1px solid #d5dae1;padding:3px 5px;text-align:left;vertical-align:top}
+#relatorio th{background:#eef1f5;font-weight:600;color:#16181c;text-transform:none;letter-spacing:0;font-size:inherit}
+#relatorio td{color:#16181c;background:#fff;font-size:inherit}
+#relatorio td.n,#relatorio td.d{white-space:nowrap}
+#relatorio td.n,#relatorio th.n{text-align:right}
+#relatorio .ok{color:#0a7a0a;font-weight:700}
+#relatorio .no{color:#b02020;font-weight:700}
+#relatorio .rel-nota{color:#4a5260;font-size:11px}
+#relatorio ul{margin:4px 0 8px 18px}
+#relatorio li{margin:2px 0}
+@media print{
+  @page{size:A4;margin:12mm}
+  :root,html[data-theme]{--surface-0:#fff;--surface-1:#fff;--surface-2:#fff;--surface-3:#f3f3f3;--ink-1:#000;--ink-2:#333;--ink-3:#555;--grid:#ddd;--axis:#bbb;--border:rgba(0,0,0,.15);color-scheme:light}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #sb,#drawer,.toast{display:none!important}
+  main{margin-left:0!important;max-width:none!important;padding:0!important}
+  html.rel-on body{overflow:visible}
+  html.rel-on body>*:not(#relatorio){display:none!important}
+  html.rel-on #relatorio{position:static;overflow:visible;font-size:11px}
+  #relatorio .rel-bar{display:none!important}
+  #relatorio .rel-doc{max-width:none;padding:0}
+  #relatorio h2{break-after:avoid;page-break-after:avoid}
+  #relatorio h2.quebra{break-before:page;page-break-before:always}
+  #relatorio table{font-size:10.5px}
+  #relatorio thead{display:table-header-group}
+  #relatorio tr{break-inside:avoid;page-break-inside:avoid}
+}
 </style>
 </head>
 <body>
@@ -414,6 +468,7 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--grid);font-si
   <nav id="nav"></nav>
   <div class="sb-foot">
     <button class="btn sm" id="btnTheme">Modo claro</button>
+    <button class="btn sm primary" id="btnPdf" title="Junta todos os dados num documento para salvar em PDF e enviar ao treinador">PDF para o treinador</button>
     <button class="btn sm" id="btnExport">Exportar</button>
     <button class="btn sm" id="btnImport">Importar</button>
     <input type="file" id="fileIn" accept="application/json" style="display:none">
@@ -1217,6 +1272,7 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--grid);font-si
 <div class="toast" id="toast">Salvo</div>
 
 <div id="scrim"></div>
+<div id="relatorio" aria-label="Relatório para o treinador"></div>
 <aside id="drawer" role="dialog" aria-modal="true" aria-labelledby="dwTitle" aria-hidden="true">
   <div class="dw-top">
     <div class="bar" id="dwBar"></div>
@@ -10892,6 +10948,226 @@ $("btnTheme").addEventListener("click",function(){
 $("btnClearWk").addEventListener("click",function(){
   SESS_DONE={}; renderWeek(); toast("Marcações limpas");
 });
+
+/* ============ RELATORIO EM PDF PARA O TREINADOR ============
+   Criado em 22/12/2026 a pedido do Alex: um botao que junta os dados do painel
+   num documento unico, para ele salvar em PDF e enviar ao treinador.
+   Revisto em 22/12/2026, tambem a pedido dele: entram os graficos, o alvo da
+   prova, o quadro de evolucao, a fisiologia, o CSS, a curva de volume, a
+   semana-padrao, o ponto de partida e os exames; saem as decisoes de planejamento.
+   As secoes do painel entram por COPIA do que ja esta desenhado na tela; as
+   tabelas leem so os blocos de dados. Nada e calculado alem do que o painel tem.
+   O PDF sai pelo "Salvar como PDF" da janela de impressao do navegador. */
+function relEsc(s){return String(s===null||s===undefined?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];});}
+function relNum(v,d){return (v===null||v===undefined||v===""||isNaN(Number(v)))?"":br(Number(v),d===undefined?1:d);}
+function relD(iso){if(!iso)return "";var p=String(iso).split("-");return p[2]+"/"+p[1]+"/"+p[0].slice(2);}
+function relIso(dt){return dt.getFullYear()+"-"+String(dt.getMonth()+1).padStart(2,"0")+"-"+String(dt.getDate()).padStart(2,"0");}
+function relSemDe(iso){var p=iso.split("-");var dt=new Date(+p[0],+p[1]-1,+p[2]);return Math.floor((dt-START)/(7*864e5))+1;}
+var REL_MOD={n:"Natação",b:"Bike",r:"Corrida",f:"Força",x:"Outra"};
+/* CSS medidos no ciclo, conferidos contra o HISTORICO_703.md e as NOTAS:
+   31/08 piscina de 25 m (NOTAS 2026-08-31), 20/10 e 24/11 piscina de 50 m
+   (laps do NAT-TESTE2 lidos nas rodadas daqueles dias). CSS = (T400 - T200) / 2. */
+var REL_CSS=[
+ {d:"2026-08-31",pisc:"25 m",t400:"10:21,7",t200:"4:49,7",css:"2:46,0"},
+ {d:"2026-10-20",pisc:"50 m",t400:"9:55,0",t200:"4:42,4",css:"2:36,3"},
+ {d:"2026-11-24",pisc:"50 m",t400:"9:09,4",t200:"4:21,8",css:"2:23,8"}
+];
+function relTabela(cab,linhas,numCols){
+  numCols=numCols||[];
+  var h="<table><thead><tr>"+cab.map(function(c,i){return "<th"+(numCols.indexOf(i)>=0?" class=\"n\"":"")+">"+c+"</th>";}).join("")+"</tr></thead><tbody>";
+  h+=linhas.map(function(l){return "<tr>"+l.map(function(c,i){return "<td"+(numCols.indexOf(i)>=0?" class=\"n\"":(i===0?" class=\"d\"":""))+">"+c+"</td>";}).join("")+"</tr>";}).join("");
+  return h+"</tbody></table>";
+}
+function relDiasSem(dias,feito){
+  return (dias||[]).map(function(d){
+    var ss=(d.s||[]);
+    var txt=ss.length?ss.map(function(x,i){
+      var st=feito?(SESS_DONE[d.date+"|"+i]?" <span class=\"ok\">feito</span>":" <span class=\"no\">não feito</span>"):"";
+      return "<b>"+relEsc(x.n)+"</b>"+st+(x.o?"<br><span class=\"rel-nota\">"+relEsc(x.o)+"</span>":"");
+    }).join("<br>"):(d.tag==="off"?"<i>folga / sem treino</i>":"<i>sem sessão</i>");
+    return [relEsc(d.dow)+" "+relD(d.date),txt];
+  });
+}
+/* Copia um pedaco do painel ja desenhado, sem ids, botoes, dicas de mouse nem
+   blocos escondidos, para nao duplicar ids nem levar controles para o PDF. */
+function relCopia(el){
+  if(!el)return "";
+  var c=el.cloneNode(true);
+  Array.prototype.forEach.call(c.querySelectorAll(".seg,button,.tip,input,select,textarea,.clamp-mais,.hitEvo"),function(x){x.parentNode&&x.parentNode.removeChild(x);});
+  Array.prototype.forEach.call(c.querySelectorAll("[style]"),function(x){if(/display\s*:\s*none/.test(x.getAttribute("style")))x.parentNode&&x.parentNode.removeChild(x);});
+  if(c.removeAttribute)c.removeAttribute("id");
+  Array.prototype.forEach.call(c.querySelectorAll("[id]"),function(x){x.removeAttribute("id");});
+  Array.prototype.forEach.call(c.querySelectorAll(".clamp3"),function(x){x.classList.remove("clamp3");});
+  return c.outerHTML;
+}
+function relSecao(id,semCabecalho){
+  var s=document.getElementById(id); if(!s)return "";
+  var c=s.cloneNode(true);
+  if(semCabecalho){var h=c.querySelector(".shead");if(h)h.parentNode.removeChild(h);}
+  return relCopia(c);
+}
+function relGrafico(svgId,titulo,nota){
+  var s=document.getElementById(svgId); if(!s||!s.childNodes.length)return "";
+  return "<div class=\"card rel-graf\"><div class=\"ctitle\"><b>"+titulo+"</b></div><div class=\"chart-wrap\">"+relCopia(s)+"</div>"+(nota?"<p class=\"rel-nota\">"+nota+"</p>":"")+"</div>";
+}
+/* Desenha cada grafico em cada modo, copia, e devolve o painel como estava. */
+function relGraficosEvo(){
+  var out=[],nomes={vol:"volume por sessão",pace:"ritmo",time:"tempo por sessão"};
+  var cfg=[["nat","chNat","Natação",["vol","pace"],{pace:"ritmo /100 m — para baixo é melhor; inclui o descanso das séries"}],
+           ["bike","chBike","Ciclismo",["vol","pace"],{pace:"velocidade em km/h — rolo e rua juntos"}],
+           ["run","chRun","Corrida",["vol","pace"],{pace:"ritmo /km — para baixo é melhor"}]];
+  cfg.forEach(function(c){
+    var mk=c[0]; if(typeof MODAL==="undefined"||!MODAL[mk]||typeof drawEvo!=="function")return;
+    var antes=MODAL[mk].metric;
+    c[3].forEach(function(m){
+      try{MODAL[mk].metric=m;drawEvo(mk);out.push(relGrafico(c[1],c[2]+" — "+(m==="pace"&&mk==="bike"?"velocidade":nomes[m]),c[4][m]||""));}catch(e){}
+    });
+    try{MODAL[mk].metric=antes;drawEvo(mk);}catch(e){}
+  });
+  return out.join("");
+}
+function relGraficosFis(){
+  if(typeof FIS==="undefined"||typeof drawFis!=="function")return "";
+  var out=[],antes=FIS.metric;
+  Object.keys(FIS_CFG).forEach(function(k){
+    try{FIS.metric=k;drawFis();out.push(relGrafico("chFis",FIS_CFG[k].lab+" — evolução diária",FIS_CFG[k].band?"faixa sombreada: "+FIS_CFG[k].bandLab:""));}catch(e){}
+  });
+  try{FIS.metric=antes;drawFis();}catch(e){}
+  return out.join("");
+}
+function buildRelatorio(){
+  var hoje=new Date(); var hojeIso=relIso(hoje);
+  var semAtual=Math.max(1,Math.min(TOTAL_WEEKS,relSemDe(hojeIso)));
+  var faltam=Math.ceil((RACE-new Date(hoje.getFullYear(),hoje.getMonth(),hoje.getDate()))/864e5);
+  var bloco=BLOCOS.filter(function(b){return semAtual>=b.ini&&semAtual<=b.fim;})[0];
+  var log=(typeof LOG!=="undefined"&&LOG?LOG:LOG_AUTO).slice().sort(function(a,b){return a.date<b.date?-1:1;});
+  var notas={}; Object.keys(NOTAS).forEach(function(k){notas[k]=NOTAS[k];});
+  try{var l=lsGet();Object.keys(l).forEach(function(k){if(l[k]&&String(l[k]).trim())notas[k]=l[k];});}catch(e){}
+  var SEC=["Alvo da prova","Quadro de evolução","Gráficos de evolução","Fisiologia","CSS — ritmo crítico de natação","Curva de volume planejada","A semana-padrão — 6 dias","Ponto de partida","Semana em curso e próximas semanas","Prescrito x feito — semanas encerradas","Registro diário","Atividades detalhadas","Exames","Anotações"];
+  var nSec=0; function h2(i,quebra){nSec++;return "<h2"+(quebra?" class=\"quebra\"":"")+">"+nSec+". "+SEC[i]+"</h2>";}
+  var H=[];
+  H.push("<h1>IRONMAN 70.3 Brasília · 18/04/2027 — relatório de treinos</h1>");
+  H.push("<p class=\"rel-sub\">Gerado em "+relD(hojeIso)+" a partir do painel de acompanhamento. Dados do Garmin Connect e anotações do atleta. Semana começa na segunda. Ferramenta de organização de dados, não é prescrição.</p>");
+  H.push("<div class=\"rel-kpi\">"+
+    "<div><small>Semana do ciclo</small><b>"+semAtual+" de "+TOTAL_WEEKS+"</b></div>"+
+    "<div><small>Bloco</small><b>"+relEsc(bloco?bloco.nome:"—")+"</b></div>"+
+    "<div><small>Dias para a prova</small><b>"+faltam+"</b></div>"+
+    "<div><small>Meta declarada</small><b>5h40</b><span class=\"rel-nota\">nat 47:30 · bike 2:50 · corrida 1:55</span></div>"+
+    "<div><small>Dias registrados</small><b>"+log.length+"</b><span class=\"rel-nota\">"+(log.length?relD(log[0].date)+" a "+relD(log[log.length-1].date):"")+"</span></div>"+
+  "</div>");
+  H.push("<p class=\"rel-sub\">Conteúdo: "+SEC.map(function(s,i){return (i+1)+". "+s;}).join(" · ")+".</p>");
+
+  // 1. alvo da prova
+  H.push(h2(0,false)+relSecao("s-projecao",true));
+
+  // 2. quadro de evolucao
+  var porSem={};
+  log.forEach(function(r){var s=relSemDe(r.date);if(s<1)return;var w=porSem[s]=porSem[s]||{nm:0,nt:0,bk:0,bt:0,rk:0,rt:0,rd:[],rh:[],hv:[],sl:[]};
+    w.nm+=Number(r.natM)||0;w.nt+=Number(r.natT)||0;w.bk+=Number(r.bikeK)||0;w.bt+=Number(r.bikeT)||0;w.rk+=Number(r.runK)||0;w.rt+=Number(r.runT)||0;
+    if(r.read!==null&&r.read!==undefined&&r.read!=="")w.rd.push(+r.read);if(r.rhr)w.rh.push(+r.rhr);if(r.hrv)w.hv.push(+r.hrv);if(r.sleep)w.sl.push(+r.sleep);});
+  var med=function(a){return a.length?a.reduce(function(s,v){return s+v;},0)/a.length:null;};
+  var presc={};
+  SEMANAS_FEITAS.forEach(function(w){var p=0,f=0;(w.dias||[]).forEach(function(d){(d.s||[]).forEach(function(x,i){p++;if(SESS_DONE[d.date+"|"+i])f++;});});presc[w.sem]={p:p,f:f};});
+  var linhasSem=[];
+  for(var s=1;s<=semAtual;s++){
+    var w=porSem[s]; var pl=PLANO[s-1]||{}; var tri=w?(w.nt+w.bt+w.rt)/60:0;
+    var ini=new Date(START.getTime()+(s-1)*7*864e5);var fim=new Date(ini.getTime()+6*864e5);
+    linhasSem.push([s,relD(relIso(ini)).slice(0,5)+"–"+relD(relIso(fim)).slice(0,5)+(s===semAtual?" (em curso)":""),relNum(pl.total),relNum(tri,2),
+      w?relNum(w.nm,0)+" m":"",w?relNum(w.bk)+" km":"",w?relNum(w.rk)+" km":"",
+      presc[s]?presc[s].f+" de "+presc[s].p:"",
+      w&&med(w.rd)!==null?relNum(med(w.rd),0):"",w&&med(w.rh)!==null?relNum(med(w.rh)):"",w&&med(w.hv)!==null?relNum(med(w.hv)):"",w&&med(w.sl)!==null?relNum(med(w.sl),2)+" h":""]);
+  }
+  H.push(h2(1,true));
+  var hist=document.getElementById("s-historico");
+  if(hist){var cards=hist.querySelectorAll(".card");if(cards[0])H.push(relCopia(cards[0]));}
+  H.push(relTabela(["Sem","Período","Alvo (h)","Nat+bike+corrida (h)","Natação","Bike","Corrida","Sessões feitas","Prontidão méd.","FCrep méd.","VFC méd.","Sono méd."],linhasSem,[0,2,3,4,5,6,8,9,10,11]));
+  H.push("<p class=\"rel-nota\">Horas realizadas = soma dos tempos de natação, bike e corrida do registro diário; força, remo e outras modalidades não entram nesta coluna. Sessões feitas = marcações do checklist contra o prescrito arquivado. Prontidão = Training Readiness do Garmin ao despertar.</p>");
+
+  // 3. graficos
+  H.push(h2(2,true)+relGraficosEvo());
+  // 4. fisiologia
+  H.push(h2(3,true)+relGraficosFis());
+  var tr=document.getElementById("s-trilhas");
+  if(tr){var cs=tr.querySelectorAll(".card");var ult=cs[cs.length-1];var co=ult&&ult.querySelector(".callout");if(co)H.push(relCopia(co));}
+  var fz=document.getElementById("s-fisio"); if(fz)H.push(relSecao("s-fisio",true));
+
+  // 5. CSS
+  H.push(h2(4,true));
+  H.push(relTabela(["Data do teste","Piscina","400 m","200 m","CSS /100 m"],REL_CSS.map(function(c){return [relD(c.d),c.pisc,c.t400,c.t200,"<b>"+c.css+"</b>"];}),[2,3,4]));
+  H.push("<p class=\"rel-nota\">CSS = (tempo dos 400 m − tempo dos 200 m) ÷ 2. O teste de 31/08 foi em piscina de 25 m; os outros dois em 50 m. Meta de prova: 2:30/100 m no nado de 1,9 km.</p>");
+  var nat=document.getElementById("s-natacao");
+  if(nat){Array.prototype.forEach.call(nat.querySelectorAll(".card"),function(c){var t=c.querySelector(".ctitle");if(t&&/Seu CSS/.test(t.textContent))H.push(relCopia(c));});}
+
+  // 6-8. curva, semana-padrao, ponto de partida
+  H.push(h2(5,true)+relSecao("s-curva",true));
+  H.push(h2(6,true)+relSecao("s-semana",true));
+  H.push(h2(7,true)+relSecao("s-partida",true));
+
+  // 9. semana em curso e agenda
+  H.push(h2(8,true));
+  if(SEMANA_ATUAL&&SEMANA_ATUAL.length){
+    H.push("<h3>Semana "+relSemDe(SEMANA_ATUAL[0].date)+" · "+relD(SEMANA_ATUAL[0].date)+" a "+relD(SEMANA_ATUAL[SEMANA_ATUAL.length-1].date)+" (alvo "+relNum((PLANO[relSemDe(SEMANA_ATUAL[0].date)-1]||{}).total)+" h)</h3>");
+    H.push(relTabela(["Dia","Sessões"],relDiasSem(SEMANA_ATUAL,true)));
+  }
+  (AGENDA_FUTURA||[]).forEach(function(w){
+    if(!w.dias||!w.dias.length)return;
+    H.push("<h3>Semana "+w.sem+" · "+relD(w.dias[0].date)+" a "+relD(w.dias[w.dias.length-1].date)+" (alvo "+relNum((PLANO[w.sem-1]||{}).total)+" h) — programada</h3>");
+    H.push(relTabela(["Dia","Sessões"],relDiasSem(w.dias,false)));
+  });
+
+  // 10. prescrito x feito
+  H.push(h2(9,true));
+  SEMANAS_FEITAS.slice().reverse().forEach(function(w){
+    var pf=presc[w.sem]||{p:0,f:0};
+    H.push("<h3>Semana "+w.sem+" · "+relD(w.ini)+" a "+relD(w.fim)+" · alvo "+relNum(w.alvo)+" h · "+pf.f+" de "+pf.p+" sessões marcadas como feitas</h3>");
+    H.push(relTabela(["Dia","Sessões prescritas"],relDiasSem(w.dias,true)));
+  });
+
+  // 11. registro diario
+  H.push(h2(10,true));
+  H.push(relTabela(["Data","Prontidão","FCrep","VFC","Sono (h)","Carga aguda","Natação","Bike","Corrida"],
+    log.slice().reverse().map(function(r){
+      return [relD(r.date),relNum(r.read,0),relNum(r.rhr,0),relNum(r.hrv,0),relNum(r.sleep,2),relNum(r.acute,0),
+        r.natM?relNum(r.natM,0)+" m / "+relNum(r.natT)+" min":"",r.bikeK?relNum(r.bikeK,2)+" km / "+relNum(r.bikeT)+" min":"",r.runK?relNum(r.runK,2)+" km / "+relNum(r.runT)+" min":""];
+    }),[1,2,3,4,5]));
+  H.push("<p class=\"rel-nota\">Prontidão é a leitura do despertar. VFC em ms (média noturna ou semanal do Garmin, conforme o registro do dia). Tempos de natação em movimento.</p>");
+
+  // 12. atividades
+  var atv=(typeof ATIVIDADES!=="undefined"&&ATIVIDADES?ATIVIDADES:[]).slice().sort(function(a,b){return a.date<b.date?1:-1;});
+  H.push(h2(11,true));
+  if(atv.length)H.push("<p class=\"rel-sub\">"+relD(atv[atv.length-1].date)+" a "+relD(atv[0].date)+"</p>");
+  H.push(relTabela(["Data","Mod.","Atividade","Distância","Tempo (min)","FC méd/máx","TE","RPE","Potência méd/NP"],
+    atv.map(function(a){
+      var dist=a.dist===null||a.dist===undefined||a.dist===""?"":(a.t==="n"?relNum(a.dist,0)+" m":relNum(a.dist,2)+" km");
+      var tempo=a.mov?relNum(a.mov)+" mov":(a.dur?relNum(a.dur):"");
+      return [relD(a.date),REL_MOD[a.t]||relEsc(a.t),relEsc(a.nome),dist,tempo,(a.fcm||"")+(a.fcx?" / "+a.fcx:""),
+        a.te!==null&&a.te!==undefined?relNum(a.te)+(a.teLabel?" "+relEsc(a.teLabel):""):"",a.rpe||"",a.pot?a.pot+(a.potNorm?" / "+a.potNorm:"")+" W":""];
+    }),[3,4,6,7]));
+  H.push("<p class=\"rel-nota\">O painel guarda as atividades detalhadas dos últimos 60 dias; o volume de todo o ciclo está no quadro de evolução e no registro diário. Potência só nas bikes com medidor (rolo).</p>");
+
+  // 13. exames
+  H.push(h2(12,true)+relSecao("s-exames",true));
+
+  // 14. notas
+  H.push(h2(13,true)+"<ul>");
+  Object.keys(notas).sort().reverse().forEach(function(k){H.push("<li><b>"+relD(k)+"</b> — "+relEsc(notas[k])+"</li>");});
+  H.push("</ul>");
+
+  var el=$("relatorio");
+  el.innerHTML="<div class=\"rel-bar\"><span>Relatório para o treinador · na janela de impressão escolha <b>Salvar como PDF</b></span>"+
+    "<button class=\"pri\" id=\"relPrint\">Salvar em PDF</button><button id=\"relClose\">Fechar</button></div>"+
+    "<div class=\"rel-doc\">"+H.join("")+"</div>";
+  $("relPrint").addEventListener("click",function(){window.print();});
+  $("relClose").addEventListener("click",fecharRelatorio);
+  if(!window.__relTitulo)window.__relTitulo=document.title;
+  document.title="Relatorio 70.3 Brasilia - treinos ate "+relD(hojeIso).replace(/\//g,"-");
+  document.documentElement.classList.add("rel-on");
+  el.scrollTop=0;
+  return el;
+}
+function fecharRelatorio(){document.documentElement.classList.remove("rel-on");$("relatorio").innerHTML="";if(window.__relTitulo){document.title=window.__relTitulo;window.__relTitulo=null;}}
+$("btnPdf").addEventListener("click",function(){buildRelatorio();});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&document.documentElement.classList.contains("rel-on"))fecharRelatorio();});
 
 $("fDate").value="2026-08-16";
 renderWeek();
