@@ -528,6 +528,47 @@ html.rel-on body{overflow:hidden}
     </div>
   </div>
 
+  <div class="card" id="cardHSS">
+    <div class="ctitle"><b>Como ler os treinos do Henrique</b> <span class="flag">assessoria HSS desde 22/12/2026</span></div>
+    <p style="font-size:13.5px;color:var(--ink-2);margin:2px 0 10px">Enquanto não houver teste de lactato, ele pede para treinar pela <b>sensação de esforço</b>. A FC do Garmin fica só como conferência.</p>
+    <div class="tscroll"><table>
+      <thead><tr><th>Ele escreve</th><th>Quer dizer</th><th>Zona do Garmin</th><th class="num">Corrida (bpm)</th><th class="num">Bike (bpm)</th></tr></thead>
+      <tbody>
+        <tr><td class="k">AR</td><td>recuperação ativa, trote</td><td>—</td><td class="num">—</td><td class="num">—</td></tr>
+        <tr><td class="k">A</td><td>muito fácil, aquecimento</td><td>Z1</td><td class="num">90–129</td><td class="num">90–107</td></tr>
+        <tr><td class="k">L1</td><td>ritmo fácil</td><td>Z2</td><td class="num">130–150</td><td class="num">108–125</td></tr>
+        <tr><td class="k">L2</td><td>ritmo moderado</td><td>Z3</td><td class="num">151–162</td><td class="num">126–143</td></tr>
+        <tr><td class="k">L3</td><td>ritmo forte</td><td>Z4</td><td class="num">163–177</td><td class="num">144–161</td></tr>
+        <tr><td class="k">L4</td><td>muito forte</td><td>Z5</td><td class="num">178 ou mais</td><td class="num">162 ou mais</td></tr>
+        <tr><td class="k">L5</td><td>para melhor tempo</td><td>"Z6" (o seu Garmin tem só 5 zonas)</td><td class="num">—</td><td class="num">—</td></tr>
+      </tbody>
+    </table></div>
+    <div class="cols2" style="margin-top:10px">
+      <div>
+        <b>Ritmo de prova, quando ele pedir</b>
+        <ul style="margin:6px 0 0 18px;font-size:13.5px;color:var(--ink-2)">
+          <li>Sprint (corrida de 5 km): L3 a L4</li>
+          <li>Olímpico (10 km): L3 a L4, basicamente L3</li>
+          <li><b>Meio Ironman (21 km): L2 a L3</b> — a sua prova</li>
+          <li>Ironman (42 km): L1 a L2, basicamente L1</li>
+        </ul>
+        <p style="font-size:12.5px;color:var(--ink-3);margin-top:6px">Em sprint e olímpico a FC varia muito: não siga a tabela à risca.</p>
+      </div>
+      <div>
+        <b>Cadência na bike (rotações por minuto)</b>
+        <ul style="margin:6px 0 0 18px;font-size:13.5px;color:var(--ink-2)">
+          <li><b>Marcha pesada:</b> abaixo de 75 rpm, em geral 60 a 70</li>
+          <li><b>Pesada para competição:</b> 75 a 85 rpm</li>
+          <li><b>Marcha de competição:</b> 85 a 95 rpm, a sua de prova</li>
+          <li><b>Competição para leve:</b> 95 a 105 rpm</li>
+          <li><b>Marcha leve:</b> acima de 105 rpm, em geral acima de 110</li>
+        </ul>
+        <p style="font-size:12.5px;color:var(--ink-3);margin-top:6px"><b>Corrida:</b> para quem é alto, 175 a 185 passos por minuto. A sua média recente é cerca de 147.</p>
+      </div>
+    </div>
+    <p style="font-size:12.5px;color:var(--ink-3);margin-top:10px"><b>Abreviações:</b> i = intervalo · prog. = progressivo · vel. = velocidade · educ. = educativo (exercício de técnica) · WU = aquecimento · CD = desaquecimento · DT = descida em trote · giro = pedalar solto · ' = minuto · " = segundo.</p>
+  </div>
+
   <div class="card">
     <div class="ctitle"><b>Registro diário</b><span id="miniCount" style="color:var(--ink-3)"></span>
       <button class="btn sm" id="btnMore" style="margin-left:auto">Ver tudo</button></div>
@@ -3334,18 +3375,34 @@ var LOG_AUTO=[
   "rhr": 49,
   "hrv": 52,
   "sleep": 7.97,
-  "acute": 555,
+  "acute": 756,
+  "natM": null,
+  "natT": null,
+  "bikeK": null,
+  "bikeT": null,
+  "runK": 7.34,
+  "runT": 45,
+  "obs": "RODADA DA MANHA as 06:40 BRT, terca, segundo dia da semana 19 de 35, 117 dias para a prova. READINESS DO DESPERTAR 61 MODERATE as 06:34:01, contexto AFTER_WAKEUP_RESET (unica leitura do dia ate esta rodada), feedback LISTEN_TO_YOUR_BODY. FATORES: sono 65 por cento MODERATE, recuperacao 99 por cento GOOD com 0,4 h de recovery time pedidas, carga de treino 81 por cento GOOD, VFC 58 por cento MODERATE, historico de estresse 74 por cento GOOD, historico de sono 67 por cento MODERATE. SEMAFORO VERDE pela regra (readiness 60 ou mais e recovery perto de zero), no limite inferior da faixa e COM RESSALVA: FCREP 49, PROVISORIA. E a primeira leitura do macrociclo acima do alerta de 48 - o maior valor gravado no painel ate ontem era 48, em 22/08. Nos dias 17, 19 e 20/12 a releitura da noite baixou o valor da manha, entao o numero pode cair no fechamento; se confirmar, e o primeiro dia em 48 ou mais. Sequencia 45, 46, 49: a regra de parada pede 48 ou mais por TRES dias e nao esta disparada. VFC semanal 52, no piso da banda 52-74; VFC da ultima noite 56. SONO 7,97 h com score 77 FAIR: 15,7 por cento profundo, 75,7 por cento leve, 8,6 por cento REM, zero despertares, 64 momentos de inquietacao, SpO2 media 95 com minima 88. CARGA AGUDA 555 no despertar, contra 639 no fechamento de ontem. Regras de parada: nenhuma disparada (sono acima de 6 h; readiness 33, 46 e 61, um unico dia abaixo de 40). Nenhuma atividade hoje ate esta rodada. O FOR-A de ontem segue sem registro no Garmin e continua agendado e nao concluido em 21/12. SEMANA_ATUAL conferida contra o calendario do Garmin de 21 a 27/12: 8 agendamentos, tudo bate, nada ajustado (a NAT-P3 de 21/12 saiu da lista por ja ter sido feita). Previsto hoje: RUN-A1 Z2 50 min com cadencia 158-165 e NAT-E2 Economia 1.800 m - corrida em terca, fora da semana-padrao, pendencia ja registrada para o Alex decidir. · FECHAMENTO DO DIA as 18:55 BRT, terca 22/12, semana 19 de 35, 117 dias para a prova. Esta rodada SO ACRESCENTOU o fechamento; read 61 do despertar preservado. UMA atividade no Garmin: CORRIDA RUN-A1 Z2 50 min + Cadencia (id 25472933362, running, device GARMIN, inicio 09:32:39), 7,34 km em 45,1 min (45,0 em movimento), ritmo medio 6:08/km, FC 146/169, cadencia media 147,0 spm, TE 3,6 TEMPO (anaerobio 1,9), carga 157, RPE 80, feel 100, 581 kcal, ganho 27 m. OS SEIS BLOCOS DE CADENCIA (2 min cada, laps ACTIVE): 164,9 · 163,3 · 164,6 · 163,9 · 165,2 · 164,6 spm - cinco dentro de 158-165 e o quinto 0,2 spm acima do teto. Ritmo dos blocos 4:48 · 4:49 · 4:42 · 4:45 · 4:54 · 4:36/km com FC media 141 · 156 · 157 · 162 · 161 · 163; recuperacoes de 3 min a 6:04 · 6:05 · 6:10 · 6:48 · 7:05 · 6:45/km com FC 148 · 150 · 153 · 151 · 151 · 153 e cadencia 143-150 spm. Registro factual contra o prescrito: o plano pedia os blocos no MESMO ritmo das recuperacoes e recuperacao em FC 130-150; os blocos sairam 1:15 a 2:30/km mais rapidos que as recuperacoes, tres deles com FC media acima do limiar medido de 159, e quatro recuperacoes ficaram em 151-153. Rotulo TEMPO de novo, como em 08/12 (TE 3,7). Potencia de CORRIDA 333 W media e NP 356 - nao e potencia de bike. NAT-E2 Economia 1.800 m prevista para hoje NAO consta no Garmin ate as 18:55; o FOR-A de segunda 21/12 tambem segue sem registro. CHECKLIST: 2026-12-22 indice 0 marcado auto (corrida no dia previsto, nao e treino deslocado); semana em 2 de 9. LEITURA POS-EXERCICIO, a parte e sem tocar no read: readiness 35 LOW as 10:18:13, contexto AFTER_POST_EXERCISE_RESET, recovery time 30,4 h, fator recuperacao 50 por cento, carga de treino 66 por cento. CARGA AGUDA 756 no ultimo readiness do dia (555 no despertar). FCREP CONFIRMADA EM 49 no fechamento - a releitura da noite nao baixou o valor; e o primeiro dia do macrociclo em 48 ou mais. Sequencia 45, 46, 49: um dia so, a regra de alerta pede tres seguidos e NAO esta disparada. Sono 7,97 h e VFC semanal 52 conferem com a manha. Nenhuma regra de alerta disparada.",
+  "auto": true
+ },
+ {
+  "date": "2026-12-23",
+  "read": null,
+  "rhr": 45,
+  "hrv": null,
+  "sleep": null,
+  "acute": null,
   "natM": null,
   "natT": null,
   "bikeK": null,
   "bikeT": null,
   "runK": null,
   "runT": null,
-  "obs": "RODADA DA MANHA as 06:40 BRT, terca, segundo dia da semana 19 de 35, 117 dias para a prova. READINESS DO DESPERTAR 61 MODERATE as 06:34:01, contexto AFTER_WAKEUP_RESET (unica leitura do dia ate esta rodada), feedback LISTEN_TO_YOUR_BODY. FATORES: sono 65 por cento MODERATE, recuperacao 99 por cento GOOD com 0,4 h de recovery time pedidas, carga de treino 81 por cento GOOD, VFC 58 por cento MODERATE, historico de estresse 74 por cento GOOD, historico de sono 67 por cento MODERATE. SEMAFORO VERDE pela regra (readiness 60 ou mais e recovery perto de zero), no limite inferior da faixa e COM RESSALVA: FCREP 49, PROVISORIA. E a primeira leitura do macrociclo acima do alerta de 48 - o maior valor gravado no painel ate ontem era 48, em 22/08. Nos dias 17, 19 e 20/12 a releitura da noite baixou o valor da manha, entao o numero pode cair no fechamento; se confirmar, e o primeiro dia em 48 ou mais. Sequencia 45, 46, 49: a regra de parada pede 48 ou mais por TRES dias e nao esta disparada. VFC semanal 52, no piso da banda 52-74; VFC da ultima noite 56. SONO 7,97 h com score 77 FAIR: 15,7 por cento profundo, 75,7 por cento leve, 8,6 por cento REM, zero despertares, 64 momentos de inquietacao, SpO2 media 95 com minima 88. CARGA AGUDA 555 no despertar, contra 639 no fechamento de ontem. Regras de parada: nenhuma disparada (sono acima de 6 h; readiness 33, 46 e 61, um unico dia abaixo de 40). Nenhuma atividade hoje ate esta rodada. O FOR-A de ontem segue sem registro no Garmin e continua agendado e nao concluido em 21/12. SEMANA_ATUAL conferida contra o calendario do Garmin de 21 a 27/12: 8 agendamentos, tudo bate, nada ajustado (a NAT-P3 de 21/12 saiu da lista por ja ter sido feita). Previsto hoje: RUN-A1 Z2 50 min com cadencia 158-165 e NAT-E2 Economia 1.800 m - corrida em terca, fora da semana-padrao, pendencia ja registrada para o Alex decidir.",
+  "obs": "RODADA DA MANHA as 06:15 BRT, quarta, terceiro dia da semana 19 de 35, DIA DURO 1 do bloco B Base Especifica, 116 dias para a prova. RELOGIO AINDA SEM SINCRONIZAR O DESPERTAR: get_device_last_used informa ultimo envio do fenix 8 as 03:07 BRT de hoje; get_training_readiness de 23/12 veio vazio em tres tentativas (06:10, 06:11 e 06:14) e get_sleep_summary de 23/12 veio vazio. Por isso read, hrv, sleep e acute ficam em NULL - nada foi estimado. FCREP 45 e PROVISORIA, calculada so com a noite ate 03:07. SEM SEMAFORO DE HOJE. Referencia de ONTEM 22/12, ja gravada: readiness do despertar 61 MODERATE, FCrep 49 confirmada, VFC semanal 52, sono 7,97 h score 77, carga aguda 756 no ultimo readiness; a leitura pos-corrida das 10:18 de ontem marcava 35 LOW com 30,4 h de recovery time, o que pela conta simples deixaria cerca de 10 h ainda pedidas as 06:15 de hoje (ESTIMATIVA aritmetica minha, nao leitura do relogio). Regras de parada com o que ha: FCrep 46, 49 e 45 provisoria - um unico dia em 48 ou mais, NAO disparada; sono 7,65 e 7,97 h nas duas ultimas noites medidas, NAO disparada; readiness 46 e 61, NAO disparada. Nenhuma atividade nova no Garmin desde o fechamento de ontem as 18:55. Seguem SEM registro: NAT-E2 Economia 1.800 m de terca 22/12 e FOR-A de segunda 21/12, as duas ainda agendadas e nao concluidas no calendario. SEMANA_ATUAL conferida contra get_scheduled_workouts de 21 a 27/12: 7 agendamentos restantes, os de hoje em diante batem todos (BIKE-B2D hoje, NAT-P3 e FOR-B na quinta, RUN-L15 no sabado, BRICK-LONGO no domingo), nada ajustado. AGENDA_FUTURA conferida de 28/12 a 18/01: 17 agendamentos, tudo bate, bloco nao reescrito. Previsto hoje: BIKE-B2D Cadencia 75 min no rolo (id 1700619909). Checklist 2 de 9.",
   "auto": true
  }
 ];
-var LOG_AUTO_UPDATED = "22/12/2026 06:40 - rodada da manha: readiness 61 do despertar, FCrep 49 provisoria (primeira acima de 48 no ciclo), sono 7,97 h, carga aguda 555, sem atividade ainda";
+var LOG_AUTO_UPDATED = "23/12/2026 06:15 - rodada da manha: relogio sem sincronizar o despertar (ultimo envio 03:07), readiness, sono, VFC e carga de hoje SEM DADO; FCrep 45 provisoria; nenhuma atividade nova; checklist 2 de 9";
 /* ==== FIM DADOS AUTOMATICOS ==== */
 
 /* ==== INICIO CHECKLIST DA SEMANA - NAO EDITAR A MAO ====
@@ -3458,7 +3515,8 @@ var SESS_DONE ={
  "2026-12-17|1": "auto",
  "2026-12-19|0": "auto",
  "2026-12-20|0": "auto",
- "2026-12-21|0": "auto"
+ "2026-12-21|0": "auto",
+ "2026-12-22|0": "auto"
 };
 /* ==== FIM CHECKLIST DA SEMANA ==== */
 
@@ -3524,7 +3582,7 @@ var NOTAS = {
 };
 /* ==== FIM ANOTACOES ==== */
 
-var RACE=new Date(2027,3,18), START=new Date(2026,7,17), TOTAL_WEEKS=35, TODAY=new Date(2026,11,22);
+var RACE=new Date(2027,3,18), START=new Date(2026,7,17), TOTAL_WEEKS=35, TODAY=new Date(2026,11,23);
 
 var SECOES=[
  ["s-visao","01","Visão geral"],["s-atual","02","Hoje"],["s-trilhas","03","As três trilhas"],
@@ -6948,35 +7006,28 @@ var SEMANA_ATUAL=[
   "s": [
    {
     "t": "r",
-    "n": "RUN-A1 · Z2 50 min + Cadência 158-165",
-    "o": "corrida de cadencia; o alvo aqui e a cadencia, nao o ritmo",
+    "n": "Corrida · 7 km leve com subidas (HSS)",
+    "o": "rodagem em esforco muito facil a facil, percurso com subidas",
     "det": [
-     "<b>10 min de aquecimento</b> em Z1, FC 105-132",
-     "<b>6x 2 min com CADÊNCIA 158-165 spm</b> no MESMO ritmo: passada mais curta e mais frequente, nao e para correr mais rapido",
-     "<b>3 min de recuperacao</b> entre os blocos em Z2, FC 130-150, cadencia livre",
-     "<b>5 min de volta a calma</b> em Z1, FC 105-130",
-     "<b>Duracao estimada pelo Garmin: 45 min</b> (10 + 6 blocos de 5 + 5)",
-     "Base do alvo: Heiderscheit 2011 mediu 20 por cento menos absorcao de energia no joelho com mais 5 por cento de cadencia",
-     "<b>Referência de 08/12:</b> os seis blocos saíram a 162,5 · 165,5 · 165,1 · 165,3 · 164,9 · 163,1 spm, todos dentro de 158-165 - primeira vez no ciclo. Mas as recuperações rodaram a 142-151 bpm e a sessão veio rotulada TEMPO (TE 3,7). Na corrida de 17/12, sem bloco de cadência, a média foi 145,3 spm",
-     "<b>Trava de progressão: a corrida PROGRIDE</b> - 3 de 3 na semana 18 (a corrida de 17/12, os 4x1 km do Kapela e a corrida do brick de 20/12). Esta sessão segue como estava agendada desde 06/12",
-     "<b>Confere com o workout 703 RUN-A1 · Z2 50min + Cadencia 158-165</b> agendado no Garmin (id 1666533088)"
+     "<b>7 km de rodagem</b> em esforço <b>muito fácil a fácil</b> (A/L1), num <b>percurso com subidas</b>. Sugestão dele: 6h30 no Morrote",
+     "<b>Na esteira:</b> 6 km com 2 por cento de inclinação",
+     "Esforço pela sensação, como o Henrique pediu: <b>A = muito fácil</b> (Z1 do Garmin) · <b>L1 = fácil</b> (Z2) · <b>L2 = moderado</b> (Z3) · <b>L3 = forte</b> (Z4) · <b>L4 = muito forte</b> (Z5)",
+     "Na corrida, as zonas do seu Garmin são: Z1 90-129 · <b>Z2 130-150</b> · Z3 151-162 · <b>Z4 163-177</b> · Z5 178 ou mais bpm. Servem só de conferência: a referência é a sensação",
+     "<b>O que você fez em 22/12:</b> a corrida saiu com o workout RUN-A1 do plano anterior, porque a planilha chegou depois - <b>7,34 km em 45,0 min, 6:08/km, FC média 146 e máxima 169</b>, cadência média 147. O Garmin rotulou como TEMPO (efeito 3,6) e contou 40 min em intensidade vigorosa",
+     "<b>Comparação com o pedido:</b> a distância bateu. A FC média de 146 fica dentro da Z2 (fácil), mas a máxima de 169 é Z4 (forte), dos blocos de cadência do RUN-A1. E o percurso foi plano: 27 m de subida, contra o percurso com subidas que ele pediu",
+     "<b>SEM WORKOUT NO GARMIN</b> - feito com o RUN-A1 (id 1666533088), atividade 25472933362"
     ]
    },
    {
     "t": "n",
-    "n": "NAT-E2 · Economia 1.800 m",
-    "o": "economia de bracada; segunda natacao da semana, a natacao repete pela trava",
+    "n": "Natação à tarde (HSS)",
+    "o": "a planilha traz so NATACAO, sem metragem nem serie",
     "det": [
-     "<b>300 m de aquecimento</b> em crawl suave, expirando dentro da água · <b>PAUSA 30 s</b> parado na borda",
-     "<b>4x 50 m de CONTAGEM BASE</b>, 15 s parado; conte as braçadas de cada piscina e anote",
-     "<b>PAUSA 45 s</b> entre blocos (com os 15 s do último 50, são 60 s); confira a contagem base antes de seguir",
-     "<b>10x 50 m com UMA braçada a menos</b> que a base, no mesmo tempo, 20 s parado; foco externo: empurrar a água para trás",
-     "<b>PAUSA 60 s</b> entre blocos (com os 20 s do último 50, são 80 s) — a maior pausa, porque vem o teste real",
-     "<b>6x 100 m em nado completo</b> mantendo a contagem reduzida, 25 s parado",
-     "<b>200 m de soltura</b>. Anote contagem base e contagem final",
-     "<b>Nado real: 1.800 m</b> (300+200+500+600+200); o Garmin estima 2.345 m. O alvo é braçada, não tempo",
-     "<b>Referência de 17/12:</b> saíram 1.100 m (aquecimento, 4x50, 10x50 e um 100 m) a <b>2:10,4/100 m em tempo de movimento</b> - mais rápido que o CSS de 2:23,8, de novo acima do alvo de economia, que é braçada e não tempo. <b>A natação REPETE</b> pela trava; aqui a sessão volta ao formato inteiro de 1.800 m, o mesmo de 08/12",
-     "<b>Confere com o workout 703 NAT-E2 · Economia 1800m (pausas)</b> agendado no Garmin (id 1702724141)"
+     "<b>Natação no período da tarde</b>, como está na planilha do Henrique para terça 22/12",
+     "<b>A planilha não traz o conteúdo</b>: nem metragem, nem série, nem intensidade. Pergunte a ele o que nadar, ou se é a aula da assessoria",
+     "<b>Sua última natação:</b> 21/12, 1.300 m a 2:24,3/100 m em tempo de movimento. Seu CSS medido é <b>2:23,8/100 m</b> (24/11)",
+     "<b>Não houve natação em 22/12</b> no Garmin",
+     "<b>SEM WORKOUT NO GARMIN</b> - não há passos para transcrever"
     ]
    }
   ]
@@ -6984,21 +7035,33 @@ var SEMANA_ATUAL=[
  {
   "date": "2026-12-23",
   "dow": "Qua",
-  "tag": "hard",
   "s": [
    {
     "t": "b",
-    "n": "BIKE-B2D · Cadência 75 min (rolo)",
-    "o": "bike de qualidade no rolo, dia duro 1",
+    "n": "Bike · 5x (6 min de marcha pesada + 1 min de marcha leve) (HSS)",
+    "o": "rua ou rolo; os dois workouts estao no relogio",
     "det": [
-     "<b>15 min de aquecimento</b> progressivo, 90-112 bpm e 70-110 W (FC primária, potência secundária)",
-     "<b>6x [3 min de cadência 95-105 rpm + 2 min soltos]</b>: marcha LEVE, quadril parado no selim; o alvo é a cadência e a FC é secundária (105-132, se passar de 132 alivie a marcha). Nos 2 min soltos: FC 95-115 e 70-110 W",
-     "<b>20 min de base aeróbica</b> a 112-128 bpm e 90-145 W, cadência 88-92 rpm. Anote a potência média",
-     "<b>10 min de volta à calma</b> girando leve, 85-110 bpm e 65-105 W",
-     "<b>Soma dos passos: 75 min</b> (15 + 6x5 + 20 + 10); o Garmin estima 4.500 s",
-     "<b>Referência de 09/12:</b> 33,70 km em 75,2 min = 26,9 km/h, <b>131 W médios e NP 149 W</b>, FC 120/148. Com o FTP medido de 178 W em 25/11, a janela de 90-145 W do bloco de base ficou conservadora - a FC segue sendo o alvo primário",
-     "<b>Trava de progressão: a bike PROGRIDE</b> - 2 de 2 na semana 18 (REGEN-B3 de 15/12 e a bike do brick de 20/12). Volta a sessão de qualidade que a semana de recuperação tinha trocado pelo regenerativo",
-     "<b>Confere com o workout 703 BIKE-B2D · Cadencia 75min (CAD+FC+POT)</b> agendado no Garmin (id 1700619909)"
+     "<b>RUA</b> (sugestão: 5h30 no estacionamento 10) · <b>aquecimento de 10 km</b> de giro solto",
+     "<b>5 vezes:</b> <b>6 min em marcha pesada</b> de 75 a 85 rpm, esforço fácil (L1) · <b>1 min em marcha leve</b>, acima de 105 rpm, esforço forte (L3) · <b>2 min de giro</b> solto",
+     "<b>Desaquecimento de 5 km</b> de giro. Total da rua: 15 km de giro mais 45 min de série",
+     "<b>ROLO</b> (indoor): <b>15 min de giro</b> · 5 vezes (<b>5 min</b> a 75-85 rpm fácil + <b>1 min</b> acima de 105 rpm forte + <b>2 min</b> de giro) · <b>5 min de giro</b>. Total 60 min",
+     "<b>Marcha pesada</b> é girar devagar com mais força no pedal; <b>marcha leve</b> é girar rápido com pouca força. Os workouts no relógio têm a <b>cadência como alvo</b>, e não a FC",
+     "Esforço pela sensação, como o Henrique pediu: <b>A = muito fácil</b> (Z1 do Garmin) · <b>L1 = fácil</b> (Z2) · <b>L2 = moderado</b> (Z3) · <b>L3 = forte</b> (Z4) · <b>L4 = muito forte</b> (Z5)",
+     "Na bike, as zonas do seu Garmin são: <b>Z1 90-107</b> · <b>Z2 108-125</b> · Z3 126-143 · <b>Z4 144-161</b> · Z5 162 ou mais bpm. Servem só de conferência: a referência é a sensação",
+     "<b>Comparação com o seu histórico:</b> a última bike de qualidade foi em 09/12 no rolo - 33,7 km em 75 min, <b>131 W médios</b> e FC média 120 - com blocos de cadência ALTA (95-105 rpm). Esta é a primeira vez no ciclo com bloco de cadência BAIXA. <b>Sugestão:</b> no rolo, anote os watts dos blocos de 6 ou 5 min, para comparar com as próximas",
+     "<b>Confere com os workouts</b> HSS Qua · Bike rua (id 1802519423) e HSS Qua · Bike rolo (id 1802519434), os dois agendados no Garmin para 23/12 - faça um deles"
+    ]
+   },
+   {
+    "t": "n",
+    "n": "Natação à tarde (HSS)",
+    "o": "a planilha traz so NATACAO, sem metragem nem serie",
+    "det": [
+     "<b>Natação no período da tarde</b>, como está na planilha do Henrique para quarta 23/12",
+     "<b>A planilha não traz o conteúdo</b>: nem metragem, nem série, nem intensidade. Pergunte a ele o que nadar, ou se é a aula da assessoria",
+     "<b>Sua última natação:</b> 21/12, 1.300 m a 2:24,3/100 m em tempo de movimento. Seu CSS medido é <b>2:23,8/100 m</b> (24/11)",
+     "<b>Musculação</b> 2 a 3 vezes na semana e <b>flexibilidade e mobilidade</b> todas as noites, sem dia fixo, também estão na planilha",
+     "<b>SEM WORKOUT NO GARMIN</b> - não há passos para transcrever"
     ]
    }
   ]
@@ -7008,36 +7071,30 @@ var SEMANA_ATUAL=[
   "dow": "Qui",
   "s": [
    {
-    "t": "f",
-    "n": "FOR-B · Tronco, Ombro e Core",
-    "o": "forca de tronco e ombro, sem carga de perna; vespera de Natal",
+    "t": "r",
+    "n": "Corrida · educativos + 4x (3 min fácil + 30 s forte) (HSS)",
+    "o": "tecnica de corrida e estimulos curtos",
     "det": [
-     "<b>Rotação externa de ombro com elástico</b> 3x15 · pausa 45 s",
-     "<b>Remada unilateral com halter</b> 3x10 · pausa 75 s",
-     "<b>Puxada alta ou barra fixa assistida</b> 3x8 · pausa 90 s",
-     "<b>Flexão de braço</b> 3x12 · pausa 60 s",
-     "<b>Desenvolvimento de ombro em pé</b> 3x10 · pausa 75 s",
-     "<b>Farmers carry 40 m</b> 3 séries · pausa 75 s",
-     "<b>Prancha frontal 45 s e lateral 30 s cada lado</b> 3 séries · pausa 45 s",
-     "<b>Pallof press anti-rotação</b> 3x10 · pausa 45 s",
-     "<b>Véspera de Natal.</b> A quinta é sempre FOR-B, cerca de 42 min pela estimativa do painel. Este treino foi perdido em 10/12 e em 14/12. A força da semana regride pela trava, mas o FOR-B só tem uma versão: o degrau a menos está na segunda, com o FOR-A no lugar do FOR-MAX",
-     "<b>Confere com o workout 703 FOR-B · Tronco, Ombro e Core (v2)</b> agendado no Garmin (id 1698840822)"
+     "<b>Aquecimento: 2 km de trote</b>, com <b>1 sprint de 15 s</b> no meio. Sugestão: 6h30 no estacionamento 10",
+     "<b>4 vezes: 50 m de educativo</b> de corrida + <b>50 m de trote</b>. Educativos são exercícios de técnica, como elevação de joelho e calcanhar no glúteo",
+     "<b>4 vezes: 3 min fácil</b> (L1) + <b>30 s forte</b> (L3) + <b>60 s de trote</b>",
+     "<b>Desaquecimento: 1 km de trote</b>. Na esteira, faça igual sem os educativos - aperte LAP para pular o bloco",
+     "Esforço pela sensação, como o Henrique pediu: <b>A = muito fácil</b> (Z1 do Garmin) · <b>L1 = fácil</b> (Z2) · <b>L2 = moderado</b> (Z3) · <b>L3 = forte</b> (Z4) · <b>L4 = muito forte</b> (Z5)",
+     "Na corrida, as zonas do seu Garmin são: Z1 90-129 · <b>Z2 130-150</b> · Z3 151-162 · <b>Z4 163-177</b> · Z5 178 ou mais bpm. Servem só de conferência: a referência é a sensação",
+     "<b>Cadência que o Henrique indica para quem é alto:</b> 175 a 185 passos por minuto. A sua média em 22/12 foi <b>147</b>, e o máximo sustentado até hoje foi <b>162 a 165</b> nos blocos de 08/12. A distância é grande; vale conversar com ele sobre como chegar lá",
+     "<b>Comparação com o seu histórico:</b> em 30 s a FC não chega a subir até a Z4 - use a sensação. Nos tiros do Kapela (19/12) você correu de 4:36 a 5:11/km",
+     "<b>Confere com o workout HSS Qui · Corrida educativos</b> agendado no Garmin (id 1802519441)"
     ]
    },
    {
     "t": "n",
-    "n": "NAT-P3 · Ritmo de Prova 1.300 m",
-    "o": "entrada do ritmo de prova, a sessao mais leve em intensidade",
+    "n": "Natação à tarde (HSS)",
+    "o": "a planilha traz so NATACAO, sem metragem nem serie",
     "det": [
-     "<b>200 m de aquecimento</b> solto, com 4x25 progressivos no fim · <b>PAUSA 45 s</b> parado na borda, para ajustar óculos e touca",
-     "<b>100 m de largada simulada</b>, um pouco acima do ritmo, como na prova para achar espaço · <b>NÃO PARE</b> no fim deste passo",
-     "<b>800 m contínuos em ritmo de prova</b>, sem parar. Tem que parecer <b>fácil demais nos primeiros 300 m</b> - se não parecer, está rápido. Respiração bilateral; levante os olhos 2 vezes a cada 100 m",
-     "<b>100 m finais</b> acelerando até o CSS · <b>PAUSA 30 s</b> parado: anote o tempo dos 800 m agora",
-     "<b>100 m de volta à calma</b> solto; anote como estava o ombro no fim",
-     "<b>Nado real: 1.300 m</b> (200+100+800+100+100). O nome diz 1.300 m, a soma dos passos dá 1.300 m e o Garmin estima 1.375 m - vale a soma dos passos. Pausas somam 75 s, e os <b>1.000 m do meio são sem pausa DE PROPÓSITO</b>",
-     "<b>Terceira natação da semana e segundo NAT-P3</b> - o piso de 3 existe por Neufer 1987: 3 sessões por semana preservam a mecânica de braçada, 1 não. Véspera de Natal: confira o horário da piscina",
-     "<b>ALVO DEFASADO:</b> o texto deste workout foi calibrado no CSS de 20/10 (2:36/100 m). O <b>CSS medido em 24/11 é 2:23,8/100 m</b> - no ritmo novo o alvo seria <b>2:24/100 m</b>. Recriar o workout é decisão do Alex",
-     "<b>Confere com o workout 703 NAT-P3 · Ritmo de Prova 1300m (pausas)</b> agendado no Garmin (id 1702724669)"
+     "<b>Natação no período da tarde</b>, como está na planilha do Henrique para quinta 24/12, véspera de Natal",
+     "<b>A planilha não traz o conteúdo</b>: nem metragem, nem série, nem intensidade. Pergunte a ele o que nadar, ou se é a aula da assessoria",
+     "<b>Sua última natação:</b> 21/12, 1.300 m a 2:24,3/100 m em tempo de movimento. Seu CSS medido é <b>2:23,8/100 m</b> (24/11)",
+     "<b>SEM WORKOUT NO GARMIN</b> - não há passos para transcrever"
     ]
    }
   ]
@@ -7045,8 +7102,35 @@ var SEMANA_ATUAL=[
  {
   "date": "2026-12-25",
   "dow": "Sex",
-  "tag": "off",
-  "s": []
+  "s": [
+   {
+    "t": "b",
+    "n": "Bike · 25 km em marcha de competição (HSS)",
+    "o": "rua ou rolo; dia de Natal",
+    "det": [
+     "<b>RUA</b> (sugestão: 5h30 no estacionamento 10) · <b>10 km de giro</b> de aquecimento",
+     "<b>25 km em marcha de competição</b>, 85 a 95 rpm, esforço <b>muito fácil</b> (A). <b>Nas subidas: marcha pesada</b>, 60 a 70 rpm, esforço fácil (L1)",
+     "<b>5 km de giro</b> de desaquecimento. Total: 40 km",
+     "<b>ROLO</b> (indoor): <b>10 min de giro</b> · 5 vezes (<b>4 min</b> a 85-95 rpm muito fácil + <b>1 min</b> a 60-70 rpm fácil + <b>2 min</b> de giro) · <b>5 min de giro</b>. Total 50 min",
+     "<b>Marcha de competição</b> é a cadência em que você pedalaria na prova. Ele pede para você descobrir, com o tempo, se rende melhor perto de 85 ou de 95 rpm",
+     "Esforço pela sensação, como o Henrique pediu: <b>A = muito fácil</b> (Z1 do Garmin) · <b>L1 = fácil</b> (Z2) · <b>L2 = moderado</b> (Z3) · <b>L3 = forte</b> (Z4) · <b>L4 = muito forte</b> (Z5)",
+     "Na bike, as zonas do seu Garmin são: <b>Z1 90-107</b> · <b>Z2 108-125</b> · Z3 126-143 · <b>Z4 144-161</b> · Z5 162 ou mais bpm. Servem só de conferência: a referência é a sensação",
+     "<b>Comparação com o seu histórico:</b> 40 km é quase o seu maior pedal do ciclo (44,5 km em 15/11). Na última bike de rua (20/12) a FC média foi <b>126</b>, que no Garmin é Z3 - <b>bem acima</b> do esforço muito fácil (Z1, até 107) que ele pede para hoje. Seu histórico é pedalar mais forte que o pedido",
+     "<b>Confere com os workouts</b> HSS Sex · Bike rua (id 1802519449) e HSS Sex · Bike rolo (id 1802519468), os dois agendados no Garmin para 25/12 - faça um deles"
+    ]
+   },
+   {
+    "t": "n",
+    "n": "Natação à tarde (HSS)",
+    "o": "a planilha traz so NATACAO, sem metragem nem serie",
+    "det": [
+     "<b>Natação no período da tarde</b>, como está na planilha do Henrique para sexta 25/12, dia de Natal",
+     "<b>A planilha não traz o conteúdo</b>: nem metragem, nem série, nem intensidade. Pergunte a ele o que nadar, ou se é a aula da assessoria",
+     "<b>Sua última natação:</b> 21/12, 1.300 m a 2:24,3/100 m em tempo de movimento. Seu CSS medido é <b>2:23,8/100 m</b> (24/11)",
+     "<b>SEM WORKOUT NO GARMIN</b> - não há passos para transcrever"
+    ]
+   }
+  ]
  },
  {
   "date": "2026-12-26",
@@ -7055,16 +7139,17 @@ var SEMANA_ATUAL=[
   "s": [
    {
     "t": "r",
-    "n": "RUN-L15 · Longo Z2 ~15 km (90 min)",
-    "o": "longo da semana; o degrau de 90 min que ficou aberto em 12/12",
+    "n": "Aquathlon · 500 m de natação + 6 km de corrida (HSS)",
+    "o": "nadar e correr em sequencia, como numa prova",
     "det": [
-     "<b>5 min de aquecimento</b> livre — o workout nao poe alvo de FC neste passo",
-     "<b>90 min continuos a 130-150 bpm</b> (Z2): e o bloco unico da sessao, sem fracionamento",
-     "<b>5 min de volta a calma</b> livre",
-     "<b>Duracao estimada pelo Garmin: 100 min</b> (5 + 90 + 5). A cerca de 6:00 por km dao perto de 15 km",
-     "<b>Teto de 150 bpm, e ele importa:</b> o padrão medido é correr mais forte que o prescrito — o longo de 28/11 saiu em faixa de tempo, não em Z2. Se a FC colar no teto, alivie o ritmo",
-     "<b>Trava de progressão: a corrida PROGRIDE</b>, e este é o degrau que ficou aberto na semana 17 (não saiu em 12/12); na semana 18 a vaga do longo foi do Kapela. <b>Maior corrida do ciclo no Garmin: 14,64 km em 79,2 min, em 01/11</b>, com FC 149/172. Desde a prova de 10 km de 06/12, a maior corrida tem 7,30 km (08/12) - o salto até 90 min é grande, e o teto de 150 bpm é o que segura",
-     "<b>Confere com o workout 703 RUN-L15 · Longo Z2 ~15 km (90 min)</b> agendado no Garmin (id 1746650488)"
+     "<b>Natação e corrida em sequência</b>, como numa prova. Sugestão dele: 7h no Morrote",
+     "<b>NATAÇÃO: 500 m de rodagem</b>, esforço muito fácil a fácil (A/L1). Aperte <b>LAP ao sair da água</b> para o relógio passar para a corrida",
+     "<b>CORRIDA: 6 km</b> em esforço muito fácil a fácil (A/L1), em percurso plano",
+     "Esforço pela sensação, como o Henrique pediu: <b>A = muito fácil</b> (Z1 do Garmin) · <b>L1 = fácil</b> (Z2) · <b>L2 = moderado</b> (Z3) · <b>L3 = forte</b> (Z4) · <b>L4 = muito forte</b> (Z5)",
+     "<b>Se for em água aberta:</b> nunca nade sozinho e use boia de arrasto. Se o relógio pedir o tipo de natação, escolha águas abertas. Sua última entrada em água aberta foi em 13/10 (1.410 m no mar)",
+     "<b>Comparação com o seu histórico:</b> 500 m é pouco para você - nadou 1.300 m em 21/12 - e o desafio aqui é a transição. Nas corridas leves recentes a FC média ficou em 144 a 149, no topo da Z2: <b>A/L1 pede abaixo disso</b>",
+     "<b>Sem bike no dia</b>: é a primeira sessão de nado + corrida do ciclo; os bricks até aqui foram bike + corrida",
+     "<b>Confere com o workout HSS Sab · Aquathlon</b> agendado no Garmin (id 1802519476), multiesporte com natação e corrida"
     ]
    }
   ]
@@ -7076,20 +7161,17 @@ var SEMANA_ATUAL=[
   "s": [
    {
     "t": "b",
-    "n": "BRICK-LONGO · Bike 2 h + T2 + Corrida 40 min (LAP)",
-    "o": "a sessão que mais se parece com a prova",
+    "n": "Duathlon · 50 km de bike + 4x 200 m de corrida (HSS)",
+    "o": "bike longa em grupo e corrida curta forte depois",
     "det": [
-     "<b>BIKE - AQUECIMENTO 15 MIN</b> a <b>90-112 bpm e 70-110 W</b> (alvo duplo, FC primária), progressivo, cadência livre - avança sozinho",
-     "<b>BIKE - ALVO 1H45</b> (2 h de bike no total), cerca de 47 km no ritmo de rua. <b>110-128 bpm e 85-140 W</b>, cadência 85-90 rpm. Teto de FC mais baixo que no brick curto <b>de propósito</b>: a sessão é longa. Levante do selim 30 s a cada 20 min. Nos últimos 10 min: posição de prova e cadência 95",
-     "<b>CORRIDA - PRIMEIROS 5 MIN</b> a 120-145 bpm, avança sozinho. Depois da bike longa a perna vai estar pesada: não force o ritmo, cadência alta e passada curta",
-     "<b>CORRIDA - ALVO 35 MIN</b> (40 min no total), cerca de 6,4 km, Z2 a <b>130-150 bpm</b>. Cadência alvo 158-165 spm. ANOTE O PACE - é o custo de brick que mais vale, porque a bike foi longa",
-     "<b>CORRIDA - SOLTURA 2 MIN</b> a 100-140 bpm e o treino fecha sozinho",
-     "<b>A DOSE É DO PLANO, O AVANÇO É SEU.</b> Os dois passos principais só passam no <b>LAP</b>. Três apertos: LAP para encerrar a bike (o relógio entra sozinho na transição) · LAP ao começar a correr · LAP para encerrar a corrida. Os primeiros 5 min de corrida avançam sozinhos",
-     "<b>Trava de progressão: o brick PROGRIDE.</b> O de 1 h + 20 min saiu inteiro em 20/12: bike de rua 28,69 km em 60,7 min (28,4 km/h, FC 126), T2 de 4,5 min, corrida 3,67 km a <b>5:27,9/km com FC 149</b>. Com 1 de 1, volta o formato de 2 h + 40 min, que foi retirado em 06/12 e perdido em 13/12 - terceira tentativa",
-     "<b>É O MAIOR PEDAL DO CICLO se sair:</b> o maior até aqui tem 44,5 km em 95,4 min (15/11), e a prova pede 90 km. Vem no dia seguinte ao longo de 90 min e dois dias depois do Natal",
-     "<b>TREINAR O ESTÔMAGO:</b> 1 gel + água a cada 40 min mesmo sem fome. A rampa do documento de nutrição pede <b>60 g/h com frutose em dezembro</b>; o texto do workout fala de 75-90 g/h, que é a meta de março",
-     "<b>Se a FC subir sozinha na segunda hora com os watts estáveis, é deriva cardiovascular</b> (Wingo 2005). Mantenha os watts, não o batimento",
-     "<b>Confere com o workout 703 BRICK-LONGO · Bike 2h + Corrida 40min (LAP)</b> agendado no Garmin (id 1774013417)"
+     "<b>BIKE: 50 km de rodagem</b> em marcha de competição (85 a 95 rpm), esforço muito fácil a fácil (A/L1), percurso variado com o pelotão. Sugestão: 6h no CNPQ. Aperte <b>LAP ao terminar a bike</b>",
+     "<b>CORRIDA: 4 tiros de 200 m</b> em esforço forte (L3), com <b>40 s de intervalo</b> entre eles",
+     "<b>CORRIDA: 1 km de trote</b> de desaquecimento",
+     "Esforço pela sensação, como o Henrique pediu: <b>A = muito fácil</b> (Z1 do Garmin) · <b>L1 = fácil</b> (Z2) · <b>L2 = moderado</b> (Z3) · <b>L3 = forte</b> (Z4) · <b>L4 = muito forte</b> (Z5)",
+     "Na bike, as zonas do seu Garmin são: <b>Z1 90-107</b> · <b>Z2 108-125</b> · Z3 126-143 · <b>Z4 144-161</b> · Z5 162 ou mais bpm. Servem só de conferência: a referência é a sensação",
+     "<b>Comparação com o seu histórico:</b> 50 km será o <b>maior pedal do ciclo</b> - o recorde é 44,5 km (15/11). No ritmo da última bike de rua (28,4 km/h em 20/12), dá cerca de 1h45",
+     "<b>Sugestão:</b> numa bike de 1h45 vale levar carboidrato e água; a referência que o plano anterior usava para dezembro era 60 g por hora. Confirme com o Henrique, que agora prescreve",
+     "<b>Confere com o workout HSS Dom · Duathlon</b> agendado no Garmin (id 1802519487), multiesporte com bike e corrida"
     ]
    }
   ]
@@ -7110,166 +7192,44 @@ var AGENDA_FUTURA=[
     "date": "2026-12-28",
     "dow": "Seg",
     "s": [],
-    "tag": "off"
+    "tag": "off",
+    "aviso": "folga da planilha e dia de chegada da viagem"
    },
    {
     "date": "2026-12-29",
     "dow": "Ter",
-    "s": [
-     {
-      "t": "r",
-      "n": "RUN-A1 · Z2 50 min + Cadência 158-165",
-      "o": "corrida de cadencia; o alvo e a cadencia, nao o ritmo",
-      "det": [
-       "<b>10 min de aquecimento</b> em Z1, FC 105-132",
-       "<b>6x 2 min com CADÊNCIA 158-165 spm</b> no MESMO ritmo: passada mais curta e mais frequente, não é para correr mais rápido",
-       "<b>3 min de recuperação</b> entre os blocos em Z2, FC 130-150, cadência livre",
-       "<b>5 min de volta à calma</b> em Z1, FC 105-130",
-       "<b>Duração pelos passos: 45 min</b> (10 + 6x5 + 5)",
-       "<b>A cadência foi atingida em 08/12</b>, pela primeira vez no ciclo: os seis blocos saíram entre <b>162,5 e 165,5 spm</b>. O que falta agora é segurar a FC das recuperações, que naquele dia foram a 142-151 bpm e fizeram o Garmin rotular a sessão como TEMPO",
-       "<b>VIAGEM DE 28/12 A 11/01</b>, informada por ele em 21/12: <b>sem bike</b>, natação <b>só em águas abertas</b>, academia esporádica. A semana foi remontada com natação e corrida; a força vira peso do corpo. Esta corrida fica como estava",
-       "<b>Confere com o workout 703 RUN-A1 · Z2 50min + Cadencia 158-165</b> agendado no Garmin (id 1666533088)"
-      ]
-     },
-     {
-      "t": "n",
-      "n": "NAT-AA · Águas Abertas 45 min (viagem)",
-      "o": "natacao da viagem; veio da segunda, dia de chegada",
-      "det": [
-       "<b>10 min de habituação.</b> Entre devagar, molhe rosto e nuca ANTES de nadar. Fique 2 min só respirando até normalizar - se não normalizar, saia. Depois nade solto · <b>PAUSA 60 s</b> para fixar um ponto alto em terra como referência visual",
-       "<b>6x (3 min em ritmo de prova + 1 min bem solto</b>, de costas ou peito). Oriente-se a cada 6 a 8 braçadas: olhos fora, testa na água (Cortesi 2015: cabeça inteira fora aumenta o arrasto em mais de 10 por cento). Sem parede, o ritmo vem da respiração bilateral",
-       "<b>PAUSA 60 s</b> entre blocos - com o 1 min solto do último, são 2 min. Beba água se tiver como",
-       "<b>10 min CONTÍNUOS em ritmo de prova</b>, sem parar. Se cansar, diminua o ritmo mas NÃO PARE - é o bloco que mais se parece com a prova",
-       "<b>5 min de soltura até a margem</b> e pratique a saída: nade até o pé tocar, levante e caminhe. ANOTE temperatura da água, o primeiro minuto e se nadou reto",
-       "<b>Total 51 min pelos passos</b> (600 + 60 + 6x240 + 60 + 600 + 300 s). É por TEMPO porque em água aberta não há parede e a distância do relógio é aproximada. O Garmin estima 3.060 m, número sem valor aqui",
-       "<b>COMO GRAVAR:</b> NÃO inicie este treino no relógio - o Garmin só executa treino estruturado de natação em modo piscina e grava comprimentos de 25 m que não existem (aconteceu em 09/10). Abra <b>Natação em águas abertas</b> sem treino, siga os tempos deste roteiro e use o botão de volta para marcar os blocos",
-       "<b>SEGURANÇA - não é detalhe.</b> Harris 2017 contou 135 mortes súbitas em mais de 9 milhões de participações em triatlo, <b>90 delas na natação</b>, idade média 46,7 anos. <b>Nunca nade sozinho</b>, use boia de arrasto visível, fique paralelo à margem em área conhecida",
-       "<b>Primeira das seis entradas em água aberta da viagem</b>, na terça junto com a RUN-A1: faça a corrida e a natação em períodos diferentes do dia. <b>Mudou de dia em 21/12:</b> ele chega ao destino na segunda 28/12 e não treina nesse dia. O marco de 1.500 m contínuos em piscina desta semana fica adiado para a volta",
-       "<b>Confere com o workout 703 NAT-AA · Aguas Abertas viagem 45min</b> agendado no Garmin (id 1714057157)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2026-12-30",
     "dow": "Qua",
-    "s": [
-     {
-      "t": "n",
-      "n": "NAT-AA · Águas Abertas 45 min (viagem)",
-      "o": "natacao da viagem, por tempo e nao por distancia",
-      "det": [
-       "<b>10 min de habituação.</b> Entre devagar, molhe rosto e nuca ANTES de nadar. Fique 2 min só respirando até normalizar - se não normalizar, saia. Depois nade solto · <b>PAUSA 60 s</b> para fixar um ponto alto em terra como referência visual",
-       "<b>6x (3 min em ritmo de prova + 1 min bem solto</b>, de costas ou peito). Oriente-se a cada 6 a 8 braçadas: olhos fora, testa na água (Cortesi 2015: cabeça inteira fora aumenta o arrasto em mais de 10 por cento). Sem parede, o ritmo vem da respiração bilateral",
-       "<b>PAUSA 60 s</b> entre blocos - com o 1 min solto do último, são 2 min. Beba água se tiver como",
-       "<b>10 min CONTÍNUOS em ritmo de prova</b>, sem parar. Se cansar, diminua o ritmo mas NÃO PARE - é o bloco que mais se parece com a prova",
-       "<b>5 min de soltura até a margem</b> e pratique a saída: nade até o pé tocar, levante e caminhe. ANOTE temperatura da água, o primeiro minuto e se nadou reto",
-       "<b>Total 51 min pelos passos</b> (600 + 60 + 6x240 + 60 + 600 + 300 s). É por TEMPO porque em água aberta não há parede e a distância do relógio é aproximada. O Garmin estima 3.060 m, número sem valor aqui",
-       "<b>COMO GRAVAR:</b> NÃO inicie este treino no relógio - o Garmin só executa treino estruturado de natação em modo piscina e grava comprimentos de 25 m que não existem (aconteceu em 09/10). Abra <b>Natação em águas abertas</b> sem treino, siga os tempos deste roteiro e use o botão de volta para marcar os blocos",
-       "<b>SEGURANÇA - não é detalhe.</b> Harris 2017 contou 135 mortes súbitas em mais de 9 milhões de participações em triatlo, <b>90 delas na natação</b>, idade média 46,7 anos. <b>Nunca nade sozinho</b>, use boia de arrasto visível, fique paralelo à margem em área conhecida",
-       "<b>Entra na vaga da BIKE-B2D</b>, que sai por falta de bike. Segunda natação da semana",
-       "<b>Confere com o workout 703 NAT-AA · Aguas Abertas viagem 45min</b> agendado no Garmin (id 1714057157)"
-      ]
-     },
-     {
-      "t": "f",
-      "n": "FOR-VIAGEM · Peso do corpo",
-      "o": "forca sem equipamento; veio da segunda, dia de chegada",
-      "det": [
-       "<b>Agachamento livre 3x15</b> (descer em 3 s, subir rápido) e <b>afundo 3x12 por perna</b>, 60 s de pausa",
-       "<b>Flexão de braço 3x12</b> - no chão, ou com as mãos na cama se pesar no ombro - e <b>ponte de glúteo unilateral 3x12 por perna</b>, 60 s de pausa",
-       "<b>Prancha frontal 3x 45 s</b> e <b>prancha lateral 3x 30 s de cada lado</b>, 45 s de pausa",
-       "<b>Elevação de panturrilha 3x20</b> e <b>rotação externa de ombro 3x15</b> com elástico ou toalha, 45 s de pausa",
-       "<b>Oito exercícios, 3 séries cada</b>, com séries de verdade no relógio. O Garmin não traz duração total; o painel estima cerca de 30 min",
-       "<b>Entra no lugar do FOR-MAX</b>, que pede barra e anilhas. <b>Mudou de dia em 21/12:</b> ele chega ao destino na segunda 28/12 e não treina nesse dia; a força veio para a quarta, junto da natação, para manter as 2 forças da semana. Se houver academia, o FOR-A (id 1698840673) cabe no lugar",
-       "<b>Confere com o workout 703 FOR-VIAGEM · Peso do corpo (sem equipamento)</b> agendado no Garmin (id 1714598693)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2026-12-31",
     "dow": "Qui",
-    "s": [
-     {
-      "t": "f",
-      "n": "FOR-VIAGEM · Peso do corpo",
-      "o": "forca sem equipamento; se achar academia, pode trocar pelo FOR-A",
-      "det": [
-       "<b>Agachamento livre 3x15</b> (descer em 3 s, subir rápido) e <b>afundo 3x12 por perna</b>, 60 s de pausa",
-       "<b>Flexão de braço 3x12</b> - no chão, ou com as mãos na cama se pesar no ombro - e <b>ponte de glúteo unilateral 3x12 por perna</b>, 60 s de pausa",
-       "<b>Prancha frontal 3x 45 s</b> e <b>prancha lateral 3x 30 s de cada lado</b>, 45 s de pausa",
-       "<b>Elevação de panturrilha 3x20</b> e <b>rotação externa de ombro 3x15</b> com elástico ou toalha, 45 s de pausa",
-       "<b>Oito exercícios, 3 séries cada</b>, com séries de verdade no relógio. O Garmin não traz duração total; o painel estima cerca de 30 min",
-       "<b>Entra no lugar do FOR-B</b> - véspera de ano novo. A natação desta quinta (NAT-P3) foi para a quarta, em água aberta",
-       "<b>Confere com o workout 703 FOR-VIAGEM · Peso do corpo (sem equipamento)</b> agendado no Garmin (id 1714598693)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-01",
     "dow": "Sex",
-    "tag": "off",
-    "s": []
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-02",
     "dow": "Sab",
-    "tag": "hard",
-    "s": [
-     {
-      "t": "r",
-      "n": "RUN-L15 · Longo Z2 ~15 km (90 min)",
-      "o": "longo da semana; mantido na viagem",
-      "det": [
-       "<b>5 min de aquecimento</b> livre - o workout não põe alvo de FC neste passo",
-       "<b>90 min contínuos a 130-150 bpm</b> (Z2): é o bloco único da sessão, sem fracionamento",
-       "<b>5 min de volta à calma</b> livre",
-       "<b>Duração pelos passos: 100 min</b> (5 + 90 + 5), e é o que o Garmin estima. A cerca de 6:00/km dão perto de 15 km",
-       "<b>Teto de 150 bpm, e ele importa:</b> em 11/10 o bloco Z2 de 60 min saiu com FC média 149,9 e o ritmo caiu de 5:35 para 6:40/km com a FC parada - deriva. Se a FC colar no teto, alivie o ritmo",
-       "<b>Maior corrida do ciclo no Garmin: 14,64 km em 79,2 min (01/11)</b>, FC 149/172; a tentativa anterior deste longo é a de 26/12. Em viagem, calor e umidade puxam a FC para cima com o mesmo ritmo - em 11/10 a deriva foi de 5:35 para 6:40/km com a FC parada",
-       "<b>VIAGEM DE 28/12 A 11/01</b>, informada por ele em 21/12: <b>sem bike</b>, natação <b>só em águas abertas</b>, academia esporádica. A semana foi remontada com natação e corrida; a força vira peso do corpo. O longo fica: é a sessão que só precisa de tênis",
-       "<b>Confere com o workout 703 RUN-L15 · Longo Z2 ~15 km (90 min)</b> agendado no Garmin (id 1746650488)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-03",
     "dow": "Dom",
-    "s": [
-     {
-      "t": "r",
-      "n": "RUN-0 · Retomada Z1/Z2 35 min",
-      "o": "corrida leve que fica no lugar da corrida do brick",
-      "det": [
-       "<b>Aquecimento 5 min</b>, sem alvo de FC no workout",
-       "<b>25 min contínuos com FC entre 115 e 140 bpm</b> - o único alvo do treino, 19 bpm abaixo do limiar medido de 159",
-       "<b>Volta à calma 5 min</b>",
-       "<b>Total 35 min, tudo por tempo</b>: sem alvo de distância nem de pace. Em 17/12 esta vaga saiu a 144-154 bpm; o teto é 140",
-       "<b>VIAGEM DE 28/12 A 11/01</b>, informada por ele em 21/12: <b>sem bike</b>, natação <b>só em águas abertas</b>, academia esporádica. A semana foi remontada com natação e corrida; a força vira peso do corpo. <b>Entra no lugar do BRICK-LONGO</b>: sem bike não há brick. A corrida fica, curta, no dia seguinte ao longo",
-       "<b>Confere com o workout 703 RUN-0 · Retomada Z1/Z2 35min</b> agendado no Garmin (id 1666536253)"
-      ]
-     },
-     {
-      "t": "n",
-      "n": "NAT-AA · Águas Abertas 45 min (viagem)",
-      "o": "natacao da viagem, por tempo e nao por distancia",
-      "det": [
-       "<b>10 min de habituação.</b> Entre devagar, molhe rosto e nuca ANTES de nadar. Fique 2 min só respirando até normalizar - se não normalizar, saia. Depois nade solto · <b>PAUSA 60 s</b> para fixar um ponto alto em terra como referência visual",
-       "<b>6x (3 min em ritmo de prova + 1 min bem solto</b>, de costas ou peito). Oriente-se a cada 6 a 8 braçadas: olhos fora, testa na água (Cortesi 2015: cabeça inteira fora aumenta o arrasto em mais de 10 por cento). Sem parede, o ritmo vem da respiração bilateral",
-       "<b>PAUSA 60 s</b> entre blocos - com o 1 min solto do último, são 2 min. Beba água se tiver como",
-       "<b>10 min CONTÍNUOS em ritmo de prova</b>, sem parar. Se cansar, diminua o ritmo mas NÃO PARE - é o bloco que mais se parece com a prova",
-       "<b>5 min de soltura até a margem</b> e pratique a saída: nade até o pé tocar, levante e caminhe. ANOTE temperatura da água, o primeiro minuto e se nadou reto",
-       "<b>Total 51 min pelos passos</b> (600 + 60 + 6x240 + 60 + 600 + 300 s). É por TEMPO porque em água aberta não há parede e a distância do relógio é aproximada. O Garmin estima 3.060 m, número sem valor aqui",
-       "<b>COMO GRAVAR:</b> NÃO inicie este treino no relógio - o Garmin só executa treino estruturado de natação em modo piscina e grava comprimentos de 25 m que não existem (aconteceu em 09/10). Abra <b>Natação em águas abertas</b> sem treino, siga os tempos deste roteiro e use o botão de volta para marcar os blocos",
-       "<b>SEGURANÇA - não é detalhe.</b> Harris 2017 contou 135 mortes súbitas em mais de 9 milhões de participações em triatlo, <b>90 delas na natação</b>, idade média 46,7 anos. <b>Nunca nade sozinho</b>, use boia de arrasto visível, fique paralelo à margem em área conhecida",
-       "<b>Terceira natação da semana</b> - fecha o piso de 3, que existe por Neufer 1987: 3 sessões por semana preservam a mecânica de braçada, 1 não",
-       "<b>Confere com o workout 703 NAT-AA · Aguas Abertas viagem 45min</b> agendado no Garmin (id 1714057157)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    }
   ]
  },
@@ -7279,165 +7239,44 @@ var AGENDA_FUTURA=[
    {
     "date": "2027-01-04",
     "dow": "Seg",
-    "s": [
-     {
-      "t": "n",
-      "n": "NAT-AA · Águas Abertas 45 min (viagem)",
-      "o": "natacao da viagem, por tempo e nao por distancia",
-      "det": [
-       "<b>10 min de habituação.</b> Entre devagar, molhe rosto e nuca ANTES de nadar. Fique 2 min só respirando até normalizar - se não normalizar, saia. Depois nade solto · <b>PAUSA 60 s</b> para fixar um ponto alto em terra como referência visual",
-       "<b>6x (3 min em ritmo de prova + 1 min bem solto</b>, de costas ou peito). Oriente-se a cada 6 a 8 braçadas: olhos fora, testa na água (Cortesi 2015: cabeça inteira fora aumenta o arrasto em mais de 10 por cento). Sem parede, o ritmo vem da respiração bilateral",
-       "<b>PAUSA 60 s</b> entre blocos - com o 1 min solto do último, são 2 min. Beba água se tiver como",
-       "<b>10 min CONTÍNUOS em ritmo de prova</b>, sem parar. Se cansar, diminua o ritmo mas NÃO PARE - é o bloco que mais se parece com a prova",
-       "<b>5 min de soltura até a margem</b> e pratique a saída: nade até o pé tocar, levante e caminhe. ANOTE temperatura da água, o primeiro minuto e se nadou reto",
-       "<b>Total 51 min pelos passos</b> (600 + 60 + 6x240 + 60 + 600 + 300 s). É por TEMPO porque em água aberta não há parede e a distância do relógio é aproximada. O Garmin estima 3.060 m, número sem valor aqui",
-       "<b>COMO GRAVAR:</b> NÃO inicie este treino no relógio - o Garmin só executa treino estruturado de natação em modo piscina e grava comprimentos de 25 m que não existem (aconteceu em 09/10). Abra <b>Natação em águas abertas</b> sem treino, siga os tempos deste roteiro e use o botão de volta para marcar os blocos",
-       "<b>SEGURANÇA - não é detalhe.</b> Harris 2017 contou 135 mortes súbitas em mais de 9 milhões de participações em triatlo, <b>90 delas na natação</b>, idade média 46,7 anos. <b>Nunca nade sozinho</b>, use boia de arrasto visível, fique paralelo à margem em área conhecida",
-       "<b>Quarta entrada em água aberta da viagem.</b> Entra no lugar do NAT-P3 de piscina",
-       "<b>Confere com o workout 703 NAT-AA · Aguas Abertas viagem 45min</b> agendado no Garmin (id 1714057157)"
-      ]
-     },
-     {
-      "t": "f",
-      "n": "FOR-VIAGEM · Peso do corpo",
-      "o": "forca sem equipamento; se achar academia, pode trocar pelo FOR-A",
-      "det": [
-       "<b>Agachamento livre 3x15</b> (descer em 3 s, subir rápido) e <b>afundo 3x12 por perna</b>, 60 s de pausa",
-       "<b>Flexão de braço 3x12</b> - no chão, ou com as mãos na cama se pesar no ombro - e <b>ponte de glúteo unilateral 3x12 por perna</b>, 60 s de pausa",
-       "<b>Prancha frontal 3x 45 s</b> e <b>prancha lateral 3x 30 s de cada lado</b>, 45 s de pausa",
-       "<b>Elevação de panturrilha 3x20</b> e <b>rotação externa de ombro 3x15</b> com elástico ou toalha, 45 s de pausa",
-       "<b>Oito exercícios, 3 séries cada</b>, com séries de verdade no relógio. O Garmin não traz duração total; o painel estima cerca de 30 min",
-       "<b>Entra no lugar do FOR-A</b>. Se houver academia, o FOR-A (id 1698840673) cabe no lugar",
-       "<b>Confere com o workout 703 FOR-VIAGEM · Peso do corpo (sem equipamento)</b> agendado no Garmin (id 1714598693)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-05",
     "dow": "Ter",
-    "s": [
-     {
-      "t": "r",
-      "n": "RUN-A1 · Z2 50 min + Cadência 158-165",
-      "o": "corrida de cadencia; semana 21 provisoria",
-      "det": [
-       "<b>10 min de aquecimento</b> em Z1, FC 105-132",
-       "<b>6x 2 min com CADÊNCIA 158-165 spm</b> no MESMO ritmo: passada mais curta e mais frequente, nao e para correr mais rapido",
-       "<b>3 min de recuperacao</b> entre os blocos em Z2, FC 130-150, cadencia livre",
-       "<b>5 min de volta a calma</b> em Z1, FC 105-130",
-       "<b>Duracao estimada pelo Garmin: 45 min</b> (10 + 6 blocos de 5 + 5)",
-       "Base do alvo: Heiderscheit 2011 mediu 20 por cento menos absorcao de energia no joelho com mais 5 por cento de cadencia",
-       "<b>VIAGEM DE 28/12 A 11/01</b>, informada por ele em 21/12: <b>sem bike</b>, natação <b>só em águas abertas</b>, academia esporádica. A semana foi remontada com natação e corrida; a força vira peso do corpo. Esta corrida fica como estava",
-       "<b>Confere com o workout 703 RUN-A1 · Z2 50min + Cadencia 158-165</b> agendado no Garmin (id 1666533088)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-06",
     "dow": "Qua",
-    "s": [
-     {
-      "t": "n",
-      "n": "NAT-AA · Águas Abertas 45 min (viagem)",
-      "o": "natacao da viagem, por tempo e nao por distancia",
-      "det": [
-       "<b>10 min de habituação.</b> Entre devagar, molhe rosto e nuca ANTES de nadar. Fique 2 min só respirando até normalizar - se não normalizar, saia. Depois nade solto · <b>PAUSA 60 s</b> para fixar um ponto alto em terra como referência visual",
-       "<b>6x (3 min em ritmo de prova + 1 min bem solto</b>, de costas ou peito). Oriente-se a cada 6 a 8 braçadas: olhos fora, testa na água (Cortesi 2015: cabeça inteira fora aumenta o arrasto em mais de 10 por cento). Sem parede, o ritmo vem da respiração bilateral",
-       "<b>PAUSA 60 s</b> entre blocos - com o 1 min solto do último, são 2 min. Beba água se tiver como",
-       "<b>10 min CONTÍNUOS em ritmo de prova</b>, sem parar. Se cansar, diminua o ritmo mas NÃO PARE - é o bloco que mais se parece com a prova",
-       "<b>5 min de soltura até a margem</b> e pratique a saída: nade até o pé tocar, levante e caminhe. ANOTE temperatura da água, o primeiro minuto e se nadou reto",
-       "<b>Total 51 min pelos passos</b> (600 + 60 + 6x240 + 60 + 600 + 300 s). É por TEMPO porque em água aberta não há parede e a distância do relógio é aproximada. O Garmin estima 3.060 m, número sem valor aqui",
-       "<b>COMO GRAVAR:</b> NÃO inicie este treino no relógio - o Garmin só executa treino estruturado de natação em modo piscina e grava comprimentos de 25 m que não existem (aconteceu em 09/10). Abra <b>Natação em águas abertas</b> sem treino, siga os tempos deste roteiro e use o botão de volta para marcar os blocos",
-       "<b>SEGURANÇA - não é detalhe.</b> Harris 2017 contou 135 mortes súbitas em mais de 9 milhões de participações em triatlo, <b>90 delas na natação</b>, idade média 46,7 anos. <b>Nunca nade sozinho</b>, use boia de arrasto visível, fique paralelo à margem em área conhecida",
-       "<b>Entra na vaga do REGEN-B3</b>, que sai por falta de bike. O NAT-TESTE2 que estava na terça 05/01 foi para <b>quinta 14/01</b>, depois da volta: o teste precisa de piscina",
-       "<b>Confere com o workout 703 NAT-AA · Aguas Abertas viagem 45min</b> agendado no Garmin (id 1714057157)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-07",
     "dow": "Qui",
-    "s": [
-     {
-      "t": "f",
-      "n": "FOR-VIAGEM · Peso do corpo",
-      "o": "forca sem equipamento; se achar academia, pode trocar pelo FOR-A",
-      "det": [
-       "<b>Agachamento livre 3x15</b> (descer em 3 s, subir rápido) e <b>afundo 3x12 por perna</b>, 60 s de pausa",
-       "<b>Flexão de braço 3x12</b> - no chão, ou com as mãos na cama se pesar no ombro - e <b>ponte de glúteo unilateral 3x12 por perna</b>, 60 s de pausa",
-       "<b>Prancha frontal 3x 45 s</b> e <b>prancha lateral 3x 30 s de cada lado</b>, 45 s de pausa",
-       "<b>Elevação de panturrilha 3x20</b> e <b>rotação externa de ombro 3x15</b> com elástico ou toalha, 45 s de pausa",
-       "<b>Oito exercícios, 3 séries cada</b>, com séries de verdade no relógio. O Garmin não traz duração total; o painel estima cerca de 30 min",
-       "<b>Entra no lugar do FOR-B</b>. A natação desta quinta (NAT-E2) foi para a quarta, em água aberta",
-       "<b>Confere com o workout 703 FOR-VIAGEM · Peso do corpo (sem equipamento)</b> agendado no Garmin (id 1714598693)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-08",
     "dow": "Sex",
-    "tag": "off",
-    "s": []
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-09",
     "dow": "Sab",
-    "tag": "hard",
-    "s": [
-     {
-      "t": "r",
-      "n": "RUN-A2 · Longo Z2 75 min",
-      "o": "longo da semana leve, um degrau abaixo do RUN-L15; semana 21 provisoria",
-      "det": [
-       "<b>10 min de aquecimento</b> em Z1, FC 105-132",
-       "<b>60 min em Z2 estrito, FC 130-150.</b> Histórico de estourar o teto: se passar de 150, caminhe. Cadência de 155 ou mais quando lembrar",
-       "<b>5 min de volta à calma</b> em Z1, FC 105-130",
-       "<b>Total 75 min</b> (10 + 60 + 5); o Garmin estima 4.500 s",
-       "<b>VIAGEM DE 28/12 A 11/01</b>, informada por ele em 21/12: <b>sem bike</b>, natação <b>só em águas abertas</b>, academia esporádica. A semana foi remontada com natação e corrida; a força vira peso do corpo. Semana leve do ciclo de três: o longo volta a 75 min",
-       "<b>Confere com o workout 703 RUN-A2 · Longo Z2 75min</b> agendado no Garmin (id 1666533679)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-10",
     "dow": "Dom",
-    "s": [
-     {
-      "t": "r",
-      "n": "RUN-0 · Retomada Z1/Z2 35 min",
-      "o": "corrida leve que fica no lugar da corrida do brick",
-      "det": [
-       "<b>Aquecimento 5 min</b>, sem alvo de FC no workout",
-       "<b>25 min contínuos com FC entre 115 e 140 bpm</b> - o único alvo do treino, 19 bpm abaixo do limiar medido de 159",
-       "<b>Volta à calma 5 min</b>",
-       "<b>Total 35 min, tudo por tempo</b>: sem alvo de distância nem de pace. Em 17/12 esta vaga saiu a 144-154 bpm; o teto é 140",
-       "<b>VIAGEM DE 28/12 A 11/01</b>, informada por ele em 21/12: <b>sem bike</b>, natação <b>só em águas abertas</b>, academia esporádica. A semana foi remontada com natação e corrida; a força vira peso do corpo. <b>Entra no lugar do BRICK de 1 h + 20 min</b>",
-       "<b>Confere com o workout 703 RUN-0 · Retomada Z1/Z2 35min</b> agendado no Garmin (id 1666536253)"
-      ]
-     },
-     {
-      "t": "n",
-      "n": "NAT-AA · Águas Abertas 45 min (viagem)",
-      "o": "natacao da viagem, por tempo e nao por distancia",
-      "det": [
-       "<b>10 min de habituação.</b> Entre devagar, molhe rosto e nuca ANTES de nadar. Fique 2 min só respirando até normalizar - se não normalizar, saia. Depois nade solto · <b>PAUSA 60 s</b> para fixar um ponto alto em terra como referência visual",
-       "<b>6x (3 min em ritmo de prova + 1 min bem solto</b>, de costas ou peito). Oriente-se a cada 6 a 8 braçadas: olhos fora, testa na água (Cortesi 2015: cabeça inteira fora aumenta o arrasto em mais de 10 por cento). Sem parede, o ritmo vem da respiração bilateral",
-       "<b>PAUSA 60 s</b> entre blocos - com o 1 min solto do último, são 2 min. Beba água se tiver como",
-       "<b>10 min CONTÍNUOS em ritmo de prova</b>, sem parar. Se cansar, diminua o ritmo mas NÃO PARE - é o bloco que mais se parece com a prova",
-       "<b>5 min de soltura até a margem</b> e pratique a saída: nade até o pé tocar, levante e caminhe. ANOTE temperatura da água, o primeiro minuto e se nadou reto",
-       "<b>Total 51 min pelos passos</b> (600 + 60 + 6x240 + 60 + 600 + 300 s). É por TEMPO porque em água aberta não há parede e a distância do relógio é aproximada. O Garmin estima 3.060 m, número sem valor aqui",
-       "<b>COMO GRAVAR:</b> NÃO inicie este treino no relógio - o Garmin só executa treino estruturado de natação em modo piscina e grava comprimentos de 25 m que não existem (aconteceu em 09/10). Abra <b>Natação em águas abertas</b> sem treino, siga os tempos deste roteiro e use o botão de volta para marcar os blocos",
-       "<b>SEGURANÇA - não é detalhe.</b> Harris 2017 contou 135 mortes súbitas em mais de 9 milhões de participações em triatlo, <b>90 delas na natação</b>, idade média 46,7 anos. <b>Nunca nade sozinho</b>, use boia de arrasto visível, fique paralelo à margem em área conhecida",
-       "<b>Sexta e última entrada em água aberta da viagem</b> - se as seis saírem, cumpre o mínimo de habituação que o plano pede antes da prova",
-       "<b>Confere com o workout 703 NAT-AA · Aguas Abertas viagem 45min</b> agendado no Garmin (id 1714057157)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    }
   ]
  },
@@ -7447,64 +7286,49 @@ var AGENDA_FUTURA=[
    {
     "date": "2027-01-11",
     "dow": "Seg",
-    "tag": "off",
-    "s": []
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-12",
     "dow": "Ter",
-    "tag": "off",
-    "s": []
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-13",
     "dow": "Qua",
-    "tag": "off",
-    "s": []
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-14",
     "dow": "Qui",
-    "s": [
-     {
-      "t": "n",
-      "n": "NAT-TESTE2 · CSS 400+200",
-      "o": "reteste do CSS, que redefine o alvo de todas as outras natacoes",
-      "det": [
-       "<b>400 m de aquecimento</b> completo e sem pressa, terminando com 4x25 progressivos; em piscina de 50 m são 8 piscinas",
-       "<b>PAUSA 3 min</b> de descanso total antes do teste",
-       "<b>TESTE 1 - 400 m</b> em ritmo máximo sustentável, saída constante, sem estourar nos primeiros 100. Em piscina de 50 m são OITO piscinas; se o relógio apitar antes, ignore e termine. ANOTE O TEMPO",
-       "<b>PAUSA 5 min</b> de recuperação completa - faz parte do protocolo, encurtar invalida o teste",
-       "<b>TESTE 2 - 200 m</b>, mesmo protocolo de máximo sustentável; em piscina de 50 m são QUATRO piscinas. ANOTE O TEMPO",
-       "<b>200 m de soltura</b> alternando nados. CSS por 100 m = (tempo dos 400 menos tempo dos 200) dividido por 2",
-       "<b>Nado real: 1.200 m</b> (400+400+200+200). O nome não traz distância total, a soma dos passos dá 1.200 m e o Garmin estima 1.680 m (conta os 8 min de pausa) - vale a soma dos passos. O nome do workout diz piscina de 50 m: confira a configuração do relógio com a piscina do dia",
-       "<b>Confere com o workout 703 NAT-TESTE2 · CSS 400+200 (piscina 50m)</b> agendado no Garmin (id 1681307336)"
-      ]
-     }
-    ]
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-15",
     "dow": "Sex",
-    "tag": "off",
-    "s": []
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-16",
     "dow": "Sab",
-    "tag": "off",
-    "s": []
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    },
    {
     "date": "2027-01-17",
     "dow": "Dom",
-    "tag": "off",
-    "s": []
+    "s": [],
+    "aviso": "aguardando a planilha do Henrique"
    }
   ]
  }
 ];
-var AGENDA_FUTURA_UPDATED = "22/12/2026 06:40 - semanas 20 e 21 conferidas com get_scheduled_workouts (16 agendamentos de 28/12 a 10/01, tudo bate); semana 22 acrescentada com o unico agendamento que ela tem ate agora, o NAT-TESTE2 de CSS em 14/01";
+var AGENDA_FUTURA_UPDATED = "23/12/2026 - plano anterior pausado com a entrada na assessoria HSS: 23 agendamentos removidos de 22/12 a 14/01. As semanas 20 e 21 ficam vazias ate chegar a planilha do Henrique; 28/12 e o OFF da planilha e o dia de chegada da viagem";
 /* ==== FIM AGENDA FUTURA ==== */
 
 /* ==== INICIO ATIVIDADES - NAO EDITAR A MAO ====
@@ -7515,36 +7339,6 @@ var AGENDA_FUTURA_UPDATED = "22/12/2026 06:40 - semanas 20 e 21 conferidas com g
             dur (min totais), mov (min em movimento), fcm, fcx, te, teLabel, rpe, kcal,
             movidoDe:"AAAA-MM-DD" quando o treino era de outro dia} */
 var ATIVIDADES=[
- {
-  "date": "2026-10-22",
-  "t": "f",
-  "nome": "FOR-B Tronco, Ombro e Core",
-  "dist": null,
-  "dur": 47.3,
-  "mov": 47.1,
-  "fcm": 94,
-  "fcx": 155,
-  "te": 0.8,
-  "teLabel": "ANAEROBIC_CAPACITY",
-  "rpe": null,
-  "kcal": 263,
-  "fonte": "Garmin id 24813497820, strength_training. TE aerobico 0,8 e anaerobico 1,7. Sem RPE registrado."
- },
- {
-  "date": "2026-10-22",
-  "t": "r",
-  "nome": "RUN-A1 Z2 50min mais cadencia",
-  "dist": 7.3,
-  "dur": 45,
-  "mov": 45,
-  "fcm": 139,
-  "fcx": 151,
-  "te": 3.4,
-  "teLabel": "AEROBIC_BASE",
-  "rpe": 60,
-  "kcal": 614,
-  "fonte": "Garmin id 24814004369, running. Pace medio 6:10/km em movimento, cadencia media 156 spm (meta 158-165). Potencia de corrida do relogio (328 W) nao usada"
- },
  {
   "date": "2026-10-23",
   "t": "f",
@@ -8657,9 +8451,24 @@ var ATIVIDADES=[
   "rpe": 70,
   "kcal": 360,
   "fonte": "gravacao unica Garmin id 25462147389, lap_swimming, device_manufacturer GARMIN, inicio as 09:03:45. RITMO 2:24,3/100 m em TEMPO DE MOVIMENTO (1.875,4 s para 1.300 m). DISTANCIA COERENTE, sem suspeita: os lengths mostram 52 trechos ATIVOS, todos de 25 m, que somam exatos 1.300 m, e os laps ativos somam os 1.875,4 s de movimento. SESSAO CONTINUA: 200 m aquecimento em 295,8 s (2:27,9/100 m), pausa 44 s, 100 m em 129,6 s (2:09,6), 800 m em 1.153,7 s (2:24,2/100 m, FC 128), 100 m em 134,8 s (2:14,8), pausa 31 s, 100 m de volta a calma em 161,5 s com peito e costas. Os 1.000 m do meio sem pausa marcada em 1.418,1 s (2:21,8/100 m). Comparavel ao CSS de 2:23,8/100 m medido em 24/11: os 800 m sairam 0,4 s/100 m acima dele. Previsto 1.300 m, realizado 1.300 m."
+ },
+ {
+  "date": "2026-12-22",
+  "t": "r",
+  "nome": "RUN-A1 Z2 50 min + Cadencia 158-165",
+  "dist": 7.34,
+  "dur": 45.1,
+  "mov": 45,
+  "fcm": 146,
+  "fcx": 169,
+  "te": 3.6,
+  "teLabel": "TEMPO",
+  "rpe": 80,
+  "kcal": 581,
+  "fonte": "gravacao unica Garmin id 25472933362, running, device_manufacturer GARMIN, inicio as 09:32:39. Ritmo medio 6:08/km, cadencia media 147,0 spm. Seis blocos de cadencia de 2 min: 164,9 · 163,3 · 164,6 · 163,9 · 165,2 · 164,6 spm (alvo 158-165; o quinto 0,2 acima), a 4:48 · 4:49 · 4:42 · 4:45 · 4:54 · 4:36/km, FC media 141 · 156 · 157 · 162 · 161 · 163. Recuperacoes de 3 min com FC 148 · 150 · 153 · 151 · 151 · 153 (alvo 130-150) e cadencia 143-150 spm. Aquecimento 1,46 km em 10,0 min com FC 132 e 125; volta a calma 5 min com FC 134. TE anaerobio 1,9, carga 157, ganho 27 m. Potencia de CORRIDA 333 W media, NP 356 - nao e potencia de bike e nao entra nos campos pot."
  }
 ];
-var ATIVIDADES_UPDATED = "21/12/2026 19:10 - fechamento do dia 21/12: uma entrada nova t n (NAT-P3 id 25462147389); 2 entrada(s) com mais de 60 dias cortada(s)";
+var ATIVIDADES_UPDATED = "22/12/2026 18:55 - fechamento do dia 22/12: uma entrada nova t r (RUN-A1 id 25472933362); 2 entrada(s) com mais de 60 dias cortada(s)";
 /* ==== FIM ATIVIDADES ==== */
 
 var REFS=[
@@ -9832,6 +9641,11 @@ var DECISOES=[
   "21/12/2026",
   "<b>Segunda 28/12 vira dia sem treino: é o dia da chegada</b>",
   "Informado por ele em 21/12, corrigindo a remontagem da viagem: no dia 28/12 ele chega ao destino e não treina. A <b>NAT-AA foi para a terça 29/12</b>, junto da RUN-A1, e o <b>FOR-VIAGEM para a quarta 30/12</b>, junto da NAT-AA. Assim a semana 20 mantém <b>3 natações e 2 forças</b>, e fica com dois dias sem treino (28/12, chegada, e 01/01, folga). Volume estimado sem mudança, cerca de 6,6 h. A quarta deixa de ser marcada como dia duro: sem bike, ela tem só natação e força com peso do corpo. No Garmin: 2 agendamentos removidos de 28/12 e 2 criados."
+ ],
+ [
+  "23/12/2026",
+  "<b>Entrou na assessoria HSS: a partir de 22/12 a prescrição é do Henrique Siqueira</b>",
+  "Informado por ele em 23/12. O plano próprio do painel fica <b>pausado</b>: os treinos passam a vir do técnico Henrique Siqueira (HSS), uma planilha por semana, e o painel passa a mostrar esses treinos explicados por extenso e a compará-los com o histórico. A primeira planilha vai de <b>terça 22/12 a segunda 28/12</b>. No Garmin: <b>23 agendamentos do plano anterior removidos</b>, de 22/12 a 14/01, incluindo as duas semanas de viagem; os workouts continuam na biblioteca. <b>Sete workouts do Henrique criados e agendados</b> (bike de quarta e de sexta em versão rua e rolo, corrida de quinta, aquathlon de sábado e duathlon de domingo), com cadência como alvo e sem alvo de FC, porque ele pede para usar a sensação de esforço enquanto não houver teste de lactato. A corrida de terça já tinha saído com o RUN-A1. As natações da tarde, a musculação de 2 a 3 vezes e a flexibilidade diária não têm conteúdo na planilha. A semana da viagem (28/12 a 11/01) ainda não tem planilha; vale o Henrique saber que não haverá bike e que a natação será só em águas abertas."
  ]
 ];
 
@@ -10794,7 +10608,7 @@ function pintaSemanaPrev(g,info){
     if(d.tag==="off")hd.appendChild(el("span","dtag rest","folga"));
     else if(d.tag==="hard")hd.appendChild(el("span","dtag hard","dia duro"));
     c.appendChild(hd);
-    if(!d.s||!d.s.length){ c.appendChild(el("div","rest","descanso")); }
+    if(!d.s||!d.s.length){ c.appendChild(el("div","rest",d.aviso||"descanso")); }
     else d.s.forEach(function(s,i){
       tot++;
       var row=el("div","sess "+s.t,'<span class="nm">'+s.n+'</span>'+(s.o?"<em>"+s.o+"</em>":"")+'<span class="go2">›</span>');
@@ -11105,6 +10919,7 @@ function buildRelatorio(){
 
   // 9. semana em curso e agenda
   H.push(h2(8,true));
+  if(document.getElementById("cardHSS"))H.push(relCopia(document.getElementById("cardHSS")));
   if(SEMANA_ATUAL&&SEMANA_ATUAL.length){
     H.push("<h3>Semana "+relSemDe(SEMANA_ATUAL[0].date)+" · "+relD(SEMANA_ATUAL[0].date)+" a "+relD(SEMANA_ATUAL[SEMANA_ATUAL.length-1].date)+" (alvo "+relNum((PLANO[relSemDe(SEMANA_ATUAL[0].date)-1]||{}).total)+" h)</h3>");
     H.push(relTabela(["Dia","Sessões"],relDiasSem(SEMANA_ATUAL,true)));
